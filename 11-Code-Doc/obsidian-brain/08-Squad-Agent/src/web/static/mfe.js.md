@@ -17,10 +17,13 @@ tags:
 ## 📝 Description
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/web/static/mfe.js`.
 
+> **Essential Process**:
+> OpenMFE web component for 08-Squad-Agent (<squad-agent-mfe>), encapsulating autonomous agent mode switching, subcommand execution streaming, interactive collaborative chat, and dynamic exchange contract inspection.
+
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|push]] (function: calls) — *Trigger background transmission of the updated UI menu state*
+- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|push]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE.appendChatMessage]] (method: defines_method)
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE.bindSquadTabs]] (method: defines_method)
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE.connectedCallback]] (method: defines_method)
@@ -76,7 +79,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/web/static
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE.updateUserBadge]] (method: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|SquadAgentMFE]] (class: defines_method)
-- [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|getSquadLogger]] (function: belongs_to) — *use strict';*
+- [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|getSquadLogger]] (function: belongs_to) — *OpenMFE web component for 08-Squad-Agent (<squad-agent-mfe>), encapsulating*
 - [[obsidian-brain/08-Squad-Agent/src/web/static/mfe.js.md|sendMsg]] (function: belongs_to)
 <!-- SYNC:END -->
 

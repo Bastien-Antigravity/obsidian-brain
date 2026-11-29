@@ -24,7 +24,7 @@ Automatically generated mirror for `watchdog-agent/src/rest/mfe.js`.
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.displayServices]] (method: defines_method)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.displayStatus]] (method: defines_method)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeAttribute]] (method: defines_method)
-- [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeHTML]] (method: defines_method)
+- [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeHTML]] (method: defines_method) — *Registration Ritual*
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadAll]] (method: defines_method)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadContracts]] (method: defines_method)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadStatus]] (method: defines_method)
@@ -45,7 +45,7 @@ Automatically generated mirror for `watchdog-agent/src/rest/mfe.js`.
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.displayServices]] (method: belongs_to)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.displayStatus]] (method: belongs_to)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeAttribute]] (method: belongs_to)
-- [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeHTML]] (method: belongs_to)
+- [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.escapeHTML]] (method: belongs_to) — *Registration Ritual*
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadAll]] (method: belongs_to)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadContracts]] (method: belongs_to)
 - [[watchdog-agent/src/rest/mfe.js.md|WatchdogAgentMFE.loadStatus]] (method: belongs_to)

@@ -39,7 +39,7 @@ Automatically generated mirror for `web-interface/web/static/js/home-transport-m
 - [[web-interface/web/static/js/home-transport-mesh.js.md|ECOSYSTEM_BASE_SERVICES]] (constant: belongs_to) — *Dynamically discover and render any NEW microservices outside the base ecosystem*
 - [[web-interface/web/static/js/home-transport-mesh.js.md|EXCHANGES]] (constant: belongs_to) — *Authoritative Interservice Message Exchange Definitions (Clickable Messages)*
 - [[web-interface/web/static/js/home-transport-mesh.js.md|PROTOCOL_CATALOG]] (constant: belongs_to) — *Canonical Protocol Catalog*
-- [[web-interface/web/static/js/home-transport-mesh.js.md|SERVICE_METADATA]] (constant: belongs_to) — *Complete Service Metadata dynamically populated from /api/v1/system/service-registry*
+- [[web-interface/web/static/js/home-transport-mesh.js.md|SERVICE_METADATA]] (constant: belongs_to)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|addLink]] (function: belongs_to)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|applyMeshTopology]] (function: belongs_to) — *Ingest Authoritative Server Mesh Topology (Phase 2 Server-Hydrated Graph)*
 - [[web-interface/web/static/js/home-transport-mesh.js.md|applyProtocolFilter]] (function: belongs_to)
@@ -53,7 +53,7 @@ Automatically generated mirror for `web-interface/web/static/js/home-transport-m
 - [[web-interface/web/static/js/home-transport-mesh.js.md|getPathAndMid]] (function: belongs_to) — *Calculate Curved Path & Midpoint between two nodes*
 - [[web-interface/web/static/js/home-transport-mesh.js.md|getProtoColor]] (function: belongs_to)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|initHomePage]] (function: belongs_to)
-- [[web-interface/web/static/js/home-transport-mesh.js.md|initRefreshButton]] (function: belongs_to) — *Standardized Tactile Refresh Button with Loading Spin & Debounce*
+- [[web-interface/web/static/js/home-transport-mesh.js.md|initRefreshButton]] (function: belongs_to)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|openExchangeInspector]] (function: belongs_to) — *Open Inspector for a Clicked Message Exchange*
 - [[web-interface/web/static/js/home-transport-mesh.js.md|openInspector]] (function: belongs_to)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|pollFleetServices]] (function: belongs_to) — *Live Fleet Status Poller & Dynamic Microservice Discovery*

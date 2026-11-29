@@ -41,7 +41,7 @@ Automatically generated mirror for `web-interface/src/router/dynamic.go`.
 - [[web-interface/src/router/contracts_bridges.go.md|handleGetNatsContracts]] (function: calls)
 - [[web-interface/src/router/contracts_bridges.go.md|handleGetTeleRemoteContracts]] (function: calls)
 - [[web-interface/src/router/log_bridge.go.md|getLogBridgeClient]] (function: calls) — *getLogBridgeClient resolves or reuses the singleton gRPC connection to log-server.*
-- [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: calls) — *falling back only to log-server's own published ServiceSpec in the MFE registry if gRPC is unavailable.*
+- [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: calls)
 - [[web-interface/src/router/log_bridge.go.md|handleGetTailLogs]] (function: calls) — *handleGetTailLogs queries recent buffered logs from log-server ring buffer via gRPC*
 - [[web-interface/src/router/log_bridge.go.md|handleStreamLogsSSE]] (function: calls) — *handleStreamLogsSSE streams incoming fleet logs in real-time over HTTP Server-Sent Events (SSE).*
 - [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (same_package)
@@ -79,7 +79,7 @@ Automatically generated mirror for `web-interface/src/router/dynamic.go`.
 - [[web-interface/src/router/dynamic.go.md|ServiceRegistryEntry]] (struct: belongs_to) — *ServiceRegistryEntry represents the complete dynamic and mechanical metadata for a microservice.*
 - [[web-interface/src/router/dynamic.go.md|ServiceRegistryResponse]] (struct: belongs_to) — *ServiceRegistryResponse holds the fleet map and metadata summary.*
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: belongs_to) — *SetMFERegistry associates the active MFE registry instance with the router.*
-- [[web-interface/src/router/dynamic.go.md|checkFleetServicesHealth]] (function: belongs_to) — *Discovers targets dynamically from appConfig capabilities and OpenMFE registrations without hardcoded slices.*
+- [[web-interface/src/router/dynamic.go.md|checkFleetServicesHealth]] (function: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|clientInfo]] (struct: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|dockerProbeCandidates]] (function: belongs_to) — *it prefers the sibling container DNS name and host.docker.internal so container loopback is avoided.*
 - [[web-interface/src/router/dynamic.go.md|extractMandatoryPrompt]] (function: belongs_to) — *extractMandatoryPrompt parses the mandatory prompt block from AI-Init.md.*

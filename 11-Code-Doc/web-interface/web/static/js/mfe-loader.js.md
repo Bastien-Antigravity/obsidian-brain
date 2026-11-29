@@ -41,7 +41,7 @@ Automatically generated mirror for `web-interface/web/static/js/mfe-loader.js`.
 - [[web-interface/web/static/js/mfe-loader.js.md|filterServicesByBrain]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|generatePolyglotSnippets]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|getSelectedBrain]] (function: belongs_to)
-- [[web-interface/web/static/js/mfe-loader.js.md|init]] (function: belongs_to) — *Initialize*
+- [[web-interface/web/static/js/mfe-loader.js.md|init]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|injectNavigation]] (function: belongs_to) — *Inject MFE navigation links dynamically into the right #Sidenav drawer*
 - [[web-interface/web/static/js/mfe-loader.js.md|loadMFE]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|mountDynamicCustomTabs]] (function: belongs_to)

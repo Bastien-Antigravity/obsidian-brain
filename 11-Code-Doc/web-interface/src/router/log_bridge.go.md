@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `web-interface/src/router/log_bridge.go`.
 
 > **Essential Process**:
-> High-performance gRPC bridge connecting web-interface to log-server (port 9021). Provides real-time Server-Sent Events (SSE) streaming and buffered log history directly to the ecosystem web console without intermediate REST overhead.
+> High-performance gRPC bridge connecting web-interface to log-server. Provides real-time Server-Sent Events (SSE) streaming and buffered log history directly to the ecosystem web console without intermediate REST overhead.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -42,7 +42,7 @@ Automatically generated mirror for `web-interface/src/router/log_bridge.go`.
 - [[web-interface/src/router/log_bridge.go.md|CloseLogBridge]] (function: belongs_to) — *CloseLogBridge closes the active gRPC log bridge connection on service shutdown.*
 - [[web-interface/src/router/log_bridge.go.md|formatLevelString]] (function: belongs_to) — *formatLevelString converts numeric protobuf enum to string representation*
 - [[web-interface/src/router/log_bridge.go.md|getLogBridgeClient]] (function: belongs_to) — *getLogBridgeClient resolves or reuses the singleton gRPC connection to log-server.*
-- [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: belongs_to) — *falling back only to log-server's own published ServiceSpec in the MFE registry if gRPC is unavailable.*
+- [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: belongs_to)
 - [[web-interface/src/router/log_bridge.go.md|handleGetTailLogs]] (function: belongs_to) — *handleGetTailLogs queries recent buffered logs from log-server ring buffer via gRPC*
 - [[web-interface/src/router/log_bridge.go.md|handleStreamLogsSSE]] (function: belongs_to) — *handleStreamLogsSSE streams incoming fleet logs in real-time over HTTP Server-Sent Events (SSE).*
 <!-- SYNC:END -->
