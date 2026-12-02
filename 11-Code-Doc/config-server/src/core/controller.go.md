@@ -22,7 +22,7 @@ Automatically generated mirror for `config-server/src/core/controller.go`.
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[config-server/src/core/controller.go.md|ConfigController]] (interface: belongs_to) — *ConfigController defines the unified interface for configuration management.*
+- [[config-server/src/core/controller.go.md|ConfigController]] (interface: belongs_to)
 - [[config-server/src/core/controller.go.md|StatusInfo]] (struct: belongs_to) — *StatusInfo represents the server health and runtime statistics.*
 - [[config-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[config-server/src/grpc_control/service_test.go.md|service_test.go]] (imports)

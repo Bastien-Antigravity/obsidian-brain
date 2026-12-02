@@ -22,9 +22,10 @@ tags:
 - [[flexible-logger/src/helpers/paths.go.md|paths.go]] (imports)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
-- [[flexible-logger/src/notifier/local_notifier.go.md|NewLocalNotifier]] (function: calls)
-- [[flexible-logger/src/notifier/local_notifier.go.md|local_notifier.go]] (imports)
-- [[flexible-logger/src/notifier/remote_notifier.go.md|NewRemoteNotifier]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|attachNotifier]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|common.go]] (same_package)
+- [[flexible-logger/src/profiles/common.go.md|publicIPPtr]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|resolveServerCap]] (function: calls)
 - [[flexible-logger/src/serializers/capn_serializer.go.md|NewCapnpSerializer]] (function: calls)
 - [[flexible-logger/src/serializers/text_serializer.go.md|NewTextSerializer]] (function: calls)
 - [[flexible-logger/src/serializers/text_serializer.go.md|text_serializer.go]] (imports)
@@ -40,7 +41,6 @@ tags:
 - [[flexible-logger/cmd/test-log-server/main.go.md|main.go]] (imports)
 - [[flexible-logger/cmd/test/main.go.md|main.go]] (imports)
 - [[flexible-logger/src/profiles/audit.go.md|NewAuditLogger]] (function: belongs_to) — *- Notif (Async)*
-- [[flexible-logger/src/profiles/audit.go.md|ServerCap]] (struct: belongs_to) — *3. Network (Sync / Blocking)*
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (calls)
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (same_package)
 <!-- SYNC:END -->

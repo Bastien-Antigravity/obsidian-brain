@@ -44,11 +44,12 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/mc
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_get_python_live_outline]] (function: belongs_to) — *Generate high-fidelity outline of Python classes and functions using AST.*
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_list]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_merge_contiguous_chunks]] (function: belongs_to) — *Merges contiguous chunks from the same file to save context tokens.*
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_query]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_query]] (function: belongs_to) — *Helper to query codebase relational graph DB in PostgreSQL.*
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_query_nodes_or_edges]] (function: belongs_to) — *Helper to query codebase relational graph DB in PostgreSQL.*
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_query_symbols]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run_cmd]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run_query]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_scan_concepts]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_scan_dir]] (function: belongs_to) — *Sub-function for recursive listing respecting firewalls*
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_search_walk]] (function: belongs_to)

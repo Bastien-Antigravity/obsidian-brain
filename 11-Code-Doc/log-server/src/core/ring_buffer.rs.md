@@ -33,6 +33,7 @@ Automatically generated mirror for `log-server/src/core/ring_buffer.rs`.
 - [[log-server/src/models/log_entry.rs.md|log_entry.rs]] (imports)
 - [[log-server/src/models/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
+- [[log-server/src/servers/tcp_server.rs.md|AbortOnDrop.drop]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[log-server/src/core/contracts.rs.md|contracts.rs]] (calls)
@@ -53,6 +54,7 @@ Automatically generated mirror for `log-server/src/core/ring_buffer.rs`.
 - [[log-server/src/core/ring_buffer.rs.md|test_ring_buffer_broadcast]] (function: belongs_to)
 - [[log-server/src/core/ring_buffer.rs.md|test_ring_buffer_capacity_and_fifo]] (function: belongs_to)
 - [[log-server/src/core/ring_buffer.rs.md|test_ring_buffer_filters]] (function: belongs_to)
+- [[log-server/src/core/ring_buffer.rs.md|test_ring_buffer_recovers_from_poisoned_lock]] (function: belongs_to)
 - [[log-server/src/core/transactional_writer.rs.md|transactional_writer.rs]] (calls)
 - [[log-server/src/core/transactional_writer.rs.md|transactional_writer.rs]] (same_package)
 - [[log-server/src/facade/log_server.rs.md|log_server.rs]] (imports)

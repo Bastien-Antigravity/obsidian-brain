@@ -21,7 +21,7 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler_test.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
-- [[notif-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance*
+- [[notif-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance.*
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls) — *Handler returns the REST API handler with route registration and CORS wrapping.*
 - [[notif-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[notif-server/src/rest/rest_handler_test.go.md|mockNotifControl.AddProvider]] (method: defines_method)
@@ -64,6 +64,8 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler_test.go`.
 - [[notif-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[notif-server/src/rest/rest_handler_test.go.md|TestGetAlertingConfigMasksAllSecretsForWebInterface]] (function: belongs_to)
 - [[notif-server/src/rest/rest_handler_test.go.md|TestNotifHandlerContractsEndpoint]] (function: belongs_to)
+- [[notif-server/src/rest/rest_handler_test.go.md|TestNotifHandlerOpenMFEBundleEndpoints]] (function: belongs_to)
+- [[notif-server/src/rest/rest_handler_test.go.md|TestReloadConfigRequiresPostAndOversizedBodyRejected]] (function: belongs_to)
 - [[notif-server/src/rest/rest_handler_test.go.md|TestSendTestNotificationTargetedProvider]] (function: belongs_to)
 - [[notif-server/src/rest/rest_handler_test.go.md|TestSetAlertingConfigRejectsMaskedPlaceholderAndRedactsLogs]] (function: belongs_to)
 - [[notif-server/src/rest/rest_handler_test.go.md|mockNotifControl.AddProvider]] (method: belongs_to)

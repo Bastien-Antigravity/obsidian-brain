@@ -19,15 +19,15 @@ Automatically generated mirror for `log-server/src/main.rs`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[log-server/src/config/config.rs.md|Config.new]] (method: calls) — *Create new server configuration resolving version strictly from VERSION.txt via microservice-toolbox*
-- [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls) — *Override the gRPC bind host verbatim*
-- [[log-server/src/config/config.rs.md|Config.with_sync_on_flush]] (method: calls) — *Configure hardware durability barrier (fsync)*
-- [[log-server/src/config/config.rs.md|Config.with_version]] (method: calls) — *Set authoritative service version resolved via AppConfig::get_version()*
+- [[log-server/src/config/config.rs.md|Config.new]] (method: calls)
+- [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls)
+- [[log-server/src/config/config.rs.md|Config.with_sync_on_flush]] (method: calls)
+- [[log-server/src/config/config.rs.md|Config.with_version]] (method: calls)
 - [[log-server/src/config/config.rs.md|Config]] (struct: calls) — *Server configuration*
 - [[log-server/src/config/config.rs.md|config.rs]] (imports)
 - [[log-server/src/config/config.rs.md|parse_fsync_config]] (function: calls) — *Helper to parse fsync durability setting from AppConfig or environment*
 - [[log-server/src/facade/log_server.rs.md|LogServer.new_with_config]] (method: calls) — *Create new log server instance from a full `Config` and optional active `AppConfig`*
-- [[log-server/src/facade/log_server.rs.md|LogServer.run]] (method: calls) — *Run the log server with all components*
+- [[log-server/src/facade/log_server.rs.md|LogServer.run]] (method: calls)
 - [[log-server/src/facade/log_server.rs.md|log_server.rs]] (imports)
 - [[log-server/src/facade/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/utils/mod.rs.md|mod.rs]] (imports)
@@ -37,7 +37,6 @@ Automatically generated mirror for `log-server/src/main.rs`.
 ### 🔌 Consumers (Inbound)
 - [[log-server/src/main.rs.md|Endpoint]] (struct: belongs_to)
 - [[log-server/src/main.rs.md|ServiceEndpoints]] (struct: belongs_to)
-- [[log-server/src/main.rs.md|config_file_exists]] (function: belongs_to) — *Checks whether a profile configuration file exists in standard lookup locations.*
 - [[log-server/src/main.rs.md|main]] (function: belongs_to)
 - [[log-server/src/main.rs.md|parse_host_port]] (function: belongs_to) — *Parse a `host:port` (or `[ipv6]:port`) endpoint string verbatim without silent fallbacks.*
 - [[log-server/src/main.rs.md|resolve_config_profile]] (function: belongs_to) — *Resolves the configuration profile based on `CONFIG_PROFILE` or runtime environment (`DOCKER_ENV=true`).*

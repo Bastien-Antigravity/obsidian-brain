@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `notif-server/notif/rust/src/lib.rs`.
 
 > **Essential Process**:
-> Standalone Rust wrapper crate for notif-server, providing safe abstractions and FFI bindings to the libnotif CGO shared library.
+> Standalone Rust wrapper crate for notif-server, providing safe abstractions and FFI bindings to the libnotif CGO shared library. Failure Policy: Fail-Fast on empty target_addr or missing shared library; propagate thread-local C ABI error strings as Result::Err.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -38,6 +38,8 @@ Automatically generated mirror for `notif-server/notif/rust/src/lib.rs`.
 - [[notif-server/notif/rust/src/lib.rs.md|NotificationClient]] (struct: belongs_to)
 - [[notif-server/notif/rust/src/lib.rs.md|NotificationClient]] (struct: defines_method)
 - [[notif-server/notif/rust/src/lib.rs.md|get_or_load_lib]] (function: belongs_to)
+- [[notif-server/notif/rust/src/lib.rs.md|test_fails_fast_when_library_missing]] (function: belongs_to)
+- [[notif-server/notif/rust/src/lib.rs.md|test_rejects_empty_target_addr]] (function: belongs_to)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

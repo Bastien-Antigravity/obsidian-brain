@@ -20,8 +20,8 @@ Automatically generated mirror for `safe-socket/src/transports/udp_client.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadBuffer]] (method: calls) — *SetReadBuffer sets the size of the operating system's receive buffer.*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: calls) — *SetWriteBuffer sets the size of the operating system's transmit buffer.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadBuffer]] (method: calls)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
 - [[safe-socket/src/transports/udp_connection.go.md|NewUdpSocket]] (function: calls)
 - [[safe-socket/src/transports/udp_connection.go.md|udp_connection.go]] (same_package)

@@ -24,12 +24,17 @@ Automatically generated mirror for `config-server/src/helpers/config_updates_tes
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/helpers/config_updates.go.md|ApplyUpdates]] (function: calls) — *It also supports key deletions via the "__DELETED__" sentinel value.*
+- [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: calls) — *passwords, secrets, API keys) before writing audit or debug logs.*
 - [[config-server/src/helpers/config_updates.go.md|config_updates.go]] (same_package)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/core/request_handler.go.md|request_handler.go]] (imports)
+- [[config-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[config-server/src/helpers/config_updates_test.go.md|TestApplyUpdates]] (function: belongs_to)
+- [[config-server/src/helpers/config_updates_test.go.md|TestRedactValue]] (function: belongs_to)
+- [[config-server/src/server/controller.go.md|controller.go]] (imports)
+- [[config-server/src/telegram/manager.go.md|manager.go]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

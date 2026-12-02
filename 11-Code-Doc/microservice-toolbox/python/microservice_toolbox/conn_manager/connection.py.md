@@ -20,6 +20,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|MaxRetriesReachedError]] (class: calls) — *Raised when the network manager gives up after the configured number of attempts.*
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|NoConnectionError]] (class: calls) — *Raised when an operation is attempted on a nil or closed connection.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|WriteFailedError]] (class: calls) — *Raised when data could not be sent over the socket.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|errors.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|errors.py]] (same_package)

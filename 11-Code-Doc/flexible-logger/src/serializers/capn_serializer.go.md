@@ -22,7 +22,6 @@ tags:
 - [[flexible-logger/src/profiles/cloud_native.go.md|cloud_native.go]] (calls)
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (calls)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (calls)
-- [[flexible-logger/src/profiles/notif_logger.go.md|notif_logger.go]] (calls)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (calls)
 - [[flexible-logger/src/serializers/capn_serializer.go.md|CapnpSerializer.Serialize]] (method: belongs_to) — *Serialize converts LogEntry to bytes using LoggerMsg Cap'n Proto schema.*
 - [[flexible-logger/src/serializers/capn_serializer.go.md|CapnpSerializer]] (struct: belongs_to) — *CapnpSerializer implements the Serializer interface manually using LoggerMsg schema.*

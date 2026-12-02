@@ -27,8 +27,8 @@ Automatically generated mirror for `log-server/src/core/reorder_test.rs`.
 - [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.new]] (method: calls) — *Create new ring buffer with given capacity and internal broadcast channel*
 - [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.push]] (method: calls) — *Push a new log entry into the circular buffer and broadcast to live subscribers*
 - [[log-server/src/core/ring_buffer.rs.md|ring_buffer.rs]] (same_package)
-- [[log-server/src/facade/log_writer.rs.md|LogWriter.start_writer_task]] (method: calls) — *and the background task JoinHandle for lifecycle supervision and fail-fast termination.*
-- [[log-server/src/facade/log_writer.rs.md|LogWriter.with_config_and_path]] (method: calls) — *Create new log writer with custom config and explicit file path*
+- [[log-server/src/facade/log_writer.rs.md|LogWriter.start_writer_task]] (method: calls)
+- [[log-server/src/facade/log_writer.rs.md|LogWriter.with_config_and_path]] (method: calls) — *Ensure log directory exists*
 - [[log-server/src/facade/log_writer.rs.md|WriterConfig.default]] (method: calls)
 - [[log-server/src/facade/log_writer.rs.md|WriterConfig]] (struct: calls) — *Log writer configuration*
 - [[log-server/src/facade/log_writer.rs.md|log_writer.rs]] (imports)
@@ -39,6 +39,7 @@ Automatically generated mirror for `log-server/src/core/reorder_test.rs`.
 - [[log-server/src/models/log_packet.rs.md|log_packet.rs]] (imports)
 - [[log-server/src/models/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
+- [[log-server/src/servers/tcp_server.rs.md|AbortOnDrop.drop]] (method: calls)
 - [[log-server/src/transport/safe_socket.rs.md|SafeSocket.split]] (method: calls) — *Split into its component halves*
 
 ### 🔌 Consumers (Inbound)

@@ -15,7 +15,7 @@ tags:
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/src/interfaces/models.go.md|models.go]] (imports)
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: defines_method) — *AddMetadata adds a single key-value pair to the logger's metadata.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: defines_method) — *Close closes the underlying logger idempotently and unregisters the GC finalizer.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: defines_method) — *Flush drains any buffered log entries to the underlying sink without closing the logger.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Critical]] (method: defines_method) — *Critical logs a message at Critical level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Debug]] (method: defines_method) — *Debug logs a message at Debug level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Error]] (method: defines_method) — *Error logs a message at Error level.*
@@ -29,7 +29,7 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Logout]] (method: defines_method) — *Logout logs a message at Logout level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Report]] (method: defines_method) — *Report logs a message at Report level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Schedule]] (method: defines_method) — *Schedule logs a message at Schedule level.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetCallerSkip]] (method: defines_method) — *It automatically adds 1 to the provided skip value to account for this facade layer.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetCallerSkip]] (method: defines_method) — *It automatically adds 2 to the provided skip value to account for UniLog facade layers.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetLevel]] (method: defines_method) — *SetLevel sets the current log level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetLocalNotifQueue]] (method: defines_method) — *It performs a type assertion to find the appropriate wrapper that supports this.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetMetadata]] (method: defines_method) — *SetMetadata replaces all existing metadata with the provided map.*
@@ -37,14 +37,15 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Trade]] (method: defines_method) — *Trade logs a message at Trade level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Unwrap]] (method: defines_method) — *This is used by internal utilities for high-performance sink access.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Warning]] (method: defines_method) — *Warning logs a message at Warning level.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.formatMessageWithMetadata]] (method: defines_method)
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.logInternal]] (method: defines_method)
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.updateMetaSnapshotLocked]] (method: defines_method)
 - [[universal-logger/src/utils/notif_message.go.md|notif_message.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
-- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: belongs_to) — *when the logger instance is about to be garbage collected.*
+- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: belongs_to) — *NewUniLog initializes a new logger service from an existing logger instance.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: belongs_to) — *AddMetadata adds a single key-value pair to the logger's metadata.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: belongs_to) — *Close closes the underlying logger idempotently and unregisters the GC finalizer.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: belongs_to) — *Flush drains any buffered log entries to the underlying sink without closing the logger.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Critical]] (method: belongs_to) — *Critical logs a message at Critical level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Debug]] (method: belongs_to) — *Debug logs a message at Debug level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Error]] (method: belongs_to) — *Error logs a message at Error level.*
@@ -58,7 +59,7 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Logout]] (method: belongs_to) — *Logout logs a message at Logout level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Report]] (method: belongs_to) — *Report logs a message at Report level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Schedule]] (method: belongs_to) — *Schedule logs a message at Schedule level.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetCallerSkip]] (method: belongs_to) — *It automatically adds 1 to the provided skip value to account for this facade layer.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetCallerSkip]] (method: belongs_to) — *It automatically adds 2 to the provided skip value to account for UniLog facade layers.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetLevel]] (method: belongs_to) — *SetLevel sets the current log level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetLocalNotifQueue]] (method: belongs_to) — *It performs a type assertion to find the appropriate wrapper that supports this.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetMetadata]] (method: belongs_to) — *SetMetadata replaces all existing metadata with the provided map.*
@@ -66,9 +67,11 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Trade]] (method: belongs_to) — *Trade logs a message at Trade level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Unwrap]] (method: belongs_to) — *This is used by internal utilities for high-performance sink access.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Warning]] (method: belongs_to) — *Warning logs a message at Warning level.*
-- [[universal-logger/src/logger/logger_handler.go.md|UniLog.formatMessageWithMetadata]] (method: belongs_to)
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.logInternal]] (method: belongs_to)
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.updateMetaSnapshotLocked]] (method: belongs_to)
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog]] (struct: belongs_to) — *UniLog wraps the flexible-logger library.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog]] (struct: defines_method) — *UniLog wraps the flexible-logger library.*
+- [[universal-logger/src/logger/logger_handler.go.md|metaSnapshot]] (struct: belongs_to)
 - [[universal-logger/src/logger/logger_handler_test.go.md|logger_handler_test.go]] (calls)
 - [[universal-logger/src/logger/logger_handler_test.go.md|logger_handler_test.go]] (same_package)
 <!-- SYNC:END -->

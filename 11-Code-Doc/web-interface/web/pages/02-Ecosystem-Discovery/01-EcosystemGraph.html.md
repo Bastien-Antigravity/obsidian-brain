@@ -42,6 +42,7 @@ Automatically generated mirror for `web-interface/web/pages/02-Ecosystem-Discove
 - [[web-interface/web/pages/02-Ecosystem-Discovery/01-EcosystemGraph.html.md|#toggle-labels (input)]] (element: belongs_to)
 - [[web-interface/web/pages/02-Ecosystem-Discovery/01-EcosystemGraph.html.md|#toggle-missing (input)]] (element: belongs_to)
 - [[web-interface/web/pages/02-Ecosystem-Discovery/01-EcosystemGraph.html.md|#toggle-orphans (input)]] (element: belongs_to)
+- [[web-interface/web/static/js/cytoscape-cose-bilkent.js.md|cytoscape-cose-bilkent.js]] (calls)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

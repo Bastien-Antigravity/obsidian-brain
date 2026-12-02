@@ -17,8 +17,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/config
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|controller.py]] (same_package)
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|get_config]] (function: calls) — *Retrieves a configuration value from the configuration loader.*
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|db_config.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get_db_config_service]] (function: calls) — *Singleton getter for DBConfigService.*

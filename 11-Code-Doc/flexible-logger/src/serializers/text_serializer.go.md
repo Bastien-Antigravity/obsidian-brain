@@ -30,8 +30,6 @@ tags:
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (imports)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (calls)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (imports)
-- [[flexible-logger/src/profiles/notif_logger.go.md|notif_logger.go]] (calls)
-- [[flexible-logger/src/profiles/notif_logger.go.md|notif_logger.go]] (imports)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (calls)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (imports)
 - [[flexible-logger/src/serializers/serializer_test.go.md|serializer_test.go]] (calls)

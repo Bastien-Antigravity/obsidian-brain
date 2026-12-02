@@ -21,6 +21,7 @@ tags:
 - [[flexible-logger/src/interfaces/sink.go.md|Sink]] (interface: belongs_to) — *Sink defines where log entries are written*
 - [[flexible-logger/src/profiles/audit.go.md|audit.go]] (imports)
 - [[flexible-logger/src/profiles/cloud_native.go.md|cloud_native.go]] (imports)
+- [[flexible-logger/src/profiles/common.go.md|common.go]] (imports)
 - [[flexible-logger/src/profiles/devel.go.md|devel.go]] (imports)
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (imports)
 - [[flexible-logger/src/profiles/minimal.go.md|minimal.go]] (imports)

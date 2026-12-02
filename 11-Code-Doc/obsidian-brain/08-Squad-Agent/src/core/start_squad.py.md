@@ -84,7 +84,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/start
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_config]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_logger]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|SetupTelegram]] (function: calls) — *Initializes dynamic Tele-Remote client, binds updates, and registers exit handlers.*
+- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|SetupTelegram]] (function: calls) — *Initializes dynamic Tele-Remote client, binds TLS/auth policy, and registers exit handlers.*
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|manager.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|server.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|start_async_server]] (function: calls) — *Launches the uvicorn web server and starts the auto-registration daemon thread.*

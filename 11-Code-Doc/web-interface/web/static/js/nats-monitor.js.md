@@ -23,10 +23,10 @@ Automatically generated mirror for `web-interface/web/static/js/nats-monitor.js`
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|ConnectionManager.log]] (method: calls)
 - [[web-interface/web/static/js/log-server-inspector.js.md|LogServerInspectorMFE.onUnmount]] (method: calls)
 - [[web-interface/web/static/js/log-server-inspector.js.md|log-server-inspector.js]] (same_package)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.calculateRate]] (method: defines_method)
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.escapeHTML]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatBytes]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatNumber]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatUptime]] (method: defines_method)
@@ -37,14 +37,14 @@ Automatically generated mirror for `web-interface/web/static/js/nats-monitor.js`
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.onMount]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderClientsTable]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderDiagnostics]] (method: defines_method)
-- [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderStreamsTable]] (method: defines_method) — *Counts on tabs*
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderStreamsTable]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.render]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.startPolling]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.stopPolling]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.switchTab]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.updateUI]] (method: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.computeRates]] (method: defines_method)
-- [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.fetchStats]] (method: defines_method) — *State Manager: NATS Stream & Polling Engine*
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.fetchStats]] (method: defines_method)
 - [[web-interface/web/static/lib/mfe/BastienMFEElement.js.md|BastienMFEElement.clearPollTimers]] (method: calls)
 - [[web-interface/web/static/lib/mfe/BastienMFEElement.js.md|BastienMFEElement.registerPoll]] (method: calls)
 - [[web-interface/web/static/lib/mfe/BastienMFEElement.js.md|BastienMFEElement]] (class: calls)
@@ -56,6 +56,7 @@ Automatically generated mirror for `web-interface/web/static/js/nats-monitor.js`
 ### 🔌 Consumers (Inbound)
 - [[web-interface/web/static/js/nats-monitor.js.md|Alias]] (class: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.calculateRate]] (method: belongs_to)
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.escapeHTML]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatBytes]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatNumber]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMetricsModel.formatUptime]] (method: belongs_to)
@@ -68,7 +69,7 @@ Automatically generated mirror for `web-interface/web/static/js/nats-monitor.js`
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.onMount]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderClientsTable]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderDiagnostics]] (method: belongs_to)
-- [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderStreamsTable]] (method: belongs_to) — *Counts on tabs*
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.renderStreamsTable]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.render]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.startPolling]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE.stopPolling]] (method: belongs_to)
@@ -77,7 +78,7 @@ Automatically generated mirror for `web-interface/web/static/js/nats-monitor.js`
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE]] (class: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSMonitorMFE]] (class: defines_method)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.computeRates]] (method: belongs_to)
-- [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.fetchStats]] (method: belongs_to) — *State Manager: NATS Stream & Polling Engine*
+- [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager.fetchStats]] (method: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager]] (class: belongs_to)
 - [[web-interface/web/static/js/nats-monitor.js.md|NATSStreamManager]] (class: defines_method)
 <!-- SYNC:END -->

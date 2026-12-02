@@ -13,8 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|i.sort]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|ConnectionManager.log]] (method: calls)
 - [[web-interface/web/static/js/mfe-loader.js.md|getSelectedBrain]] (function: calls)
 - [[web-interface/web/static/js/mfe-loader.js.md|mfe-loader.js]] (same_package)
 - [[web-interface/web/static/lib/utils/DomUtils.js.md|DomUtils.addClass]] (method: calls)

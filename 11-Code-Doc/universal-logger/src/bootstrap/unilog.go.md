@@ -17,7 +17,7 @@ tags:
 - [[universal-logger/src/config/config_handler.go.md|NewDistributedConfig]] (function: calls) — *NewDistributedConfig initializes a new configuration service.*
 - [[universal-logger/src/config/config_handler.go.md|config_handler.go]] (imports)
 - [[universal-logger/src/interfaces/models.go.md|models.go]] (imports)
-- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: calls) — *when the logger instance is about to be garbage collected.*
+- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: calls) — *NewUniLog initializes a new logger service from an existing logger instance.*
 - [[universal-logger/src/logger/logger_handler_test.go.md|logger_handler_test.go]] (imports)
 - [[universal-logger/src/logger/logger_handler_test.go.md|mockFlexLogger.SetLevel]] (method: calls)
 - [[universal-logger/src/utils/levels.go.md|GetLogLevel]] (function: calls) — *GetLogLevel converts string to Level.*

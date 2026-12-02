@@ -20,15 +20,12 @@ Automatically generated mirror for `web-interface/web/static/lib/prism/prism.js`
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|C]] (class: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|E]] (class: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|e]] (function: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|i.clone]] (method: calls)
 - [[web-interface/web/static/js/cytoscape-cose-bilkent.js.md|extend]] (function: calls)
 - [[web-interface/web/static/lib/prism/prism-module.js.md|highlightElement]] (function: calls)
 - [[web-interface/web/static/lib/prism/prism-module.js.md|prism-module.js]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[web-interface/web/static/js/cytoscape-cose-bilkent.js.md|cytoscape-cose-bilkent.js]] (calls)
 - [[web-interface/web/static/lib/prism/prism-module.js.md|prism-module.js]] (imports)
 - [[web-interface/web/static/lib/prism/prism.js.md|c]] (function: belongs_to)
 - [[web-interface/web/static/lib/prism/prism.js.md|i]] (function: belongs_to)

@@ -33,6 +33,9 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/trace.py.md|trace.py]] (same_package)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|MAX_PAYLOAD_SUMMARY_BYTES]] (constant: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|_REDACTED_ENC_TOKEN]] (constant: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|_format_iso_ts]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|_reporter_loop]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|configure_from_config]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|get_local_service]] (function: belongs_to) — *Returns the canonical service identifier for this Python process.*
@@ -43,6 +46,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|record_event]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|record_mcp_tool_call]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|reset]] (function: belongs_to) — *Clears all recorded edges (useful for unit tests).*
+- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|sanitize_payload_summary]] (function: belongs_to) — *Redacts ENC(...) secret tokens and caps summary length to 256 bytes.*
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|set_enabled]] (function: belongs_to) — *Switches real-time connection tracking ON or OFF.*
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|set_local_service]] (function: belongs_to) — *Sets the canonical service identifier for this Python process.*
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|set_web_hub_url]] (function: belongs_to) — *Sets the base HTTP URL for the central WireTap ingestion hub.*

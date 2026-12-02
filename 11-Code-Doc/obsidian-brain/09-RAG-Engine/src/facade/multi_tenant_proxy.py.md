@@ -23,6 +23,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/mult
 - [[obsidian-brain/09-RAG-Engine/src/models/metadata.py.md|metadata.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|set]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|encode_queries]] (function: calls) — *Encodes query texts once into float vectors for reuse across multiple schemas.*
 - [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_pg_pool]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|pg_pool.py]] (imports)
 
@@ -41,6 +42,8 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/mult
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_get_db]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_get_service]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_get_store]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_probe]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_query_schema]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_resolve_schema]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_resolve_schema_from_id]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|_split_cross_platform_parts]] (function: belongs_to) — *Splits path into components cross-platform on Windows, macOS, and Linux without manual replace.*
@@ -65,6 +68,8 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/mult
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|insert_edge]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|insert_node]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|is_file_changed]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|ping]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|ping]] (function: belongs_to) — *Runs a lightweight SELECT 1 probe on the shared PostgreSQL pool.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|query]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|register_active_schema]] (function: belongs_to) — *Dynamically register a newly accessed or created schema in the active schema cache.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|register_link]] (function: belongs_to)

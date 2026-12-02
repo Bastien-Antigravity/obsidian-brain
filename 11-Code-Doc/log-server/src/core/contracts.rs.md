@@ -23,7 +23,7 @@ Automatically generated mirror for `log-server/src/core/contracts.rs`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls) — *Override the gRPC bind host verbatim*
+- [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls)
 - [[log-server/src/config/config.rs.md|Config]] (struct: calls) — *Server configuration*
 - [[log-server/src/config/config.rs.md|config.rs]] (imports)
 - [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.new]] (method: calls) — *Create new ring buffer with given capacity and internal broadcast channel*

@@ -23,6 +23,12 @@ Automatically generated mirror for `universal-logger/unilog/cpp/test_unilog.cpp`
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_DEBUG]] (macro: calls)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_ERROR]] (macro: calls)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_INFO]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_LOGON]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_LOGOUT]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_REPORT]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_SCHEDULE]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_STREAM]] (macro: calls)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_TRADE]] (macro: calls)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_WARNING]] (macro: calls)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.add_metadata]] (method: calls)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.get_config]] (method: calls)
@@ -35,5 +41,5 @@ Automatically generated mirror for `universal-logger/unilog/cpp/test_unilog.cpp`
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[universal-logger/unilog/cpp/test_unilog.cpp.md|main]] (function: belongs_to) — *include <string>*
+- [[universal-logger/unilog/cpp/test_unilog.cpp.md|main]] (function: belongs_to) — *include <unistd.h>*
 <!-- SYNC:END -->

@@ -24,6 +24,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/rest/rest_h
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|RAGRESTHandler]] (class: belongs_to) — *REST API Handler mapping config and status queries to RAGController.*
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|__init__]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|_runner]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|get_code_dependencies]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|get_config]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|get_contracts]] (function: belongs_to)
@@ -34,11 +35,13 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/rest/rest_h
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|list_workspaces]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|purge_vault]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|query_rag]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|rebuild_index_api]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|register_routes]] (function: belongs_to) — *Registers the REST routes to the FastAPI application mux.*
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|register_workspace]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|search_code_symbols]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|set_config]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|sync_code_docs]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|toggle_watcher]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|unregister_workspace]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (imports)

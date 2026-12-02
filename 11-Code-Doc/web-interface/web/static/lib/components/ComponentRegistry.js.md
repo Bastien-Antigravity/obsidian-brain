@@ -13,7 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/WebSocketClient.js.md|EventEmitter.emit]] (method: calls)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|BaseComponent.#readDataAttrs]] (method: defines_method)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|BaseComponent._subscribe]] (method: defines_method)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|BaseComponent.mount]] (method: defines_method)
@@ -34,7 +33,6 @@ tags:
 - [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.get]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/market-observer.js.md|market-observer.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (imports)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|BaseComponent.#readDataAttrs]] (method: belongs_to)

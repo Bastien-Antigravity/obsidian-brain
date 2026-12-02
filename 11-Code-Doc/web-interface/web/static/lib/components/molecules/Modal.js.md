@@ -20,7 +20,6 @@ Automatically generated mirror for `web-interface/web/static/lib/components/mole
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/WebSocketClient.js.md|EventEmitter.emit]] (method: calls)
 - [[web-interface/web/static/lib/components/molecules/Modal.js.md|Modal._handleBackdropClick]] (method: defines_method)
 - [[web-interface/web/static/lib/components/molecules/Modal.js.md|Modal._handleKeyDown]] (method: defines_method)
 - [[web-interface/web/static/lib/components/molecules/Modal.js.md|Modal.close]] (method: defines_method)
@@ -33,7 +32,6 @@ Automatically generated mirror for `web-interface/web/static/lib/components/mole
 - [[web-interface/web/static/lib/utils/DomUtils.js.md|DomUtils.addClass]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/base.js.md|base.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (imports)
 - [[web-interface/web/static/lib/components/molecules/Modal.js.md|Modal._handleBackdropClick]] (method: belongs_to)

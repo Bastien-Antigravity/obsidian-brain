@@ -25,6 +25,7 @@ Automatically generated mirror for `config-server/src/telegram/manager_test.go`.
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
+- [[config-server/src/telegram/manager.go.md|MenuManager.BuildActions]] (method: calls) — *BuildActions constructs the deterministic Telegram action hierarchy from the current configuration map.*
 - [[config-server/src/telegram/manager.go.md|MenuManager.RebuildMenu]] (method: calls) — *RebuildMenu dynamically pulls the configuration map and registers it with the TeleClient.*
 - [[config-server/src/telegram/manager.go.md|NewMenuManager]] (function: calls) — *NewMenuManager creates a new MenuManager.*
 - [[config-server/src/telegram/manager.go.md|manager.go]] (same_package)

@@ -21,13 +21,14 @@ Automatically generated mirror for `safe-socket/src/factory/socket_factory.go`.
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/facade/socket_client.go.md|NewSocketClient]] (function: calls)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: calls)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls) — *If MaxRetries > 0, it will attempt reconnection on failure.*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls) — *Backoff and reconnection orchestration are delegated to higher layers (e.g. conn_manager).*
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/facade/socket_server.go.md|NewSocketServer]] (function: calls) — *NewSocketServer creates a new instance of SocketServer.*
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
+- [[safe-socket/src/models/hybrid_timeout.go.md|IsDockerRuntime]] (function: calls) — *IsDockerRuntime detects containerized execution from DOCKER_ENV or CONTAINER environment markers.*
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
-- [[safe-socket/src/profiles/shm_profile.go.md|NewShmHelloProfile]] (function: calls)
-- [[safe-socket/src/profiles/shm_profile.go.md|NewShmProfile]] (function: calls)
+- [[safe-socket/src/profiles/shm_profile.go.md|NewShmHelloProfileWithIdentity]] (function: calls) — *NewShmHelloProfileWithIdentity creates a Hello-enabled SHM profile with distinct identity name and file path.*
+- [[safe-socket/src/profiles/shm_profile.go.md|NewShmProfileWithIdentity]] (function: calls) — *NewShmProfileWithIdentity creates a raw SHM profile with distinct identity name and file path.*
 - [[safe-socket/src/profiles/tcp_client_profile.go.md|NewTcpClientProfile]] (function: calls) — *NewTcpClientProfile creates a new instance of a TCP profile without a protocol.*
 - [[safe-socket/src/profiles/tcp_client_profile.go.md|NewTcpHelloClientProfile]] (function: calls) — *NewTcpHelloClientProfile creates a new instance of a TCP profile with the Hello protocol.*
 - [[safe-socket/src/profiles/tcp_server_profile.go.md|NewTcpHelloServerProfile]] (function: calls) — *NewTcpHelloServerProfile creates a new instance of a TCP server profile with the Hello protocol.*
@@ -45,7 +46,11 @@ Automatically generated mirror for `safe-socket/src/factory/socket_factory.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/cmd/test/deadline_test.go.md|deadline_test.go]] (calls)
+- [[safe-socket/src/factory/socket_factory.go.md|CreateClientWithConfig]] (function: belongs_to) — *CreateClientWithConfig creates a role-segregated ClientSocket with explicit configuration.*
+- [[safe-socket/src/factory/socket_factory.go.md|CreateClient]] (function: belongs_to) — *CreateClient creates a role-segregated ClientSocket using unified hybrid defaults.*
 - [[safe-socket/src/factory/socket_factory.go.md|CreateOpenSocket]] (function: belongs_to) — *CreateOpenSocket constructs a Socket based on the provided parameters and opens/listens it.*
+- [[safe-socket/src/factory/socket_factory.go.md|CreateServerWithConfig]] (function: belongs_to) — *CreateServerWithConfig creates a role-segregated ServerSocket with explicit configuration.*
+- [[safe-socket/src/factory/socket_factory.go.md|CreateServer]] (function: belongs_to) — *CreateServer creates a role-segregated ServerSocket using unified hybrid defaults.*
 - [[safe-socket/src/factory/socket_factory.go.md|CreateSocket]] (function: belongs_to) — *Useful for connection pools or when deferred connection is required.*
 - [[safe-socket/src/factory/socket_factory.go.md|CreateWithConfig]] (function: belongs_to) — *- autoConnect: if true, automatically calls Open() / Listen()*
 - [[safe-socket/src/factory/socket_factory.go.md|Create]] (function: belongs_to) — *An interfaces.Socket which can be used to Send/Receive (Client) or Accept (Server).*
@@ -54,6 +59,7 @@ Automatically generated mirror for `safe-socket/src/factory/socket_factory.go`.
 - [[safe-socket/src/factory/socket_factory.go.md|DefaultShmHandshakeTimeout]] (constant: belongs_to) — *DefaultShmHandshakeTimeout is used for Shared Memory (SHM)*
 - [[safe-socket/src/factory/socket_factory.go.md|createProfile]] (function: belongs_to)
 - [[safe-socket/src/factory/socket_factory.go.md|parseSocketType]] (function: belongs_to)
+- [[safe-socket/src/factory/socket_factory.go.md|prepareProfileAndConfig]] (function: belongs_to)
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (same_package)
 <!-- SYNC:END -->

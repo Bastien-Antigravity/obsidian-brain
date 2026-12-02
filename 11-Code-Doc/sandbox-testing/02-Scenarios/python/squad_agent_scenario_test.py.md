@@ -30,9 +30,9 @@ Automatically generated mirror for `sandbox-testing/02-Scenarios/python/squad_ag
 - [[sandbox-testing/02-Scenarios/python/rag_db_secrets_encryption_test.py.md|rag_db_secrets_encryption_test.py]] (same_package)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|MockConfig]] (class: belongs_to) — *Mock dynamic AppConfig*
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|RAG_ENGINE_DIR]] (constant: belongs_to)
-- [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|SANDBOX_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|SANDBOX_DIR]] (constant: belongs_to) — *Resolve paths to ecosystem dependencies*
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|SQUAD_AGENT_DIR]] (constant: belongs_to)
-- [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|TEST_DIR]] (constant: belongs_to) — *Resolve paths to ecosystem dependencies*
+- [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|TEST_DIR]] (constant: belongs_to)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|TOOLBOX_DIR]] (constant: belongs_to)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|WORKSPACE_ROOT]] (constant: belongs_to)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|decrypt_secret]] (function: belongs_to)

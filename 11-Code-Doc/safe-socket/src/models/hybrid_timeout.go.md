@@ -21,6 +21,8 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (calls)
+- [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (calls)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
 - [[safe-socket/src/models/hybrid_timeout.go.md|DefaultUDPIdleTimeout]] (constant: belongs_to) — *DefaultUDPIdleTimeout bounds single-datagram UDP socket reads/writes.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPClientHeartbeat]] (constant: belongs_to) — *DockerTCPClientHeartbeat satisfies the 2.5x safety ratio for DockerTCPClientIdleTimeout.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPClientIdleTimeout]] (constant: belongs_to) — *DockerTCPClientIdleTimeout drives a 12s (30s / 2.5) client heartbeat to prevent conntrack eviction.*
@@ -29,7 +31,7 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout.go`.
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPClientHeartbeat]] (constant: belongs_to) — *LocalTCPClientHeartbeat satisfies the 2.5x safety ratio for LocalTCPClientIdleTimeout.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPClientIdleTimeout]] (constant: belongs_to) — *LocalTCPClientIdleTimeout drives a 24s (60s / 2.5) client heartbeat on native loopback hosts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPServerIdleTimeout]] (constant: belongs_to) — *LocalTCPServerIdleTimeout bounds zombie sockets on native loopback hosts.*
-- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: belongs_to) — *and infinite reconnect resilience (MaxRetries: -1) for clients.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: belongs_to) — *NewHybridSocketConfig constructs a SocketConfig pre-populated with hybrid transport/mode timeouts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolveHybridTimeouts]] (function: belongs_to) — *profile/transport name, socket role ("client" or "server"), and deployment mode (isDocker).*
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (calls)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (same_package)

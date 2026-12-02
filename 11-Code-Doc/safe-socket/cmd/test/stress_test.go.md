@@ -19,6 +19,8 @@ Automatically generated mirror for `safe-socket/cmd/test/stress_test.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (same_package)
+- [[safe-socket/cmd/test/factory_test.go.md|freeTCPAddr]] (function: calls)
 - [[safe-socket/cmd/test/identity_test.go.md|MockTransport.Close]] (method: calls)
 - [[safe-socket/cmd/test/identity_test.go.md|MockTransport.ReadMessage]] (method: calls)
 - [[safe-socket/cmd/test/identity_test.go.md|MockTransport.Write]] (method: calls)

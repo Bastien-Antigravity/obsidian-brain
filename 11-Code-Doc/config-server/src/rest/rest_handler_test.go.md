@@ -66,6 +66,7 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerContractsEndpoint]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerRejectsWrongMethods]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerServesStaticMFEAndCORSPreflight]] (function: belongs_to)
+- [[config-server/src/rest/rest_handler_test.go.md|TestHandler_DeleteConfigAndValidation]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandler_SetConfig_OCCConflict]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.DeleteConfig]] (method: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.GetConfig]] (method: belongs_to)

@@ -24,18 +24,24 @@ Automatically generated mirror for `safe-socket/safe_socket.go`.
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout.go.md|IsDockerRuntime]] (function: calls) — *IsDockerRuntime detects containerized execution from DOCKER_ENV or CONTAINER environment markers.*
-- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: calls) — *and infinite reconnect resilience (MaxRetries: -1) for clients.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: calls) — *NewHybridSocketConfig constructs a SocketConfig pre-populated with hybrid transport/mode timeouts.*
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
 - [[safe-socket/src/schemas/messages.capnp.go.md|messages.capnp.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (calls)
+- [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (imports)
 - [[safe-socket/cmd/test/identity_test.go.md|identity_test.go]] (calls)
 - [[safe-socket/cmd/test/identity_test.go.md|identity_test.go]] (imports)
 - [[safe-socket/cmd/test/matrix_server/main.go.md|main.go]] (calls)
 - [[safe-socket/cmd/test/matrix_server/main.go.md|main.go]] (imports)
 - [[safe-socket/cmd/test/probe_resilience_test.go.md|probe_resilience_test.go]] (calls)
 - [[safe-socket/cmd/test/probe_resilience_test.go.md|probe_resilience_test.go]] (imports)
+- [[safe-socket/safe_socket.go.md|CreateClientWithConfig]] (function: belongs_to) — *CreateClientWithConfig creates a role-segregated ClientSocket with explicit configuration.*
+- [[safe-socket/safe_socket.go.md|CreateClient]] (function: belongs_to) — *CreateClient creates a role-segregated ClientSocket using hybrid defaults.*
 - [[safe-socket/safe_socket.go.md|CreateHybrid]] (function: belongs_to) — *hybrid timeouts (0 on SHM; 10m/60s on local TCP; 3m/30s on Docker TCP with 2.5x auto-heartbeats).*
+- [[safe-socket/safe_socket.go.md|CreateServerWithConfig]] (function: belongs_to) — *CreateServerWithConfig creates a role-segregated ServerSocket with explicit configuration.*
+- [[safe-socket/safe_socket.go.md|CreateServer]] (function: belongs_to) — *CreateServer creates a role-segregated ServerSocket using hybrid defaults.*
 - [[safe-socket/safe_socket.go.md|CreateWithConfig]] (function: belongs_to) — *Use this to set Deadlines or other advanced config options.*
 - [[safe-socket/safe_socket.go.md|Create]] (function: belongs_to) — *- autoConnect: if true, immediately calls Open() / Listen()*
 - [[safe-socket/safe_socket.go.md|DroppedTelemetryEvents]] (function: belongs_to) — *DroppedTelemetryEvents returns the count of dropped events due to buffer saturation.*
@@ -50,9 +56,9 @@ Automatically generated mirror for `safe-socket/safe_socket.go`.
 - [[safe-socket/safe_socket.go.md|TelemetryEventDisconnect]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventRead]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventWrite]] (constant: belongs_to)
-- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to)
-- [[safe-socket/safe_socket.go.md|TransportSHM]] (constant: belongs_to)
-- [[safe-socket/safe_socket.go.md|TransportUDP]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to) — *Explicitly export Transport/Protocol constants via variables or just let users import interfaces?*
+- [[safe-socket/safe_socket.go.md|TransportSHM]] (constant: belongs_to) — *but aliasing commonly used ones is nicer.*
+- [[safe-socket/safe_socket.go.md|TransportUDP]] (constant: belongs_to) — *For a simple lib, letting them import "https://github.com/Bastien-Antigravity/safe-socket/src/interfaces" is okay,*
 - [[safe-socket/safe_socket.go.md|WrapConnectionWithTelemetry]] (function: belongs_to) — *or wraps it with TelemetryConnection if telemetry is enabled.*
 - [[safe-socket/src/cgo_bridge/socket.go.md|socket.go]] (imports)
 <!-- SYNC:END -->

@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `notif-server/cmd/libnotif/main.go`.
 
 > **Essential Process**:
-> CGO shared library bridge exporting C ABI functions for dispatching direct, multi-channel notifications to notif-server over gRPC (Port 1027).
+> CGO shared library bridge exporting C ABI functions for dispatching direct, multi-channel notifications to notif-server over gRPC (Port 1027). Failure Policy: Fail-Fast on empty target address; evict broken gRPC channels on transport failure and record thread-local C error diagnostics.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -34,6 +34,7 @@ Automatically generated mirror for `notif-server/cmd/libnotif/main.go`.
 - [[notif-server/cmd/libnotif/main.go.md|Notif_GetLastError]] (function: belongs_to) — *export Notif_GetLastError*
 - [[notif-server/cmd/libnotif/main.go.md|Notif_SendWithTimeout]] (function: belongs_to) — *export Notif_SendWithTimeout*
 - [[notif-server/cmd/libnotif/main.go.md|Notif_Send]] (function: belongs_to) — *export Notif_Send*
+- [[notif-server/cmd/libnotif/main.go.md|evictClient]] (function: belongs_to)
 - [[notif-server/cmd/libnotif/main.go.md|getOrInitClient]] (function: belongs_to)
 - [[notif-server/cmd/libnotif/main.go.md|main]] (function: belongs_to)
 - [[notif-server/cmd/libnotif/main.go.md|setLastError]] (function: belongs_to)

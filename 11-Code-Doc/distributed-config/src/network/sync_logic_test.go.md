@@ -19,13 +19,17 @@ Automatically generated mirror for `distributed-config/src/network/sync_logic_te
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls) — *Returns an empty string if not found.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.GetLastSeenVersion]] (method: calls)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: calls)
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: calls)
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnLiveConfUpdate]] (method: calls)
 - [[distributed-config/src/network/proto_handler.go.md|NewConfigHandler]] (function: calls)
 - [[distributed-config/src/network/proto_handler.go.md|proto_handler.go]] (same_package)
 - [[distributed-config/src/schemas/config.pb.go.md|config.pb.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/network/sync_logic_test.go.md|TestMergeBugReproduction]] (function: belongs_to)
+- [[distributed-config/src/network/sync_logic_test.go.md|TestProtoHandler_ServerRestartResetAndAckDedup]] (function: belongs_to)
 <!-- SYNC:END -->

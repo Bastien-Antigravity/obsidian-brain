@@ -23,12 +23,9 @@ Automatically generated mirror for `tele-remote/src/models/ui_types.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[tele-remote/src/models/ui_types.go.md|BtnCancel]] (constant: belongs_to)
-- [[tele-remote/src/models/ui_types.go.md|BtnCloseAll]] (constant: belongs_to)
-- [[tele-remote/src/models/ui_types.go.md|BtnConfirmCloseAll]] (constant: belongs_to)
 - [[tele-remote/src/models/ui_types.go.md|BtnConfirmPowerOff]] (constant: belongs_to)
 - [[tele-remote/src/models/ui_types.go.md|BtnPowerOff]] (constant: belongs_to)
 - [[tele-remote/src/models/ui_types.go.md|CmdPowerOff]] (constant: belongs_to)
-- [[tele-remote/src/models/ui_types.go.md|CmdStop]] (constant: belongs_to)
 - [[tele-remote/src/models/ui_types.go.md|CommandButton]] (struct: belongs_to) — *CommandButton represents a single button in a row*
 - [[tele-remote/src/models/ui_types.go.md|CommandMenu]] (struct: belongs_to) — *CommandMenu represents a structured Telegram keyboard mapping*
 - [[tele-remote/src/models/ui_types.go.md|CommandRow]] (struct: belongs_to) — *CommandRow represents a single row of buttons in a menu*

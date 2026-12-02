@@ -79,10 +79,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/aut
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|list_incidents]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|record_strike]] (function: belongs_to) — *Records a repair/restart strike; returns (is_now_frozen, count_in_window).*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|reject_incident]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|resolve_incident]] (function: belongs_to) — *Marks an active incident manually resolved without applying automated restarts.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|resolve_incident]] (function: belongs_to) — *Matches watchdog-agent's ResolveIncidentSubject NATS partitioning convention.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|resolve_incident_subject]] (function: belongs_to) — *Matches watchdog-agent's ResolveIncidentSubject NATS partitioning convention.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|set_enabled]] (function: belongs_to) — *Enables or disables autonomous AutoRepair incident triage dynamically on the fly.*
-- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|start]] (function: belongs_to) — *Verifies schema readiness, hydrates open incidents, and subscribes to NATS incident alerts.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|start]] (function: belongs_to) — *Enforces the 3-strike sliding window circuit breaker per (brain_id, service_name).*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|status_snapshot]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|stop]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|to_dict]] (function: belongs_to)

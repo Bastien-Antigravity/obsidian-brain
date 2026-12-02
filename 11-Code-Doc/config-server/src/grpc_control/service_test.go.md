@@ -24,6 +24,10 @@ Automatically generated mirror for `config-server/src/grpc_control/service_test.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.IsRunning]] (method: calls) — *IsRunning returns whether the gRPC server is running*
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Start]] (method: calls) — *Start starts the gRPC server (Non-blocking)*
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Stop]] (method: calls) — *Stop gracefully stops the gRPC server*
+- [[config-server/src/grpc_control/grpc_service.go.md|grpc_service.go]] (same_package)
 - [[config-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance*
 - [[config-server/src/grpc_control/service.go.md|service.go]] (same_package)
 - [[config-server/src/grpc_control/service_test.go.md|mockConfigController.DeleteConfig]] (method: defines_method)
@@ -40,7 +44,10 @@ Automatically generated mirror for `config-server/src/grpc_control/service_test.
 - [[config-server/src/grpc_control/service_test.go.md|mockLogger.Error]] (method: defines_method)
 - [[config-server/src/grpc_control/service_test.go.md|mockLogger.Info]] (method: defines_method)
 - [[config-server/src/grpc_control/service_test.go.md|mockLogger.Warning]] (method: defines_method)
+- [[config-server/src/server/controller.go.md|controller.go]] (imports)
+- [[config-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Config Server.*
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
+- [[config-server/src/store/store.go.md|NewStore]] (function: calls) — *NewStore initializes a new Store with an empty config.*
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/grpc_control/config_server_grpc.pb.go.md|config_server_grpc.pb.go]] (calls)
@@ -49,11 +56,13 @@ Automatically generated mirror for `config-server/src/grpc_control/service_test.
 - [[config-server/src/grpc_control/grpc_service.go.md|grpc_service.go]] (same_package)
 - [[config-server/src/grpc_control/service.go.md|service.go]] (calls)
 - [[config-server/src/grpc_control/service.go.md|service.go]] (same_package)
+- [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_DeleteAndOCCConflict]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_GetConfig]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_GetStatus]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_ListConfig]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_ReloadAndPersist]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|TestControlServiceImpl_SetConfig]] (function: belongs_to)
+- [[config-server/src/grpc_control/service_test.go.md|TestGRPCService_StartStopLifecycleRace]] (function: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|mockConfigController.DeleteConfig]] (method: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|mockConfigController.GetConfig]] (method: belongs_to)
 - [[config-server/src/grpc_control/service_test.go.md|mockConfigController.GetStatus]] (method: belongs_to)

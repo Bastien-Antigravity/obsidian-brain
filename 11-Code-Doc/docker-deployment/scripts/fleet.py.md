@@ -45,7 +45,7 @@ tags:
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_all]] (function: calls) — *Terminate all services across Docker and Native.*
 - [[docker-deployment/scripts/operations.py.md|stop_docker]] (function: calls) — *Stop all Docker containers (compose fleet across modes, local databases, and standalone infra) [DD-01].*
-- [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with full per-service visibility.*
+- [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with graceful SIGTERM drain before SIGKILL escalation.*
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet.py.md|DEPLOY_DIR]] (constant: belongs_to)

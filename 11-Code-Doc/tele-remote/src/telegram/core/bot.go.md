@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `tele-remote/src/telegram/core/bot.go`.
 
 > **Essential Process**:
-> Manages the Telegram Bot lifecycle, ChatID authorization middleware, non-blocking telemetry broadcast worker, and session-safe in-memory state registry for connected microservices.
+> Manages the Telegram Bot lifecycle, ChatID authorization middleware, non-blocking telemetry broadcast worker, and session-safe in-memory state registry for connected microservices. Failure Policy: Drop-Oldest + WARNING on telemetry queue saturation; Reject + WARNING on unauthorized sender.
 
 ## 🏗️ Architectural Context
 
@@ -27,13 +27,15 @@ Automatically generated mirror for `tele-remote/src/telegram/core/bot.go`.
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.LoggingMiddleware]] (method: defines_method) — *LoggingMiddleware intercepts all incoming messages for auditing.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.OnDisconnect]] (method: defines_method) — *preventing a late disconnect from an older stream from deleting a newly reconnected session.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.OnTelemetry]] (method: defines_method) — *OnTelemetry enqueues incoming logs or events non-blockingly for asynchronous delivery to the admin chat.*
-- [[tele-remote/src/telegram/core/bot.go.md|Bot.Send]] (method: defines_method) — *Send wraps tb.Context.Send to intercept and log all outgoing responses.*
+- [[tele-remote/src/telegram/core/bot.go.md|Bot.Send]] (method: defines_method) — *Send wraps tb.Context.Send to intercept and log all outgoing responses without dumping raw binary structs.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.SetBurstLimit]] (method: defines_method) — *SetBurstLimit dynamically updates the RateLimiter's maximum burst threshold.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.Start]] (method: defines_method) — *Start begins polling and shuts down cleanly when ctx is cancelled.*
+- [[tele-remote/src/telegram/core/bot.go.md|Bot.Stop]] (method: defines_method) — *Stop gracefully halts Telegram polling, drains the telemetry worker queue, and awaits worker completion.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.runTelemetryWorker]] (method: defines_method)
 - [[tele-remote/src/telegram/core/bot.go.md|keepAliveTransport.RoundTrip]] (method: defines_method)
 - [[tele-remote/src/telegram/core/bot_test.go.md|MockLogger.Error]] (method: calls)
 - [[tele-remote/src/telegram/core/bot_test.go.md|MockLogger.Info]] (method: calls)
+- [[tele-remote/src/telegram/core/bot_test.go.md|MockLogger.Logout]] (method: calls)
 - [[tele-remote/src/telegram/core/bot_test.go.md|MockLogger.Warning]] (method: calls)
 - [[tele-remote/src/telegram/core/bot_test.go.md|bot_test.go]] (same_package)
 - [[tele-remote/src/telegram/core/bot_test.go.md|fakeContext.Callback]] (method: calls)
@@ -53,9 +55,10 @@ Automatically generated mirror for `tele-remote/src/telegram/core/bot.go`.
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.LoggingMiddleware]] (method: belongs_to) — *LoggingMiddleware intercepts all incoming messages for auditing.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.OnDisconnect]] (method: belongs_to) — *preventing a late disconnect from an older stream from deleting a newly reconnected session.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.OnTelemetry]] (method: belongs_to) — *OnTelemetry enqueues incoming logs or events non-blockingly for asynchronous delivery to the admin chat.*
-- [[tele-remote/src/telegram/core/bot.go.md|Bot.Send]] (method: belongs_to) — *Send wraps tb.Context.Send to intercept and log all outgoing responses.*
+- [[tele-remote/src/telegram/core/bot.go.md|Bot.Send]] (method: belongs_to) — *Send wraps tb.Context.Send to intercept and log all outgoing responses without dumping raw binary structs.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.SetBurstLimit]] (method: belongs_to) — *SetBurstLimit dynamically updates the RateLimiter's maximum burst threshold.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.Start]] (method: belongs_to) — *Start begins polling and shuts down cleanly when ctx is cancelled.*
+- [[tele-remote/src/telegram/core/bot.go.md|Bot.Stop]] (method: belongs_to) — *Stop gracefully halts Telegram polling, drains the telemetry worker queue, and awaits worker completion.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.runTelemetryWorker]] (method: belongs_to)
 - [[tele-remote/src/telegram/core/bot.go.md|Bot]] (struct: belongs_to) — *Bot holds the Telegram connection, config, non-blocking telemetry queue, and live state registry.*
 - [[tele-remote/src/telegram/core/bot.go.md|Bot]] (struct: defines_method) — *Bot holds the Telegram connection, config, non-blocking telemetry queue, and live state registry.*
@@ -63,6 +66,7 @@ Automatically generated mirror for `tele-remote/src/telegram/core/bot.go`.
 - [[tele-remote/src/telegram/core/bot.go.md|GetConvKey]] (function: belongs_to) — *falling back to UserID: 0 when c.Sender() is nil.*
 - [[tele-remote/src/telegram/core/bot.go.md|MaskChatID]] (function: belongs_to) — *(e.g. "...3982") to prevent plaintext credential leakage in logs and telemetry.*
 - [[tele-remote/src/telegram/core/bot.go.md|NewBot]] (function: belongs_to) — *NewBot registers Telebot settings, initializes memory maps, and starts the background telemetry worker.*
+- [[tele-remote/src/telegram/core/bot.go.md|SetTestRoundTripper]] (function: belongs_to) — *SetTestRoundTripper overrides the base HTTP RoundTripper used by NewBot during unit tests.*
 - [[tele-remote/src/telegram/core/bot.go.md|keepAliveTransport.RoundTrip]] (method: belongs_to)
 - [[tele-remote/src/telegram/core/bot.go.md|keepAliveTransport]] (struct: belongs_to) — *causing Go's persistConn.readLoop to tear down warm TCP/TLS keep-alive connections.*
 - [[tele-remote/src/telegram/core/bot.go.md|keepAliveTransport]] (struct: defines_method) — *causing Go's persistConn.readLoop to tear down warm TCP/TLS keep-alive connections.*

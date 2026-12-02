@@ -13,11 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/html/CV.html.md|transform]] (function: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/WebSocketClient.js.md|EventEmitter.emit]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|i.sort]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|y]] (class: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|ConnectionManager.log]] (method: calls)
 - [[web-interface/src/logclient/log_service.pb.go.md|x]] (struct: calls)
 - [[web-interface/web/static/lib/utils/DomUtils.js.md|done]] (function: calls)
 - [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.get]] (method: calls)

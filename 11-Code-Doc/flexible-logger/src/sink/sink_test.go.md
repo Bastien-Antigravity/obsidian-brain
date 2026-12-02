@@ -18,11 +18,11 @@ tags:
 - [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: calls) — *Reset clears the LogEntry for reuse.*
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: calls) — *DroppedCount returns the total number of log entries dropped due to buffer saturation.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: calls) — *SetDrainTimeout overrides the maximum duration Close() will wait for the buffer to drain.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: calls) — *SetDropAlertInterval overrides the minimum duration between throttled buffer-drop alerts (default 60s).*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls) — *SetDropNotifier attaches a Notifier (e.g., RemoteNotifier / Telegram) to receive throttled buffer saturation alerts.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: calls) — *SetOnDropAlert registers an optional callback invoked at most once per dropAlertInterval when logs are dropped.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: calls) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: calls)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: calls)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: calls)
 - [[flexible-logger/src/sink/async.go.md|NewAsyncSink]] (function: calls)
 - [[flexible-logger/src/sink/async.go.md|async.go]] (same_package)
 - [[flexible-logger/src/sink/multi.go.md|NewMultiSink]] (function: calls)

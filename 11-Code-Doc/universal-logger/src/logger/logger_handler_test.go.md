@@ -21,9 +21,10 @@ Automatically generated mirror for `universal-logger/src/logger/logger_handler_t
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/src/interfaces/models.go.md|models.go]] (imports)
-- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: calls) — *when the logger instance is about to be garbage collected.*
+- [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: calls) — *NewUniLog initializes a new logger service from an existing logger instance.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: calls) — *AddMetadata adds a single key-value pair to the logger's metadata.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.GetMetadata]] (method: calls) — *GetMetadata returns a thread-safe copy of the logger's metadata.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetLocalNotifQueue]] (method: calls) — *It performs a type assertion to find the appropriate wrapper that supports this.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.SetMetadata]] (method: calls) — *SetMetadata replaces all existing metadata with the provided map.*
 - [[universal-logger/src/logger/logger_handler.go.md|logger_handler.go]] (same_package)
 - [[universal-logger/src/logger/logger_handler_test.go.md|capturingSink.Close]] (method: defines_method)
@@ -53,6 +54,8 @@ Automatically generated mirror for `universal-logger/src/logger/logger_handler_t
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
+- [[universal-logger/src/logger/logger_handler_test.go.md|TestUniLog_CallerAttribution_PointsToCallerNotFacade]] (function: belongs_to)
+- [[universal-logger/src/logger/logger_handler_test.go.md|TestUniLog_Close_UnbindsNotifQueueWithoutPanic]] (function: belongs_to)
 - [[universal-logger/src/logger/logger_handler_test.go.md|TestUniLog_DynamicLevelFiltering_Unit]] (function: belongs_to)
 - [[universal-logger/src/logger/logger_handler_test.go.md|TestUniLog_LogWithCaller_ModuleFallback]] (function: belongs_to)
 - [[universal-logger/src/logger/logger_handler_test.go.md|TestUniLog_LogWithCaller_PreservesDetails]] (function: belongs_to)

@@ -21,7 +21,7 @@ tags:
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|distconf_bridge.go]] (calls)
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|distconf_bridge.go]] (same_package)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: belongs_to) — *FacadeSession holds the state for a single library instantiation.*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: belongs_to) — *export UniLog_Close*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: belongs_to) — *export UniLog_Init*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|main]] (function: belongs_to)

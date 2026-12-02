@@ -31,6 +31,8 @@ Automatically generated mirror for `watchdog-agent/src/shipper/db.go`.
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (calls)
+- [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (calls)
+- [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (same_package)
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: belongs_to) — *Close closes the underlying database pool.*
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: belongs_to) — *EnsureSchema creates schema 'watchdog_agent', table 'fleet_error_logs', hypertable, and retention if missing.*
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: belongs_to) — *InsertBatch idempotently inserts parsed error logs inside an atomic bounded transaction.*

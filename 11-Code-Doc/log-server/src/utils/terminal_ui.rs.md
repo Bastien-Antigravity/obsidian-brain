@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `log-server/src/utils/terminal_ui.rs`.
 
 > **Essential Process**:
-> ! Terminal UI formatting, ANSI color palettes, and internal log-server self-logging. ! ! DATA FLOW: ! 1. Internal logging calls -> print_internal_log() ! 2. Colored formatting output to stdout ! 3. Asynchronous FIFO queue dispatch to writer task for disk persistence ! ! KEY PARAMETERS: ! - INTERNAL_SENDER: OnceLock channel to writer task for self-logging. ! - INTERNAL_COUNTER: OnceLock atomic handle retained for signature compatibility. use chrono::Utc; use std::sync::atomic::{AtomicU64, Ordering}; use std::sync::{Arc, RwLock}; use tokio::sync::mpsc; use crate::models::log_entry::LogEntry; use crate::models::log_packet::LogPacket; use crate::utils::helpers::{get_hostname, truncate}; static INTERNAL_SENDER: RwLock<Option<mpsc::Sender<LogPacket>>> = RwLock::new(None); static INTERNAL_COUNTER: RwLock<Option<Arc<AtomicU64>>> = RwLock::new(None); static DROPPED_INTERNAL_LOGS: AtomicU64 = AtomicU64::new(0);
+> ! Terminal UI formatting, ANSI color palettes, and internal log-server self-logging. ! ! DATA FLOW: ! 1. Internal logging calls -> print_internal_log() ! 2. Colored formatting output to stdout ! 3. Asynchronous FIFO queue dispatch to writer task for disk persistence ! ! KEY PARAMETERS: ! - INTERNAL_SENDER: RwLock channel to writer task for self-logging. ! - DROPPED_INTERNAL_LOGS: Atomic counter tracking internal records dropped under channel saturation. use chrono::Utc; use std::sync::atomic::{AtomicU64, Ordering}; use std::sync::RwLock; use tokio::sync::mpsc; use crate::models::log_entry::LogEntry; use crate::models::log_packet::LogPacket; use crate::utils::helpers::{get_hostname, truncate}; static INTERNAL_SENDER: RwLock<Option<mpsc::Sender<LogPacket>>> = RwLock::new(None); static DROPPED_INTERNAL_LOGS: AtomicU64 = AtomicU64::new(0);
 
 ## 🏗️ Architectural Context
 
@@ -26,7 +26,7 @@ Automatically generated mirror for `log-server/src/utils/terminal_ui.rs`.
 - [[log-server/src/models/log_packet.rs.md|log_packet.rs]] (imports)
 - [[log-server/src/models/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
-- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: calls) — *Get system hostname (cached)*
+- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: calls) — *Get system hostname (cached without redundant subprocess spawns when env or /etc/hostname is available)*
 - [[log-server/src/utils/helpers.rs.md|helpers.rs]] (imports)
 - [[log-server/src/utils/helpers.rs.md|helpers.rs]] (same_package)
 - [[log-server/src/utils/mod.rs.md|mod.rs]] (imports)
@@ -51,5 +51,5 @@ Automatically generated mirror for `log-server/src/utils/terminal_ui.rs`.
 - [[log-server/src/utils/terminal_ui.rs.md|colorize_level]] (function: belongs_to) — *Returns colorized level string for console*
 - [[log-server/src/utils/terminal_ui.rs.md|get_dropped_internal_logs]] (function: belongs_to) — *Returns total count of internal log messages dropped due to channel saturation*
 - [[log-server/src/utils/terminal_ui.rs.md|print_internal_log]] (function: belongs_to) — *Formats and prints an internal server log message (visual alignment only)*
-- [[log-server/src/utils/terminal_ui.rs.md|set_internal_logger]] (function: belongs_to) — *Initialize the internal logger with a sender and counter*
+- [[log-server/src/utils/terminal_ui.rs.md|set_internal_logger]] (function: belongs_to) — *Initialize the internal logger with a sender channel*
 <!-- SYNC:END -->

@@ -18,16 +18,17 @@ tags:
 Automatically generated mirror for `notif-server/cmd/notif-server/main_test.go`.
 
 > **Essential Process**:
-> Unit tests for notif-server main entrypoint helpers, including pre-flight Telegram Bot Token verification.
+> Unit tests for notif-server main entrypoint helpers, including pre-flight Telegram Bot Token verification and transport error token redaction.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/cmd/notif-server/main.go.md|main.go]] (same_package)
-- [[notif-server/cmd/notif-server/main.go.md|verifyTelegramToken]] (function: calls) — *verifyTelegramToken validates a Telegram bot token against the getMe endpoint.*
+- [[notif-server/cmd/notif-server/main.go.md|verifyTelegramToken]] (function: calls) — *Any transport or URL error is scrubbed via sanitizer.RedactSecrets so the bot token never leaks.*
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
 
 ### 🔌 Consumers (Inbound)
+- [[notif-server/cmd/notif-server/main_test.go.md|TestVerifyTelegramTokenRedactsSecretOnConnectionError]] (function: belongs_to)
 - [[notif-server/cmd/notif-server/main_test.go.md|TestVerifyTelegramToken]] (function: belongs_to)
 <!-- SYNC:END -->
 

@@ -26,4 +26,5 @@ tags:
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|TestLogServerConnection]] (function: belongs_to)
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|probeLoopbackB]] (function: belongs_to)
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|probeLoopback]] (function: belongs_to) — *in the test execution environment without polluting any test listener's backlog.*
+- [[flexible-logger/cmd/test-log-server/connection_test.go.md|setupIsolatedTestConfig]] (function: belongs_to)
 <!-- SYNC:END -->

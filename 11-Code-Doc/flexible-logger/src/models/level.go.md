@@ -18,6 +18,7 @@ tags:
 ### 🔌 Consumers (Inbound)
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|connection_test.go]] (calls)
 - [[flexible-logger/src/engine/log_engine.go.md|log_engine.go]] (calls)
+- [[flexible-logger/src/engine/log_engine_test.go.md|log_engine_test.go]] (calls)
 - [[flexible-logger/src/error_handler/error_handler_test.go.md|error_handler_test.go]] (calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: belongs_to)
 - [[flexible-logger/src/models/level.go.md|LevelCritical]] (constant: belongs_to)

@@ -30,5 +30,7 @@ Automatically generated mirror for `safe-socket/src/transports/shm_client.go`.
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (imports)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (same_package)
 - [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: belongs_to) — *If the file is smaller than TotalSize, it is grown.*
 <!-- SYNC:END -->

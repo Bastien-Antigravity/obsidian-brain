@@ -27,11 +27,11 @@ Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Close]] (method: defines_method)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: defines_method) — *DroppedCount returns the total number of log entries dropped due to buffer saturation.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: defines_method) — *SetDrainTimeout overrides the maximum duration Close() will wait for the buffer to drain.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: defines_method) — *SetDropAlertInterval overrides the minimum duration between throttled buffer-drop alerts (default 60s).*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: defines_method) — *SetDropNotifier attaches a Notifier (e.g., RemoteNotifier / Telegram) to receive throttled buffer saturation alerts.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: defines_method) — *SetOnDropAlert registers an optional callback invoked at most once per dropAlertInterval when logs are dropped.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: defines_method) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: defines_method)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: defines_method)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: defines_method)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnError]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Write]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.maybeTriggerDropAlert]] (method: defines_method)
@@ -41,17 +41,17 @@ Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[flexible-logger/src/profiles/cloud_native.go.md|cloud_native.go]] (calls)
+- [[flexible-logger/src/profiles/common.go.md|common.go]] (calls)
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (calls)
 - [[flexible-logger/src/profiles/minimal.go.md|minimal.go]] (calls)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (calls)
-- [[flexible-logger/src/profiles/notif_logger.go.md|notif_logger.go]] (calls)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Close]] (method: belongs_to)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: belongs_to) — *DroppedCount returns the total number of log entries dropped due to buffer saturation.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: belongs_to) — *SetDrainTimeout overrides the maximum duration Close() will wait for the buffer to drain.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: belongs_to) — *SetDropAlertInterval overrides the minimum duration between throttled buffer-drop alerts (default 60s).*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: belongs_to) — *SetDropNotifier attaches a Notifier (e.g., RemoteNotifier / Telegram) to receive throttled buffer saturation alerts.*
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: belongs_to) — *SetOnDropAlert registers an optional callback invoked at most once per dropAlertInterval when logs are dropped.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: belongs_to) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: belongs_to)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: belongs_to)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: belongs_to)
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnDropAlert]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetOnError]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Write]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.maybeTriggerDropAlert]] (method: belongs_to)

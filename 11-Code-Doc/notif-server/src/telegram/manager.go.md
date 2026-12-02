@@ -13,29 +13,35 @@ tags:
 Automatically generated mirror for `notif-server/src/telegram/manager.go`.
 
 > **Essential Process**:
-> Orchestrates dynamic interactive Telegram menus and telemetry streaming for notif-server via Tele-Remote. Allows operators to trigger test alerts, reload senders, and configure alerting providers remotely.
+> Orchestrates deterministic, secret-masked interactive Telegram menus and telemetry streaming for notif-server via Tele-Remote. Allows operators to trigger test alerts, reload senders, and configure alerting providers remotely without exposing plaintext secrets in Telegram buttons.
 
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[notif-server/src/core/controller.go.md|Controller.AddProvider]] (method: calls) — *AddProvider initializes a new provider section with default template.*
-- [[notif-server/src/core/controller.go.md|Controller.GetAlertingConfig]] (method: calls) — *GetAlertingConfig returns a deep copy of the current internal configuration of notification providers.*
-- [[notif-server/src/core/controller.go.md|Controller.GetStatus]] (method: calls) — *GetStatus returns server health and real-time delivery/backpressure telemetry.*
-- [[notif-server/src/core/controller.go.md|Controller.GetSupportedTypes]] (method: calls) — *GetSupportedTypes returns the list of hardcoded drivers available.*
-- [[notif-server/src/core/controller.go.md|Controller.ReloadConfig]] (method: calls) — *ReloadConfig triggers a manual reload of the configuration.*
-- [[notif-server/src/core/controller.go.md|Controller.RemoveProvider]] (method: calls) — *RemoveProvider deletes a provider section.*
-- [[notif-server/src/core/controller.go.md|Controller.SendTestNotification]] (method: calls) — *SendTestNotification triggers a test notification through the engine and logger.*
-- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls) — *SetAlertingConfig updates a specific setting for a notification provider.*
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
+- [[notif-server/src/sanitizer/sanitizer.go.md|IsPublicField]] (function: calls) — *Uses a deny-by-default allowlist: any unknown field, ENC(...) value, or embedded secret URL returns false.*
+- [[notif-server/src/sanitizer/sanitizer.go.md|sanitizer.go]] (imports)
+- [[notif-server/src/telegram/manager.go.md|MenuManager.BuildActions]] (method: defines_method) — *BuildActions constructs the deterministic, secret-masked action tree for Tele-Remote.*
 - [[notif-server/src/telegram/manager.go.md|MenuManager.RebuildMenu]] (method: defines_method) — *RebuildMenu dynamically pulls the configuration map and registers it with the TeleClient.*
+- [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (same_package)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.AddProvider]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.GetAlertingConfig]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.GetStatus]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.GetSupportedTypes]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.ReloadConfig]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.RemoveProvider]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.SendTestNotification]] (method: calls)
+- [[notif-server/src/telegram/manager_test.go.md|mockMenuController.SetAlertingConfig]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[notif-server/cmd/notif-server/main.go.md|main.go]] (calls)
-- [[notif-server/cmd/notif-server/main.go.md|main.go]] (imports)
+- [[notif-server/src/telegram/manager.go.md|MenuManager.BuildActions]] (method: belongs_to) — *BuildActions constructs the deterministic, secret-masked action tree for Tele-Remote.*
 - [[notif-server/src/telegram/manager.go.md|MenuManager.RebuildMenu]] (method: belongs_to) — *RebuildMenu dynamically pulls the configuration map and registers it with the TeleClient.*
 - [[notif-server/src/telegram/manager.go.md|MenuManager]] (struct: belongs_to) — *MenuManager orchestrates the rebuild operations of the Telegram interactive menus.*
 - [[notif-server/src/telegram/manager.go.md|MenuManager]] (struct: defines_method) — *MenuManager orchestrates the rebuild operations of the Telegram interactive menus.*
 - [[notif-server/src/telegram/manager.go.md|NewMenuManager]] (function: belongs_to) — *NewMenuManager creates a new MenuManager.*
 - [[notif-server/src/telegram/manager.go.md|SetupTelegram]] (function: belongs_to) — *SetupTelegram initializes the Tele-Remote client, binds dynamic updates, and registers with Lifecycle Manager.*
+- [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (calls)
+- [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (same_package)
 <!-- SYNC:END -->

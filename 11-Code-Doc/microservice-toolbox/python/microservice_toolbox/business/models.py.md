@@ -19,7 +19,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/go/pkg/teleremote/grpc_client/teleremote.pb.go.md|BotCommand_CommandType.Enum]] (method: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/business/__init__.py.md|__init__.py]] (imports)

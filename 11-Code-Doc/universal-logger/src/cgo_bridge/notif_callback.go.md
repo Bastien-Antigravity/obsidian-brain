@@ -17,7 +17,7 @@ tags:
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/cgo_bridge/notif_callback.go.md|UniLog_RegisterNotifCallback]] (function: belongs_to) — *export UniLog_RegisterNotifCallback*
-- [[universal-logger/src/cgo_bridge/notif_callback.go.md|internalNotificationPump]] (function: belongs_to) — *internalNotificationPump drains the Go channel and pumps messages to the C callback.*
+- [[universal-logger/src/cgo_bridge/notif_callback.go.md|internalNotificationPump]] (function: belongs_to) — *internalNotificationPump drains the Go channel and pumps messages to the registered C callback.*
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
 - [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
 - [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)

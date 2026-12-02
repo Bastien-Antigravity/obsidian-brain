@@ -36,9 +36,11 @@ Automatically generated mirror for `safe-socket/src/interfaces/transport.go`.
 - [[safe-socket/src/facade/telemetry_wrapper.go.md|telemetry_wrapper.go]] (imports)
 - [[safe-socket/src/facade/telemetry_wrapper_test.go.md|telemetry_wrapper_test.go]] (imports)
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (imports)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 - [[safe-socket/src/interfaces/logger_test.go.md|logger_test.go]] (imports)
 - [[safe-socket/src/interfaces/transport.go.md|TransportConnection]] (interface: belongs_to) — *- For Servers: This interface is returned by the Listener.Accept() method.*
 - [[safe-socket/src/interfaces/transport.go.md|TransportListener]] (interface: belongs_to) — *TransportListener defines a listener that waits for incoming connections.*
+- [[safe-socket/src/profiles/base_profile.go.md|base_profile.go]] (imports)
 - [[safe-socket/src/profiles/shm_profile.go.md|shm_profile.go]] (imports)
 - [[safe-socket/src/profiles/tcp_client_profile.go.md|tcp_client_profile.go]] (imports)
 - [[safe-socket/src/profiles/tcp_server_profile.go.md|tcp_server_profile.go]] (imports)

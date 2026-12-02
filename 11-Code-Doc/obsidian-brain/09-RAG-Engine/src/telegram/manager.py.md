@@ -10,6 +10,8 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/telegram/ma
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|_is_secret_key]] (function: calls) — *Identifies whether a configuration key represents sensitive credentials.*
+- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|db_config.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
@@ -27,6 +29,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/telegram/ma
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|handle_reset_rebuild]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|handle_stats]] (function: belongs_to) — *1. RAG Indexing Stats & Operations*
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|handle_sync]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|handle_toggle_watcher]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|make_edit_callback]] (function: belongs_to) — *Edit callback factory*
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|on_update_cb]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|push]] (function: belongs_to) — *Trigger background transmission of the updated UI menu state*

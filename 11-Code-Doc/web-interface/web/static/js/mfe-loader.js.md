@@ -19,12 +19,12 @@ Automatically generated mirror for `web-interface/web/static/js/mfe-loader.js`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|i.find]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|ConnectionManager.log]] (method: calls)
 - [[web-interface/web/static/lib/prism/prism-module.js.md|highlightElement]] (function: calls)
 - [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.debug]] (method: calls)
 - [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.error]] (method: calls)
 - [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.get]] (method: calls)
+- [[web-interface/web/templates/base.html.md|CSRF_TOKEN]] (constant: calls)
+- [[web-interface/web/templates/base.html.md|IS_LOGGED_IN]] (constant: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/web/static/js/brain_graph.js.md|brain_graph.js]] (calls)
@@ -33,6 +33,7 @@ Automatically generated mirror for `web-interface/web/static/js/mfe-loader.js`.
 - [[web-interface/web/static/js/mfe-loader.js.md|SERVICES_CACHE_TTL_MS]] (constant: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|bindGlobalPopoverDismissers]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|bindTabNavigation]] (function: belongs_to)
+- [[web-interface/web/static/js/mfe-loader.js.md|cleanupMFE]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|enrichAISection]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|enrichStandardShell]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|escapeHtml]] (function: belongs_to)
@@ -41,7 +42,7 @@ Automatically generated mirror for `web-interface/web/static/js/mfe-loader.js`.
 - [[web-interface/web/static/js/mfe-loader.js.md|filterServicesByBrain]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|generatePolyglotSnippets]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|getSelectedBrain]] (function: belongs_to)
-- [[web-interface/web/static/js/mfe-loader.js.md|init]] (function: belongs_to)
+- [[web-interface/web/static/js/mfe-loader.js.md|init]] (function: belongs_to) — *Initialize*
 - [[web-interface/web/static/js/mfe-loader.js.md|injectNavigation]] (function: belongs_to) — *Inject MFE navigation links dynamically into the right #Sidenav drawer*
 - [[web-interface/web/static/js/mfe-loader.js.md|loadMFE]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|mountDynamicCustomTabs]] (function: belongs_to)
@@ -51,4 +52,5 @@ Automatically generated mirror for `web-interface/web/static/js/mfe-loader.js`.
 - [[web-interface/web/static/js/mfe-loader.js.md|setSelectedBrain]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|setSpecsPopoverOpen]] (function: belongs_to)
 - [[web-interface/web/static/js/mfe-loader.js.md|updateCodeView]] (function: belongs_to)
+- [[web-interface/web/static/lib/router/PageRouter.js.md|PageRouter.js]] (calls)
 <!-- SYNC:END -->

@@ -23,7 +23,7 @@ Automatically generated mirror for `distributed-config/src/loader/env_loader.go`
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/loader/env_loader.go.md|LoadCommonFromEnv]] (function: belongs_to)
+- [[distributed-config/src/loader/env_loader.go.md|setCapabilityEnv]] (function: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|cloud.go]] (calls)
 - [[distributed-config/src/strategies/standalone.go.md|standalone.go]] (calls)
-- [[distributed-config/src/strategies/test.go.md|test.go]] (calls)
 <!-- SYNC:END -->

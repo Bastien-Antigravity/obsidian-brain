@@ -20,6 +20,8 @@ Automatically generated mirror for `distributed-config/src/strategies/standalone
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: calls) — *If keys slice is empty, removes the entire section.*
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls) — *GetVersion returns the last applied configuration revision.*
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: calls) — *SetVersion atomically updates the tracked configuration revision.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/loader/env_loader.go.md|LoadCommonFromEnv]] (function: calls)
 - [[distributed-config/src/loader/loader.go.md|LoadConfigFromFile]] (function: calls) — *Fails fast if the file does not exist (never creates static fallback YAML files).*

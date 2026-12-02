@@ -18,7 +18,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/web/static/
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|tool]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|tool]] (function: calls) — *Programmatically register a tool function without using the decorator.*
 - [[obsidian-brain/09-RAG-Engine/src/web/static/js/rag-mcp-inspector.js.md|MCPToolModel.getProperties]] (method: defines_method)
 - [[obsidian-brain/09-RAG-Engine/src/web/static/js/rag-mcp-inspector.js.md|MCPToolModel.getRequired]] (method: defines_method)
 - [[obsidian-brain/09-RAG-Engine/src/web/static/js/rag-mcp-inspector.js.md|MCPTrafficManager.executeTool]] (method: defines_method)

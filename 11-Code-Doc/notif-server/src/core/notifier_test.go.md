@@ -20,7 +20,7 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|Controller.GetStatus]] (method: calls) — *GetStatus returns server health and real-time delivery/backpressure telemetry.*
-- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls) — *SetAlertingConfig updates a specific setting for a notification provider.*
+- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls) — *SetAlertingConfig updates a specific setting for a notification provider atomically.*
 - [[notif-server/src/core/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance.*
 - [[notif-server/src/core/controller.go.md|controller.go]] (same_package)
 - [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
@@ -32,6 +32,7 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/notifier.go.md|Notifier.Reload]] (method: calls) — *senders that have changed or were added/removed.*
 - [[notif-server/src/core/notifier.go.md|Notifier.SendRaw]] (method: calls) — *SendRaw deserializes a binary Cap'n Proto notification frame and queues it.*
 - [[notif-server/src/core/notifier.go.md|Notifier.Stop]] (method: calls) — *It is fully idempotent and safe to call multiple times.*
+- [[notif-server/src/core/notifier.go.md|Notifier.dispatchMessage]] (method: calls)
 - [[notif-server/src/core/notifier.go.md|notifier.go]] (same_package)
 - [[notif-server/src/core/notifier_test.go.md|blockingMockSender.GetLogLevel]] (method: defines_method)
 - [[notif-server/src/core/notifier_test.go.md|blockingMockSender.GetTag]] (method: defines_method)
@@ -63,8 +64,9 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.GetTag]] (method: defines_method)
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.SendMessage]] (method: defines_method)
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.setError]] (method: defines_method)
-- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls)
-- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call to avoid unbounded memory leaks and data races [NS-6].*
+- [[notif-server/src/core/request_handler.go.md|DeserializeNotifMsg]] (function: calls) — *unnecessary heap allocations on empty optional fields.*
+- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls) — *NewNotifHandler creates a new NotifNcapHandler instance.*
+- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call and skips empty fields/lists to minimize allocations.*
 - [[notif-server/src/core/request_handler.go.md|request_handler.go]] (same_package)
 - [[notif-server/src/core/test_logger_test.go.md|testNotifierLogger.Close]] (method: calls)
 - [[notif-server/src/core/test_logger_test.go.md|testNotifierLogger.Error]] (method: calls)
@@ -78,6 +80,9 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/controller_test.go.md|controller_test.go]] (same_package)
 - [[notif-server/src/core/notifier.go.md|notifier.go]] (calls)
 - [[notif-server/src/core/notifier.go.md|notifier.go]] (same_package)
+- [[notif-server/src/core/notifier_test.go.md|BenchmarkDeserializeNotifMsg]] (function: belongs_to)
+- [[notif-server/src/core/notifier_test.go.md|BenchmarkDispatchMessage_HotPath]] (function: belongs_to)
+- [[notif-server/src/core/notifier_test.go.md|BenchmarkNotifNcapSerialize]] (function: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|TestDefaultRoutingFallbackBanner]] (function: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|TestFallbackAfterPrimaryContextTimeout]] (function: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|TestFallbackToTelegramOnSenderFailure]] (function: belongs_to)
@@ -130,6 +135,8 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/notifier_test.go.md|mockSender.setCalled]] (method: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|mockSender]] (struct: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|mockSender]] (struct: defines_method)
+- [[notif-server/src/core/notifier_test.go.md|newIsolatedTestConfig]] (function: belongs_to)
+- [[notif-server/src/core/notifier_test.go.md|testStandaloneYAML]] (constant: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|timeoutPrimarySender.GetLogLevel]] (method: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|timeoutPrimarySender.GetTag]] (method: belongs_to)
 - [[notif-server/src/core/notifier_test.go.md|timeoutPrimarySender.SendMessage]] (method: belongs_to)

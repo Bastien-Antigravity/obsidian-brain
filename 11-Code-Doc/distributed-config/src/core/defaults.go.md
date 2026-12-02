@@ -26,4 +26,6 @@ Automatically generated mirror for `distributed-config/src/core/defaults.go`.
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (same_package)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: belongs_to)
 - [[distributed-config/src/facade/config_facade.go.md|config_facade.go]] (calls)
+- [[distributed-config/src/network/network_test.go.md|network_test.go]] (calls)
+- [[distributed-config/src/strategies/strategies_test.go.md|strategies_test.go]] (calls)
 <!-- SYNC:END -->

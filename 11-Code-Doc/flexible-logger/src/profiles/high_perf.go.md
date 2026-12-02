@@ -20,12 +20,12 @@ tags:
 - [[flexible-logger/src/factory/logger_factory.go.md|logger_factory.go]] (imports)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
-- [[flexible-logger/src/notifier/local_notifier.go.md|NewLocalNotifier]] (function: calls)
-- [[flexible-logger/src/notifier/local_notifier.go.md|local_notifier.go]] (imports)
-- [[flexible-logger/src/notifier/remote_notifier.go.md|NewRemoteNotifier]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|attachNotifier]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|common.go]] (same_package)
+- [[flexible-logger/src/profiles/common.go.md|publicIPPtr]] (function: calls)
+- [[flexible-logger/src/profiles/common.go.md|resolveServerCap]] (function: calls)
 - [[flexible-logger/src/serializers/capn_serializer.go.md|NewCapnpSerializer]] (function: calls)
 - [[flexible-logger/src/serializers/text_serializer.go.md|text_serializer.go]] (imports)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls) — *SetDropNotifier attaches a Notifier (e.g., RemoteNotifier / Telegram) to receive throttled buffer saturation alerts.*
 - [[flexible-logger/src/sink/async.go.md|NewAsyncSink]] (function: calls)
 - [[flexible-logger/src/sink/console.go.md|NewConsoleSink]] (function: calls)
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (imports)
@@ -35,5 +35,6 @@ tags:
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|connection_test.go]] (calls)
 - [[flexible-logger/cmd/test/main.go.md|main.go]] (calls)
 - [[flexible-logger/src/profiles/high_perf.go.md|NewHighPerfLogger]] (function: belongs_to) — *- Notif (Async)*
-- [[flexible-logger/src/profiles/high_perf.go.md|ServerCap]] (struct: belongs_to)
+- [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (calls)
+- [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (same_package)
 <!-- SYNC:END -->

@@ -35,9 +35,6 @@ tags:
 - [[web-interface/web/static/lib/utils/Logger.js.md|Logger.js]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/web/html/OrderbookAggregator_OptionB.html.md|OrderbookAggregator_OptionB.html]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/analyst/charts.js.md|charts.js]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/ChartManager.js.md|ChartManager.js]] (calls)
 - [[web-interface/web/static/js/brain_graph.js.md|brain_graph.js]] (calls)
 - [[web-interface/web/static/js/cose-base.js.md|cose-base.js]] (calls)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|ComponentRegistry.js]] (calls)

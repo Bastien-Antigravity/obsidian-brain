@@ -23,7 +23,7 @@ Automatically generated mirror for `watchdog-agent/src/core/controller.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/src/core/controller.go.md|ServiceStatus]] (struct: belongs_to) — *ServiceStatus represents the current status of a managed process*
-- [[watchdog-agent/src/core/controller.go.md|WatchdogController]] (interface: belongs_to) — *WatchdogController defines status and control interfaces for watchdog-agent*
+- [[watchdog-agent/src/core/controller.go.md|WatchdogController]] (interface: belongs_to)
 - [[watchdog-agent/src/core/controller.go.md|WatchdogStatusInfo]] (struct: belongs_to) — *WatchdogStatusInfo represents the overall watchdog telemetry*
 - [[watchdog-agent/src/rest/rest_handler.go.md|rest_handler.go]] (imports)
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|rest_handler_test.go]] (imports)
