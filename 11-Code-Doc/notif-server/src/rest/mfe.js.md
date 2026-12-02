@@ -33,9 +33,9 @@ Automatically generated mirror for `notif-server/src/rest/mfe.js`.
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadContracts]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadNotifiers]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadStatus]] (method: defines_method)
-- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadSupportedTypes]] (method: defines_method) — *Cap visible toasts at 3 to avoid vertical UI clutter*
+- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadSupportedTypes]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.onMount]] (method: defines_method)
-- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.reloadSenders]] (method: defines_method) — *Registration Ritual*
+- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.reloadSenders]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.render]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.sendTestNotification]] (method: defines_method)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.showToast]] (method: defines_method)
@@ -61,9 +61,9 @@ Automatically generated mirror for `notif-server/src/rest/mfe.js`.
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadContracts]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadNotifiers]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadStatus]] (method: belongs_to)
-- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadSupportedTypes]] (method: belongs_to) — *Cap visible toasts at 3 to avoid vertical UI clutter*
+- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.loadSupportedTypes]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.onMount]] (method: belongs_to)
-- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.reloadSenders]] (method: belongs_to) — *Registration Ritual*
+- [[notif-server/src/rest/mfe.js.md|NotifServerMFE.reloadSenders]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.render]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.sendTestNotification]] (method: belongs_to)
 - [[notif-server/src/rest/mfe.js.md|NotifServerMFE.showToast]] (method: belongs_to)

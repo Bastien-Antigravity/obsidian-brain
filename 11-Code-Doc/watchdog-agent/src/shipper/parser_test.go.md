@@ -25,6 +25,8 @@ Automatically generated mirror for `watchdog-agent/src/shipper/parser_test.go`.
 - [[watchdog-agent/src/shipper/parser.go.md|parser.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[watchdog-agent/src/shipper/parser_test.go.md|BenchmarkParseLogLine_ErrorFixedFormat]] (function: belongs_to)
+- [[watchdog-agent/src/shipper/parser_test.go.md|BenchmarkParseLogLine_InfoFastReject]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/parser_test.go.md|TestParseLogLine_CloudJSONFormat]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/parser_test.go.md|TestParseLogLine_CriticalSeverity]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/parser_test.go.md|TestParseLogLine_FallbackRegex]] (function: belongs_to)

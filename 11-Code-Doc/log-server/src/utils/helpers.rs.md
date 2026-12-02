@@ -29,7 +29,7 @@ Automatically generated mirror for `log-server/src/utils/helpers.rs`.
 - [[log-server/src/facade/log_writer.rs.md|log_writer.rs]] (imports)
 - [[log-server/src/utils/helpers.rs.md|create_log_folder]] (function: belongs_to) — *Create log folder if not exists*
 - [[log-server/src/utils/helpers.rs.md|get_exec_parent_dir]] (function: belongs_to) — *Get executable parent directory*
-- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: belongs_to) — *Get system hostname (cached)*
+- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: belongs_to) — *Get system hostname (cached without redundant subprocess spawns when env or /etc/hostname is available)*
 - [[log-server/src/utils/helpers.rs.md|get_utc_timestamp]] (function: belongs_to) — *Get current UTC timestamp as string*
 - [[log-server/src/utils/helpers.rs.md|is_docker_env]] (function: belongs_to) — *Report whether process is running inside a Docker container (explicit DOCKER_ENV=true).*
 - [[log-server/src/utils/helpers.rs.md|line_str]] (macro: belongs_to) — *For line!() formatting*

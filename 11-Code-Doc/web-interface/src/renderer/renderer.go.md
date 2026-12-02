@@ -30,6 +30,7 @@ Automatically generated mirror for `web-interface/src/renderer/renderer.go`.
 - [[web-interface/src/renderer/renderer.go.md|cachedTemplateEntry]] (struct: belongs_to)
 - [[web-interface/src/renderer/renderer.go.md|deriveDynamicTitle]] (function: belongs_to) — *deriveDynamicTitle generates a readable title and subtitle dynamically from page template name.*
 - [[web-interface/src/renderer/renderer.go.md|loadOrParseTemplate]] (function: belongs_to)
+- [[web-interface/src/renderer/renderer.go.md|resolveTemplateFilePathUncached]] (function: belongs_to)
 - [[web-interface/src/renderer/renderer.go.md|resolveTemplateFilePath]] (function: belongs_to)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (calls)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (same_package)

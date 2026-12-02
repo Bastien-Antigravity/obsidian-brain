@@ -39,6 +39,8 @@ Automatically generated mirror for `web-interface/web/static/lib/mfe/OpenMFECont
 - [[web-interface/web/static/js/tele-remote-inspector.js.md|tele-remote-inspector.js]] (calls)
 - [[web-interface/web/static/js/timescaledb-inspector.js.md|timescaledb-inspector.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (imports)
+- [[web-interface/web/static/lib/mfe/BastienMFEElement.js.md|BastienMFEElement.js]] (calls)
+- [[web-interface/web/static/lib/mfe/BastienMFEElement.js.md|BastienMFEElement.js]] (same_package)
 - [[web-interface/web/static/lib/mfe/OpenMFEContracts.js.md|OpenMFEContracts.escapeHTML]] (method: belongs_to)
 - [[web-interface/web/static/lib/mfe/OpenMFEContracts.js.md|OpenMFEContracts.fetchContracts]] (method: belongs_to)
 - [[web-interface/web/static/lib/mfe/OpenMFEContracts.js.md|OpenMFEContracts.mountContractTabs]] (method: belongs_to)

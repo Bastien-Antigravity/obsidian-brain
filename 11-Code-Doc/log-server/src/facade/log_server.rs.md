@@ -41,12 +41,14 @@ Automatically generated mirror for `log-server/src/facade/log_server.rs`.
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
 - [[log-server/src/servers/grpc_server.rs.md|grpc_server.rs]] (imports)
 - [[log-server/src/servers/mod.rs.md|mod.rs]] (imports)
+- [[log-server/src/servers/tcp_server.rs.md|AbortOnDrop.drop]] (method: calls)
 - [[log-server/src/servers/tcp_server.rs.md|tcp_server.rs]] (imports)
 - [[log-server/src/utils/helpers.rs.md|create_log_folder]] (function: calls) — *Create log folder if not exists*
 - [[log-server/src/utils/helpers.rs.md|resolve_log_dir]] (function: calls) — *Resolve target log directory: LOG_DIR env var -> /var/log/log-server (Docker) -> <exec_parent>/logs.*
 - [[log-server/src/utils/mod.rs.md|mod.rs]] (imports)
+- [[log-server/src/utils/terminal_ui.rs.md|clear_internal_logger]] (function: calls) — *Clear the internal logger during graceful shutdown to drop the writer channel sender*
 - [[log-server/src/utils/terminal_ui.rs.md|print_internal_log]] (function: calls) — *Formats and prints an internal server log message (visual alignment only)*
-- [[log-server/src/utils/terminal_ui.rs.md|set_internal_logger]] (function: calls) — *Initialize the internal logger with a sender and counter*
+- [[log-server/src/utils/terminal_ui.rs.md|set_internal_logger]] (function: calls) — *Initialize the internal logger with a sender channel*
 - [[log-server/src/utils/terminal_ui.rs.md|terminal_ui.rs]] (imports)
 
 ### 🔌 Consumers (Inbound)

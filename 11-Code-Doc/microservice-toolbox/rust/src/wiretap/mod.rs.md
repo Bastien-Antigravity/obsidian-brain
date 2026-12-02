@@ -36,6 +36,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicEdgeEntry.new]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|client.rs]] (calls)
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|client.rs]] (imports)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicChannelEntry.new]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicChannelEntry.record]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicChannelEntry]] (struct: belongs_to)
@@ -47,6 +49,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|EdgeReport]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestPayload]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestResponse]] (struct: belongs_to)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|MAX_PAYLOAD_SUMMARY_BYTES]] (constant: belongs_to)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|REDACTED_ENC_TOKEN]] (constant: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|configure_from_config]] (function: belongs_to) — *Zero silent fallback: reads web_interface address and wiretap_enabled strictly from AppConfig.*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|format_iso]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|get_edges_registry]] (function: belongs_to)
@@ -63,12 +67,13 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|record_event_with_conn_delta]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|reporter_loop]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|reset]] (function: belongs_to)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|sanitize_payload_summary]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_enabled]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_local_service]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_local_service_name]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_web_hub_url]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|should_sample]] (function: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|snapshot]] (function: belongs_to) — *information channels with cache-line padded atomics and branch-free power-of-two sampling.*
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|snapshot]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|yaml_scalar_to_string]] (function: belongs_to)
 <!-- SYNC:END -->
 

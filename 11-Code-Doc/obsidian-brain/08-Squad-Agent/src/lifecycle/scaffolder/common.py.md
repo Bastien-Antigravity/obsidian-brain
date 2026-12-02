@@ -17,12 +17,13 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/bootstrap/__init__.py.md|__init__.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_discover_rust_library_crates]] (function: belongs_to) — *Scans workspace_root for local Rust library crates (Cargo.toml + src/lib.rs).*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_get_logger]] (function: belongs_to) — *Lazily resolves the 08-Squad-Agent UniLog singleton from src.bootstrap.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_is_core_workspace]] (function: belongs_to) — *Returns True when target_dir resides inside the local core Bastien-Antigravity workspace.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_is_external_domain_workspace]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_is_valid_workspace]] (function: belongs_to)

@@ -22,5 +22,5 @@ Automatically generated mirror for `tele-remote/src/interfaces/publisher.go`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[tele-remote/src/interfaces/publisher.go.md|IPublisher]] (interface: belongs_to) — *IPublisher defines the contract for sending commands back to a component.*
+- [[tele-remote/src/interfaces/publisher.go.md|Publisher]] (interface: belongs_to) — *Publisher defines the contract for sending commands back to a connected component.*
 <!-- SYNC:END -->

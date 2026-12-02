@@ -27,5 +27,5 @@ Automatically generated mirror for `universal-logger/unilog/python/unilog/lib_lo
 - [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (imports)
 - [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (same_package)
 - [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_TYPE]] (constant: belongs_to) — *Shared Bridge Callbacks (defined globally to prevent ImportErrors)*
-- [[universal-logger/unilog/python/unilog/lib_loader.py.md|_load_lib]] (function: belongs_to) — *Discovery function to find the shared library across development and production environments*
+- [[universal-logger/unilog/python/unilog/lib_loader.py.md|_load_lib]] (function: belongs_to)
 <!-- SYNC:END -->

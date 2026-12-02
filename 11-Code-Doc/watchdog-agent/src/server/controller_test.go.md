@@ -22,6 +22,7 @@ Automatically generated mirror for `watchdog-agent/src/server/controller_test.go
 ### 📦 Dependencies (Outbound)
 - [[watchdog-agent/src/server/controller.go.md|Controller.GetStatus]] (method: calls) — *GetStatus retrieves the status metadata of all supervised services*
 - [[watchdog-agent/src/server/controller.go.md|Controller.PauseService]] (method: calls) — *PauseService suspends auto-restart supervision for a service and terminates any running process*
+- [[watchdog-agent/src/server/controller.go.md|Controller.RestartService]] (method: calls) — *RestartService clears pause/crash-loop flags and terminates any active process group so it restarts cleanly*
 - [[watchdog-agent/src/server/controller.go.md|Controller.ResumeService]] (method: calls) — *ResumeService re-enables supervision for a service, clears crash history, and allows supervisor to relaunch*
 - [[watchdog-agent/src/server/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance*
 - [[watchdog-agent/src/server/controller.go.md|controller.go]] (same_package)

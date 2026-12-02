@@ -29,5 +29,5 @@ Automatically generated mirror for `distributed-config/src/cgo_bridge/stress_tes
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/cgo_bridge/stress_test.go.md|TestCGOBridge_StressRace]] (function: belongs_to)
 - [[distributed-config/src/cgo_bridge/stress_test.go.md|iterations]] (constant: belongs_to)
-- [[distributed-config/src/cgo_bridge/stress_test.go.md|numGoroutines]] (constant: belongs_to) — *This should be run with -race flag.*
+- [[distributed-config/src/cgo_bridge/stress_test.go.md|numGoroutines]] (constant: belongs_to)
 <!-- SYNC:END -->

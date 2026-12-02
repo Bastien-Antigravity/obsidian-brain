@@ -39,6 +39,7 @@ Automatically generated mirror for `log-server/src/core/reorder_test.rs`.
 - [[log-server/src/models/log_packet.rs.md|log_packet.rs]] (imports)
 - [[log-server/src/models/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
+- [[log-server/src/servers/tcp_server.rs.md|AbortOnDrop.drop]] (method: calls)
 - [[log-server/src/transport/safe_socket.rs.md|SafeSocket.split]] (method: calls) — *Split into its component halves*
 
 ### 🔌 Consumers (Inbound)

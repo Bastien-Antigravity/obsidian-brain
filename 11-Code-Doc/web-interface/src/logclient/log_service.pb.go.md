@@ -94,9 +94,6 @@ Automatically generated mirror for `web-interface/src/logclient/log_service.pb.g
 - [[web-interface/src/logclient/log_service.pb.go.md|TailLogsResponse.String]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/app.js.md|app.js]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|gridstack-all.js]] (calls)
-- [[web-interface/backup_cleaned_assets/web/templates/home.html.md|home.html]] (calls)
 - [[web-interface/src/core/controller.go.md|controller.go]] (calls)
 - [[web-interface/src/logclient/log_service.pb.go.md|ContractsRequest.Descriptor]] (method: belongs_to) — *Deprecated: Use ContractsRequest.ProtoReflect.Descriptor instead.*
 - [[web-interface/src/logclient/log_service.pb.go.md|ContractsRequest.ProtoMessage]] (method: belongs_to)

@@ -13,8 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/base.js.md|w3_OpenClose]] (function: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|_.disabled]] (method: calls)
 - [[web-interface/web/static/js/database-explorer.js.md|DatabaseExplorer.displayColumns]] (method: defines_method)
 - [[web-interface/web/static/js/database-explorer.js.md|DatabaseExplorer.displayDatabases]] (method: defines_method)
 - [[web-interface/web/static/js/database-explorer.js.md|DatabaseExplorer.displayResults]] (method: defines_method)

@@ -13,7 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/libunilog/libunilog.h.md|get_vba_buffer]] (function: calls)
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|dispatchConfigurationUpdate]] (function: calls) — *update on non-Windows platforms (Standard FFI Callback only).*
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (same_package)
 - [[universal-logger/src/config/config_handler.go.md|DistConfig.OnConfigUpdate]] (method: calls) — *OnConfigUpdate registers a callback for configuration updates.*

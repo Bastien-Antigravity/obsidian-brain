@@ -32,6 +32,7 @@ Automatically generated mirror for `watchdog-agent/src/shipper/incident_test.go`
 - [[watchdog-agent/src/shipper/incident.go.md|incident.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[watchdog-agent/src/shipper/incident_test.go.md|BenchmarkIncidentThrottler_ShouldDispatch]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/incident_test.go.md|TestBuildIncidentEvent]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/incident_test.go.md|TestIncidentThrottler_Debounce]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/incident_test.go.md|TestLocalIncidentNotifier]] (function: belongs_to)

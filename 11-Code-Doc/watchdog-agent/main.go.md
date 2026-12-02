@@ -19,7 +19,7 @@ Automatically generated mirror for `watchdog-agent/main.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/config/heal.go.md|HealSymlinks]] (function: calls) — *HealSymlinks heals ecosystem configuration symlinks pointing to the central standalone.yaml*
+- [[watchdog-agent/src/config/heal.go.md|HealSymlinks]] (function: calls) — *HealSymlinks heals ecosystem configuration symlinks pointing to the central native.yaml*
 - [[watchdog-agent/src/config/heal.go.md|heal.go]] (imports)
 - [[watchdog-agent/src/config/options.go.md|ResolveRuntimeOptions]] (function: calls) — *the authoritative execution capabilities of the watchdog-agent.*
 - [[watchdog-agent/src/control/control_plane.go.md|BusClient.Start]] (method: calls) — *publishes periodic node heartbeats until ctx is canceled.*
@@ -45,7 +45,8 @@ Automatically generated mirror for `watchdog-agent/main.go`.
 - [[watchdog-agent/src/shipper/shipper.go.md|NewLogShipper]] (function: calls) — *NewLogShipper initializes the shipper with persistent cursor state.*
 - [[watchdog-agent/src/supervisor/registry.go.md|RegisterServices]] (function: calls) — *RegisterServices initializes the topology registry slice of managed services*
 - [[watchdog-agent/src/supervisor/registry.go.md|ValidateRegistry]] (function: calls) — *ValidateRegistry checks for missing dependencies and dependency cycles*
-- [[watchdog-agent/src/supervisor/supervisor.go.md|KillAll]] (function: calls) — *KillAll kills all supervised command processes clean*
+- [[watchdog-agent/src/supervisor/supervisor.go.md|BuildService]] (function: calls) — *BuildService executes the compilation step for a service*
+- [[watchdog-agent/src/supervisor/supervisor.go.md|KillAll]] (function: calls) — *KillAll halts all supervisor restart loops and kills all supervised command processes in parallel.*
 - [[watchdog-agent/src/supervisor/supervisor.go.md|LogError]] (function: calls) — *LogError writes a formatted error message with watchdog prefix to stderr/logger*
 - [[watchdog-agent/src/supervisor/supervisor.go.md|MonitorAndSupervise]] (function: calls) — *MonitorAndSupervise is the supervisor runner loop*
 - [[watchdog-agent/src/supervisor/types.go.md|types.go]] (imports)

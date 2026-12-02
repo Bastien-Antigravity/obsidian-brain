@@ -71,6 +71,7 @@ Automatically generated mirror for `safe-socket/src/facade/socket_server.go`.
 - [[safe-socket/src/utils/machine_detector_test.go.md|machine_detector_test.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[safe-socket/cmd/test/probe_resilience_test.go.md|probe_resilience_test.go]] (calls)
 - [[safe-socket/src/facade/shutdown_test.go.md|shutdown_test.go]] (calls)
 - [[safe-socket/src/facade/shutdown_test.go.md|shutdown_test.go]] (same_package)
 - [[safe-socket/src/facade/socket_server.go.md|NewSocketServer]] (function: belongs_to) — *NewSocketServer creates a new instance of SocketServer.*
@@ -96,4 +97,5 @@ Automatically generated mirror for `safe-socket/src/facade/socket_server.go`.
 - [[safe-socket/src/facade/socket_server.go.md|trackingConnection]] (struct: belongs_to) — *trackingConnection wraps a TransportConnection to signal when it's closed.*
 - [[safe-socket/src/facade/socket_server.go.md|trackingConnection]] (struct: defines_method) — *trackingConnection wraps a TransportConnection to signal when it's closed.*
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (calls)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
 <!-- SYNC:END -->

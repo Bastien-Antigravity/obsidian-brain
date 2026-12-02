@@ -40,9 +40,9 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main.go`.
 - [[web-interface/src/postgres_browser/handler.go.md|RegisterPostgresBrowserRoutes]] (function: calls) — *RegisterPostgresBrowserRoutes maps browser HTTP endpoints and returns the wrapped handler.*
 - [[web-interface/src/postgres_browser/handler.go.md|handler.go]] (imports)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-- [[web-interface/src/router/base_ecosystem.go.md|base_ecosystem.go]] (imports)
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
 - [[web-interface/src/router/log_bridge.go.md|CloseLogBridge]] (function: calls) — *CloseLogBridge closes the active gRPC log bridge connection on service shutdown.*
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*
 - [[web-interface/src/server/facade.go.md|NewServerFacade]] (function: calls)
 - [[web-interface/src/server/facade.go.md|ServerFacade.Start]] (method: calls)
@@ -54,7 +54,8 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main.go`.
 ### 🔌 Consumers (Inbound)
 - [[web-interface/cmd/web-interface/main.go.md|buildMainHTTPHandler]] (function: belongs_to) — *buildMainHTTPHandler wires the split public/protected HTTP handler used in production and integration tests.*
 - [[web-interface/cmd/web-interface/main.go.md|isLoopbackCaller]] (function: belongs_to)
-- [[web-interface/cmd/web-interface/main.go.md|main]] (function: belongs_to) — *ESSENTIAL PROCESS:*
+- [[web-interface/cmd/web-interface/main.go.md|isStrictLoopbackCaller]] (function: belongs_to)
+- [[web-interface/cmd/web-interface/main.go.md|main]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (calls)
 - [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (same_package)
 <!-- SYNC:END -->

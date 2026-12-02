@@ -19,6 +19,8 @@ Automatically generated mirror for `safe-socket/cmd/libsafesocket/main.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[safe-socket/src/cgo_bridge/errors.c.md|free_socket_error]] (function: calls)
+- [[safe-socket/src/cgo_bridge/errors.c.md|get_socket_error]] (function: calls)
 - [[safe-socket/src/cgo_bridge/errors.c.md|set_socket_error]] (function: calls)
 - [[safe-socket/src/cgo_bridge/initialize.go.md|initialize.go]] (imports)
 - [[safe-socket/src/cgo_bridge/sanitizer.go.md|SanitizeString]] (function: calls) — *SanitizeString ensures that strings coming from C are clean.*
@@ -40,5 +42,7 @@ Automatically generated mirror for `safe-socket/cmd/libsafesocket/main.go`.
 - [[safe-socket/cmd/libsafesocket/main.go.md|main]] (function: belongs_to)
 - [[safe-socket/cmd/libsafesocket/main.go.md|setError]] (function: belongs_to)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.hpp]] (calls)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|bridge.py]] (calls)
+- [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (calls)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (calls)
 <!-- SYNC:END -->

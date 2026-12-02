@@ -26,6 +26,7 @@ Automatically generated mirror for `flexible-logger/src/sink/rolling_file_test.g
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[flexible-logger/src/sink/rolling_file_test.go.md|TestRollingFileWriter_RotateRenameFailurePreservesActiveLog]] (function: belongs_to)
 - [[flexible-logger/src/sink/rolling_file_test.go.md|TestRollingFileWriter_Rotation]] (function: belongs_to)
 <!-- SYNC:END -->
 

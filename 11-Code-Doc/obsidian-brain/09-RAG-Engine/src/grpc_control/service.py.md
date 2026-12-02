@@ -28,4 +28,5 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/grpc_contro
 - [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|SyncDocs]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|start_grpc_server]] (function: belongs_to) — *Initializes and starts the asynchronous RAG Control gRPC server.*
+- [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|stop_grpc_server]] (function: belongs_to) — *Gracefully stops the asynchronous RAG Control gRPC server if running.*
 <!-- SYNC:END -->

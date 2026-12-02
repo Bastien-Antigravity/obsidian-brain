@@ -26,6 +26,8 @@ Automatically generated mirror for `notif-server/src/sanitizer/sanitizer.go`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
+- [[notif-server/cmd/notif-server/main.go.md|main.go]] (calls)
+- [[notif-server/cmd/notif-server/main.go.md|main.go]] (imports)
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (calls)
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[notif-server/src/notifiers/discord.go.md|discord.go]] (calls)
@@ -43,6 +45,9 @@ Automatically generated mirror for `notif-server/src/sanitizer/sanitizer.go`.
 - [[notif-server/src/sanitizer/sanitizer.go.md|SanitizeHeader]] (function: belongs_to) — *and Unicode line/paragraph separators to prevent MIME/HTTP header injection.*
 - [[notif-server/src/sanitizer/sanitizer_test.go.md|sanitizer_test.go]] (calls)
 - [[notif-server/src/sanitizer/sanitizer_test.go.md|sanitizer_test.go]] (same_package)
+- [[notif-server/src/telegram/manager.go.md|manager.go]] (calls)
+- [[notif-server/src/telegram/manager.go.md|manager.go]] (imports)
+- [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

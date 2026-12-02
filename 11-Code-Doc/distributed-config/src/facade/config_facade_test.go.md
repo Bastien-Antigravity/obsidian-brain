@@ -19,6 +19,7 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade_
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[distributed-config/src/facade/config_facade.go.md|Config.Close]] (method: calls)
 - [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKey]] (method: calls) — *DeleteKey removes a single key from a section.*
 - [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeysWithOCC]] (method: calls) — *Returns ErrVersionConflict if expectedVersion does not match server version.*
 - [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeys]] (method: calls) — *DeleteKeys removes specified section keys from live configuration and syncs to server.*
@@ -34,4 +35,5 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade_
 - [[distributed-config/distributed_config.go.md|distributed_config.go]] (imports)
 - [[distributed-config/src/facade/config_facade_test.go.md|TestFacade_OCCAndDeletions]] (function: belongs_to)
 - [[distributed-config/src/facade/config_facade_test.go.md|TestNewConfig]] (function: belongs_to)
+- [[distributed-config/src/facade/config_facade_test.go.md|writeTempConfigFixture]] (function: belongs_to)
 <!-- SYNC:END -->

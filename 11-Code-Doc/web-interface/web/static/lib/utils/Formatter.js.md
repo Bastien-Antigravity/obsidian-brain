@@ -27,12 +27,6 @@ tags:
 - [[web-interface/web/static/lib/utils/Formatter.js.md|Formatter.truncate]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/web/html/MarketObserver.html.md|MarketObserver.html]] (calls)
-- [[web-interface/backup_cleaned_assets/web/html/RtTaAnalyst.html.md|RtTaAnalyst.html]] (calls)
-- [[web-interface/backup_cleaned_assets/web/html/TAIndicatorsAll.html.md|TAIndicatorsAll.html]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/analyst/charts.js.md|charts.js]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|realtime-common.js]] (calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/ta-indicators.js.md|ta-indicators.js]] (calls)
 - [[web-interface/web/static/js/timescaledb-inspector.js.md|timescaledb-inspector.js]] (calls)
 - [[web-interface/web/static/lib/utils/Formatter.js.md|Formatter.clock]] (method: belongs_to)
 - [[web-interface/web/static/lib/utils/Formatter.js.md|Formatter.compact]] (method: belongs_to)

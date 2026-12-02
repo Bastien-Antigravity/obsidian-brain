@@ -23,10 +23,7 @@ Automatically generated mirror for `web-interface/web/static/js/log-server-inspe
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/ChartManager.js.md|ChartManager.clear]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|i.sort]] (method: calls)
 - [[web-interface/src/logclient/log_service.pb.go.md|Level.Number]] (method: calls)
-- [[web-interface/web/pages/02-Ecosystem-Discovery/02-FleetLiveLogs.html.md|LEVEL_NAMES]] (constant: calls)
 - [[web-interface/web/static/js/log-server-inspector.js.md|LogServerDataManager.fetchStats]] (method: defines_method)
 - [[web-interface/web/static/js/log-server-inspector.js.md|LogServerDataManager.fetchTailLogs]] (method: defines_method)
 - [[web-interface/web/static/js/log-server-inspector.js.md|LogServerInspectorMFE.bindEvents]] (method: defines_method)

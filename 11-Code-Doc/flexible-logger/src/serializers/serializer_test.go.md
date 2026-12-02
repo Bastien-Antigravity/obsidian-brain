@@ -28,4 +28,5 @@ tags:
 - [[flexible-logger/src/serializers/serializer_test.go.md|TestCapnpSerializer]] (function: belongs_to)
 - [[flexible-logger/src/serializers/serializer_test.go.md|TestJSONSerializer]] (function: belongs_to)
 - [[flexible-logger/src/serializers/serializer_test.go.md|TestTextSerializer]] (function: belongs_to)
+- [[flexible-logger/src/serializers/serializer_test.go.md|TestTextSerializer_EscapesNewlines]] (function: belongs_to)
 <!-- SYNC:END -->

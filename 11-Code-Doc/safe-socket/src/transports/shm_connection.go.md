@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `safe-socket/src/transports/shm_connection.go`.
 
 > **Essential Process**:
-> Implements lock-free single-producer single-consumer (SPSC) shared memory (SHM) ring buffers via memory-mapped files (mmap) for ultra-low latency IPC.
+> Implements lock-free single-producer single-consumer (SPSC) shared memory (SHM) ring buffers via memory-mapped files (mmap) with producer/consumer synchronization and adaptive spin-sleep backoff for ultra-low latency IPC.
 
 ## 🏗️ Architectural Context
 
@@ -23,14 +23,16 @@ Automatically generated mirror for `safe-socket/src/transports/shm_connection.go
 - [[safe-socket/src/transports/shm_connection.go.md|ShmAddr.String]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Close]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.LocalAddr]] (method: defines_method) — *LocalAddr returns the local network address (SHM pseudo-address).*
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: defines_method) — *ReadMessage for SHM reads exactly one frame.*
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: defines_method) — *Read (Consumer Role)*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: defines_method) — *ReadMessage for SHM reads exactly one frame into a newly allocated buffer.*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: defines_method) — *Read (Consumer Role) reads a framed payload into the caller's slice p.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.RemoteAddr]] (method: defines_method) — *RemoteAddr returns the remote network address (SHM pseudo-address).*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetIdleTimeout]] (method: defines_method) — *SetIdleTimeout updates the internal idle timeout and refreshes current deadlines.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetWriteDeadline]] (method: defines_method)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: defines_method) — *Write (Producer Role)*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: defines_method) — *Write (Producer Role, synchronized across goroutines within this process).*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: defines_method) — *without owning the underlying File/MMap unmap lifecycle.*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFrame]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFromRing]] (method: defines_method) — *readFromRing is a helper to handle wrapped reads.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.refreshReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.refreshWriteDeadline]] (method: defines_method)
@@ -64,14 +66,16 @@ Automatically generated mirror for `safe-socket/src/transports/shm_connection.go
 - [[safe-socket/src/transports/shm_connection.go.md|ShmAddr]] (struct: defines_method) — *ShmAddr implements net.Addr for Shared Memory.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Close]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.LocalAddr]] (method: belongs_to) — *LocalAddr returns the local network address (SHM pseudo-address).*
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: belongs_to) — *ReadMessage for SHM reads exactly one frame.*
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: belongs_to) — *Read (Consumer Role)*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: belongs_to) — *ReadMessage for SHM reads exactly one frame into a newly allocated buffer.*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: belongs_to) — *Read (Consumer Role) reads a framed payload into the caller's slice p.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.RemoteAddr]] (method: belongs_to) — *RemoteAddr returns the remote network address (SHM pseudo-address).*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetIdleTimeout]] (method: belongs_to) — *SetIdleTimeout updates the internal idle timeout and refreshes current deadlines.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetWriteDeadline]] (method: belongs_to)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: belongs_to) — *Write (Producer Role)*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: belongs_to) — *Write (Producer Role, synchronized across goroutines within this process).*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: belongs_to) — *without owning the underlying File/MMap unmap lifecycle.*
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFrame]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFromRing]] (method: belongs_to) — *readFromRing is a helper to handle wrapped reads.*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.refreshReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.refreshWriteDeadline]] (method: belongs_to)
@@ -82,8 +86,11 @@ Automatically generated mirror for `safe-socket/src/transports/shm_connection.go
 - [[safe-socket/src/transports/shm_connection.go.md|StatusIdle]] (constant: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|StatusListening]] (constant: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|TotalSize]] (constant: belongs_to)
+- [[safe-socket/src/transports/shm_connection.go.md|shmSpinWait]] (function: belongs_to)
 - [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (calls)
 - [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (same_package)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (calls)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (same_package)
 - [[safe-socket/src/transports/zombie_test.go.md|zombie_test.go]] (calls)
 - [[safe-socket/src/transports/zombie_test.go.md|zombie_test.go]] (same_package)
 <!-- SYNC:END -->

@@ -45,6 +45,8 @@ Automatically generated mirror for `web-interface/src/router/router_test.go`.
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
 - [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (calls)
 - [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (same_package)
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (calls)
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (same_package)
 - [[web-interface/src/router/router.go.md|router.go]] (calls)
 - [[web-interface/src/router/router.go.md|router.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|TestDecryptionEndpointRemoved]] (function: belongs_to)

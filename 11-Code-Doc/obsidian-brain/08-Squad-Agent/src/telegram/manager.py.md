@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/telegram/manager.py`.
 
 > **Essential Process**:
-> Provides the dynamic Telegram TeleClient controller for Squad Control. Exposes submenus to switch active modes and execute subcommands.
+> Provides the dynamic Telegram TeleClient controller for Squad Control. Exposes submenus to switch active modes, execute subcommands, and manage AutoRepair incidents.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -36,7 +36,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/telegram/m
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|MenuManager]] (class: belongs_to) — *Orchestrates dynamic rebuild operations for the Squad Control Telegram menu.*
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|SetupTelegram]] (function: belongs_to) — *Initializes dynamic Tele-Remote client, binds updates, and registers exit handlers.*
+- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|SetupTelegram]] (function: belongs_to) — *Initializes dynamic Tele-Remote client, binds TLS/auth policy, and registers exit handlers.*
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|approve_cb]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|cmd_cb]] (function: belongs_to)
@@ -48,7 +48,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/telegram/m
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|make_mode_callback]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|make_reject_cb]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|mode_cb]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|push]] (function: belongs_to) — *Trigger background transmission of the updated UI menu state*
+- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|push]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|rebuild_menu]] (function: belongs_to) — *Pulls status, modes, and commands to rebuild the Telegram menu.*
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|reject_cb]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|start_tc]] (function: belongs_to)

@@ -22,8 +22,6 @@ Automatically generated mirror for `web-interface/src/middleware/middleware.go`.
 - [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/src/postgres_browser/postgres_browser.go.md|postgres_browser.go]] (calls)
-- [[web-interface/backup_cleaned_assets/src/postgres_browser/postgres_browser.go.md|postgres_browser.go]] (imports)
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
 - [[web-interface/src/middleware/middleware.go.md|AuthMiddleware]] (function: belongs_to) — *AuthMiddleware Authentication*

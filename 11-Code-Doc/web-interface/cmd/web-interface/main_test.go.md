@@ -21,6 +21,7 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main_test.go
 ### 📦 Dependencies (Outbound)
 - [[web-interface/cmd/web-interface/main.go.md|buildMainHTTPHandler]] (function: calls) — *buildMainHTTPHandler wires the split public/protected HTTP handler used in production and integration tests.*
 - [[web-interface/cmd/web-interface/main.go.md|isLoopbackCaller]] (function: calls)
+- [[web-interface/cmd/web-interface/main.go.md|isStrictLoopbackCaller]] (function: calls)
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (same_package)
 - [[web-interface/cmd/web-interface/main_test.go.md|mockLogger.Close]] (method: defines_method)
 - [[web-interface/cmd/web-interface/main_test.go.md|mockLogger.Critical]] (method: defines_method)
@@ -35,9 +36,9 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main_test.go
 - [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: calls) — *RegisterHandlers binds the MFE endpoints to the HTTP ServeMux.*
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-- [[web-interface/src/router/base_ecosystem.go.md|base_ecosystem.go]] (imports)
 - [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls) — *GetMFERegistry returns the active MFE registry instance, if set.*
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*
 
 ### 🔌 Consumers (Inbound)
@@ -49,6 +50,7 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main_test.go
 - [[web-interface/cmd/web-interface/main_test.go.md|TestMFEShellHeaderAndHeroStructure]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|TestOpenMFERegistrationAPIAndFluidLayout]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|TestProductionSplitMuxContractsAndAuth]] (function: belongs_to)
+- [[web-interface/cmd/web-interface/main_test.go.md|TestSecondCheckIngest404AndReverseProxy]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|TestSetupRoutesAndRendering]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|TestSetupRoutesMFERouting]] (function: belongs_to)
 - [[web-interface/cmd/web-interface/main_test.go.md|TestStaticJSEndpoints]] (function: belongs_to)

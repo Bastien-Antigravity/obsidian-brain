@@ -21,7 +21,7 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
 - [[config-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance*
-- [[config-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls)
+- [[config-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls) — *Handler returns the REST API handler with route registration and CORS wrapping.*
 - [[config-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.DeleteConfig]] (method: defines_method)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.GetConfig]] (method: defines_method)
@@ -66,6 +66,7 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerContractsEndpoint]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerRejectsWrongMethods]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandlerServesStaticMFEAndCORSPreflight]] (function: belongs_to)
+- [[config-server/src/rest/rest_handler_test.go.md|TestHandler_DeleteConfigAndValidation]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|TestHandler_SetConfig_OCCConflict]] (function: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.DeleteConfig]] (method: belongs_to)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.GetConfig]] (method: belongs_to)

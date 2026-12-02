@@ -76,4 +76,5 @@ Automatically generated mirror for `docker-deployment/scripts/operations.py`.
 - [[docker-deployment/scripts/operations.py.md|stop_native]] (function: belongs_to) — *Stop all native processes cleanly with full per-service visibility.*
 - [[docker-deployment/scripts/operations.py.md|sync_workspace_local_resolvers]] (function: belongs_to) — *Synchronize workspace-local Go (go.work), Rust (.cargo/config.toml), and Python (.pth) resolvers.*
 - [[docker-deployment/scripts/operations.py.md|update_native_yaml_secret]] (function: belongs_to) — *Update a secret field in docker-deployment/modes/local/config/native.yaml directly.*
+- [[docker-deployment/scripts/operations.py.md|verify_native_artifacts]] (function: belongs_to)
 <!-- SYNC:END -->

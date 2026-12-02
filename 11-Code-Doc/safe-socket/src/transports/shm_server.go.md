@@ -23,15 +23,18 @@ Automatically generated mirror for `safe-socket/src/transports/shm_server.go`.
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: calls) — *LocalAddr returns the local network address.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
 - [[safe-socket/src/transports/shm_connection.go.md|NewShmTransport]] (function: calls)
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: calls) — *without owning the underlying File/MMap unmap lifecycle.*
 - [[safe-socket/src/transports/shm_connection.go.md|shm_connection.go]] (same_package)
-- [[safe-socket/src/transports/shm_server.go.md|ShmListener.Accept]] (method: defines_method) — *Note: Current implementation is 1-to-1 (Point-to-Point).*
+- [[safe-socket/src/transports/shm_server.go.md|ShmListener.Accept]] (method: defines_method) — *Closing the returned session handle resets the ring state and allows subsequent clients to connect.*
 - [[safe-socket/src/transports/shm_server.go.md|ShmListener.Addr]] (method: defines_method)
 - [[safe-socket/src/transports/shm_server.go.md|ShmListener.Close]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (same_package)
 - [[safe-socket/src/transports/shm_server.go.md|ListenShm]] (function: belongs_to) — *ListenShm creates (or opens) the SHM file and prepares it for a client connection.*
-- [[safe-socket/src/transports/shm_server.go.md|ShmListener.Accept]] (method: belongs_to) — *Note: Current implementation is 1-to-1 (Point-to-Point).*
+- [[safe-socket/src/transports/shm_server.go.md|ShmListener.Accept]] (method: belongs_to) — *Closing the returned session handle resets the ring state and allows subsequent clients to connect.*
 - [[safe-socket/src/transports/shm_server.go.md|ShmListener.Addr]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_server.go.md|ShmListener.Close]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_server.go.md|ShmListener]] (struct: belongs_to) — *ShmListener implements interfaces.TransportListener for Shared Memory.*

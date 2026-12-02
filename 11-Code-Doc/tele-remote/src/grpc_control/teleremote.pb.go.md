@@ -138,6 +138,7 @@ tags:
 - [[tele-remote/src/grpc_control/teleremote.pb.go.md|x]] (struct: belongs_to)
 - [[tele-remote/src/publishers/grpc.go.md|grpc.go]] (calls)
 - [[tele-remote/src/publishers/grpc.go.md|grpc.go]] (imports)
+- [[tele-remote/src/subscribers/grpc.go.md|grpc.go]] (calls)
 - [[tele-remote/src/subscribers/grpc.go.md|grpc.go]] (imports)
 - [[tele-remote/src/subscribers/grpc_test.go.md|grpc_test.go]] (imports)
 <!-- SYNC:END -->

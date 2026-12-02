@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `notif-server/cmd/test/integration_test.go`.
 
 > **Essential Process**:
-> Full End-to-End integration test for the notification ecosystem. Verifies the complete flow from TCP ingestion to platform delivery.
+> Full End-to-End integration test for the notification server pipeline. Verifies the complete flow from SafeSocket TCP Cap'n Proto ingestion to worker queue routing and provider delivery using a self-contained config fixture.
 
 ## 🏗️ Architectural Context
 
@@ -37,6 +37,8 @@ Automatically generated mirror for `notif-server/cmd/test/integration_test.go`.
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Stream]] (method: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Trade]] (method: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Warning]] (method: defines_method)
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger.hasLog]] (method: defines_method)
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger.record]] (method: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.GetLogLevel]] (method: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.GetTag]] (method: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.SendMessage]] (method: defines_method)
@@ -45,11 +47,11 @@ Automatically generated mirror for `notif-server/cmd/test/integration_test.go`.
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
 - [[notif-server/src/core/notifier.go.md|Notifier.RegisterSender]] (method: calls) — *RegisterSender registers a custom or programmatic notification sender with its dedicated worker.*
-- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls)
-- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call to avoid unbounded memory leaks and data races [NS-6].*
+- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls) — *NewNotifHandler creates a new NotifNcapHandler instance.*
+- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call and skips empty fields/lists to minimize allocations.*
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
 - [[notif-server/src/server/server.go.md|Server.Start]] (method: calls) — *Start listens for incoming TCP and gRPC connections.*
-- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls) — *Stop shuts down the server.*
+- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls) — *waiting for active client handlers to exit.*
 - [[notif-server/src/server/server.go.md|server.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
@@ -72,11 +74,13 @@ Automatically generated mirror for `notif-server/cmd/test/integration_test.go`.
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Stream]] (method: belongs_to)
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Trade]] (method: belongs_to)
 - [[notif-server/cmd/test/integration_test.go.md|mockLogger.Warning]] (method: belongs_to)
-- [[notif-server/cmd/test/integration_test.go.md|mockLogger]] (struct: belongs_to) — *mockLogger implementation for the integration test*
-- [[notif-server/cmd/test/integration_test.go.md|mockLogger]] (struct: defines_method) — *mockLogger implementation for the integration test*
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger.hasLog]] (method: belongs_to)
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger.record]] (method: belongs_to)
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger]] (struct: belongs_to)
+- [[notif-server/cmd/test/integration_test.go.md|mockLogger]] (struct: defines_method)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.GetLogLevel]] (method: belongs_to)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.GetTag]] (method: belongs_to)
 - [[notif-server/cmd/test/integration_test.go.md|mockSender.SendMessage]] (method: belongs_to)
-- [[notif-server/cmd/test/integration_test.go.md|mockSender]] (struct: belongs_to) — *mockSender to verify the final delivery*
-- [[notif-server/cmd/test/integration_test.go.md|mockSender]] (struct: defines_method) — *mockSender to verify the final delivery*
+- [[notif-server/cmd/test/integration_test.go.md|mockSender]] (struct: belongs_to)
+- [[notif-server/cmd/test/integration_test.go.md|mockSender]] (struct: defines_method)
 <!-- SYNC:END -->

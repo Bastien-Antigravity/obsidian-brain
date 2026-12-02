@@ -26,8 +26,8 @@ Automatically generated mirror for `web-interface/cmd/web-interface/home_dynamic
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: calls) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
 - [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls) — *RegisterExtended registers a microservice with full extended metadata fields.*
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
-- [[web-interface/src/router/base_ecosystem.go.md|base_ecosystem.go]] (imports)
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*
 
 ### 🔌 Consumers (Inbound)

@@ -14,7 +14,7 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout_test.g
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: calls) — *and infinite reconnect resilience (MaxRetries: -1) for clients.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: calls) — *NewHybridSocketConfig constructs a SocketConfig pre-populated with hybrid transport/mode timeouts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolveHybridTimeouts]] (function: calls) — *profile/transport name, socket role ("client" or "server"), and deployment mode (isDocker).*
 - [[safe-socket/src/models/hybrid_timeout.go.md|hybrid_timeout.go]] (same_package)
 

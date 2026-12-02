@@ -49,6 +49,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/mc
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_query_symbols]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run_cmd]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_run_query]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_scan_concepts]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_scan_dir]] (function: belongs_to) — *Sub-function for recursive listing respecting firewalls*
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|_search_walk]] (function: belongs_to)

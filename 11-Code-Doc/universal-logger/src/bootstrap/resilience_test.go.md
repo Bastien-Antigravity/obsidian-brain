@@ -20,6 +20,8 @@ tags:
 - [[universal-logger/src/bootstrap/unilog.go.md|InitWithOptions]] (function: calls) — *It supports dependency injection (ExistingConfig) and specialized metadata.*
 - [[universal-logger/src/bootstrap/unilog.go.md|Init]] (function: calls) — *existingConfig: OPTIONAL. If provided, the logger will use this configuration instance instead of creating a new one.*
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (same_package)
+- [[universal-logger/src/bootstrap/unilog_test.go.md|setupIsolatedBootstrapConfig]] (function: calls)
+- [[universal-logger/src/bootstrap/unilog_test.go.md|unilog_test.go]] (same_package)
 - [[universal-logger/src/utils/notif_message.go.md|notif_message.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

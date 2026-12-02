@@ -21,6 +21,8 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|BindLoggerMission]] (function: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|ExtractHeaders]] (function: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|ExtractMissionId]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|InjectHeaders]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|MICROSERVICE_TOOLBOX_TRACE_MISSION_TRACE_HPP]] (macro: belongs_to) — *ifndef MICROSERVICE_TOOLBOX_TRACE_MISSION_TRACE_HPP*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|ResolveEnvMissionId]] (function: belongs_to)

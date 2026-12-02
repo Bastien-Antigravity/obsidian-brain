@@ -41,10 +41,10 @@ Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[flexible-logger/src/profiles/cloud_native.go.md|cloud_native.go]] (calls)
+- [[flexible-logger/src/profiles/common.go.md|common.go]] (calls)
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (calls)
 - [[flexible-logger/src/profiles/minimal.go.md|minimal.go]] (calls)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (calls)
-- [[flexible-logger/src/profiles/notif_logger.go.md|notif_logger.go]] (calls)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Close]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: belongs_to) — *DroppedCount returns the total number of log entries dropped due to buffer saturation.*

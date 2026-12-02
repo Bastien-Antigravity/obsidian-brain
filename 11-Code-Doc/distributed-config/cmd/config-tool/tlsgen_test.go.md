@@ -20,11 +20,18 @@ Automatically generated mirror for `distributed-config/cmd/config-tool/tlsgen_te
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[distributed-config/cmd/config-tool/main.go.md|generateRSAKeyPair]] (function: calls)
+- [[distributed-config/cmd/config-tool/main.go.md|main.go]] (same_package)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|generateFleetCA]] (function: calls)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|generateServiceCert]] (function: calls)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|tlsgen.go]] (same_package)
+- [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: calls)
+- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls)
+- [[distributed-config/src/secret/crypto.go.md|ResetKeyCache]] (function: calls) — *ResetKeyCache clears the in-memory memoized RSA private key.*
+- [[distributed-config/src/secret/crypto.go.md|crypto.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[distributed-config/cmd/config-tool/tlsgen_test.go.md|TestKeygen_PermissionsAndRoundTrip]] (function: belongs_to)
 - [[distributed-config/cmd/config-tool/tlsgen_test.go.md|TestTLSGen_CAAndServiceLeafChain]] (function: belongs_to)
 - [[distributed-config/cmd/config-tool/tlsgen_test.go.md|TestTLSGen_ValidateServiceName]] (function: belongs_to)
 - [[distributed-config/cmd/config-tool/tlsgen_test.go.md|mustReadCert]] (function: belongs_to)

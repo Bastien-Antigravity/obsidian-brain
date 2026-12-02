@@ -20,15 +20,17 @@ Automatically generated mirror for `config-server/src/server/connection.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
-- [[config-server/src/core/request_handler.go.md|ProcessRequest]] (function: calls) — *It delegates to ProcessRequestWithVersion for atomic version-stamped execution.*
+- [[config-server/src/core/request_handler.go.md|ProcessRequestWithVersion]] (function: calls) — *stamping response and broadcast frames with the exact committed store version.*
 - [[config-server/src/server/connection.go.md|Server.handleConnection]] (method: defines_method)
-- [[config-server/src/server/server.go.md|Server.addListener]] (method: calls)
-- [[config-server/src/server/server.go.md|Server.removeListener]] (method: calls)
-- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: calls)
+- [[config-server/src/server/server.go.md|Server.addListener]] (method: calls) — *addListener adds a client mailbox to the broadcast list via atomic pointer swap.*
+- [[config-server/src/server/server.go.md|Server.removeListener]] (method: calls) — *removeListener removes a client from the broadcast list via atomic pointer swap.*
+- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: calls) — *Close signals the mailbox to stop accepting or draining messages without closing send.*
 - [[config-server/src/server/server.go.md|newClientMailbox]] (function: calls)
 - [[config-server/src/server/server.go.md|server.go]] (same_package)
+- [[config-server/src/server/server_test.go.md|mockLogger.Debug]] (method: calls)
 - [[config-server/src/server/server_test.go.md|mockLogger.Error]] (method: calls)
-- [[config-server/src/server/server_test.go.md|mockLogger.Info]] (method: calls)
+- [[config-server/src/server/server_test.go.md|mockLogger.Logon]] (method: calls)
+- [[config-server/src/server/server_test.go.md|mockLogger.Logout]] (method: calls)
 - [[config-server/src/server/server_test.go.md|mockLogger.Warning]] (method: calls)
 - [[config-server/src/server/server_test.go.md|server_test.go]] (same_package)
 

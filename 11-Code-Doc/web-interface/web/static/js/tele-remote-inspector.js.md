@@ -23,7 +23,6 @@ Automatically generated mirror for `web-interface/web/static/js/tele-remote-insp
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/gridstack-all.js.md|_.disabled]] (method: calls)
 - [[web-interface/web/static/js/log-server-inspector.js.md|LogServerInspectorMFE.onUnmount]] (method: calls)
 - [[web-interface/web/static/js/log-server-inspector.js.md|log-server-inspector.js]] (same_package)
 - [[web-interface/web/static/js/tele-remote-inspector.js.md|TeleRemoteDataManager.fetchStats]] (method: defines_method)

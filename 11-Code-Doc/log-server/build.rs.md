@@ -22,5 +22,5 @@ Automatically generated mirror for `log-server/build.rs`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[log-server/build.rs.md|main]] (function: belongs_to) — *! - APP_VERSION: Injected cargo rustc environment variable.*
+- [[log-server/build.rs.md|main]] (function: belongs_to) — *! - src/schema/proto/log_service.proto: Input proto schema for log bridge.*
 <!-- SYNC:END -->

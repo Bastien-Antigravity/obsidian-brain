@@ -24,6 +24,8 @@ Automatically generated mirror for `distributed-config/src/secret/crypto.go`.
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/cmd/config-tool/main.go.md|main.go]] (calls)
 - [[distributed-config/cmd/config-tool/main.go.md|main.go]] (imports)
+- [[distributed-config/cmd/config-tool/tlsgen_test.go.md|tlsgen_test.go]] (calls)
+- [[distributed-config/cmd/config-tool/tlsgen_test.go.md|tlsgen_test.go]] (imports)
 - [[distributed-config/distributed_config.go.md|distributed_config.go]] (imports)
 - [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: belongs_to)
 - [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: belongs_to)

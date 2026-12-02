@@ -22,6 +22,8 @@ Automatically generated mirror for `distributed-config/src/cgo_bridge/initialize
 - [[distributed-config/distributed_config.go.md|distributed_config.go]] (imports)
 - [[distributed-config/src/cgo_bridge/sanitizer.go.md|sanitizeString]] (function: calls) — *that might have leaked through the FFI boundary.*
 - [[distributed-config/src/cgo_bridge/sanitizer.go.md|sanitizer.go]] (same_package)
+- [[distributed-config/src/factory/config_factory.go.md|NewStrategy]] (function: calls)
+- [[distributed-config/src/factory/config_factory.go.md|config_factory.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/cmd/libdistconf/main.go.md|main.go]] (calls)

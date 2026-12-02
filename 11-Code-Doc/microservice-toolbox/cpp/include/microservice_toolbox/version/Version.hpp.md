@@ -40,6 +40,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/version/Version.hpp.md|reset_version]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/version/Version.hpp.md|resolve_version]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/version/Version.hpp.md|set_version]] (function: belongs_to)
+- [[microservice-toolbox/go/pkg/config/loader.go.md|loader.go]] (calls)
 - [[microservice-toolbox/go/pkg/network/tls.go.md|tls.go]] (calls)
 <!-- SYNC:END -->
 

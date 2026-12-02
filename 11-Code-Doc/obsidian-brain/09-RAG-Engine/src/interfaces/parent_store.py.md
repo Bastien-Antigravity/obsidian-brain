@@ -10,7 +10,9 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/interfaces/
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[obsidian-brain/09-RAG-Engine/src/interfaces/storage.py.md|Storage]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/storage.py.md|storage.py]] (imports)
+- [[obsidian-brain/09-RAG-Engine/src/interfaces/storage.py.md|storage.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|multi_tenant_proxy.py]] (calls)

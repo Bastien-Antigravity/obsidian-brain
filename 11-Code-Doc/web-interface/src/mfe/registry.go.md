@@ -49,7 +49,6 @@ Automatically generated mirror for `web-interface/src/mfe/registry.go`.
 - [[web-interface/src/mfe/registry_test.go.md|registry_test.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/backup_cleaned_assets/src/postgres_browser/postgres_browser.go.md|postgres_browser.go]] (calls)
 - [[web-interface/cmd/web-interface/fleet_health_scenario_test.go.md|fleet_health_scenario_test.go]] (calls)
 - [[web-interface/cmd/web-interface/fleet_health_scenario_test.go.md|fleet_health_scenario_test.go]] (imports)
 - [[web-interface/cmd/web-interface/home_dynamic_test.go.md|home_dynamic_test.go]] (calls)
@@ -58,7 +57,6 @@ Automatically generated mirror for `web-interface/src/mfe/registry.go`.
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
 - [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (calls)
 - [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (imports)
-- [[web-interface/src/core/controller.go.md|controller.go]] (calls)
 - [[web-interface/src/mfe/registry.go.md|Alias]] (struct: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|CanvasSpec.UnmarshalJSON]] (method: belongs_to) — *UnmarshalJSON supports both camelCase (preferredX) and snake_case (preferred_x).*
 - [[web-interface/src/mfe/registry.go.md|CanvasSpec]] (struct: belongs_to) — *CanvasSpec declares presentation attributes for the transport SVG mesh canvas and UI tiers.*
@@ -116,6 +114,7 @@ Automatically generated mirror for `web-interface/src/mfe/registry.go`.
 - [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (imports)
 - [[web-interface/src/router/mesh_topology_test.go.md|mesh_topology_test.go]] (calls)
 - [[web-interface/src/router/mesh_topology_test.go.md|mesh_topology_test.go]] (imports)
+- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (calls)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (calls)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (imports)
 - [[web-interface/src/router/spec_exchange_test.go.md|spec_exchange_test.go]] (calls)

@@ -74,6 +74,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/co
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|pgvector.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|file_watcher.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|manager.py]] (calls)
+- [[obsidian-brain/09-RAG-Engine/src/telegram/manager.py.md|manager.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|server.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/web/static/js/CodebaseVisualizer.js.md|CodebaseVisualizer.js]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/web/static/js/graph/CycleDetector.js.md|CycleDetector.js]] (calls)

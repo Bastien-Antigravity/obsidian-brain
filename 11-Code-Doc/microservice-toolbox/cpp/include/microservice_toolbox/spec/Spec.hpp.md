@@ -23,9 +23,11 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetCapabilityString]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetGRPCListenAddr]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetListenAddr]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetLogger]] (method: calls)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetPublicIP]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetRESTAddr]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetVersion]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.hpp]] (imports)
@@ -102,6 +104,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|HealthSpec.to_json]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|HealthSpec]] (struct: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|HealthSpec]] (struct: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|IsDockerInternalHost]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|JitteredBackoffMs]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|MICROSERVICE_TOOLBOX_SPEC_HPP]] (macro: belongs_to) — *ifndef MICROSERVICE_TOOLBOX_SPEC_HPP*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ProtocolSpec.FromJson]] (method: belongs_to)
@@ -112,6 +115,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ProtocolSpec.to_json]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ProtocolSpec]] (struct: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ProtocolSpec]] (struct: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ResolveMFEURL]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SendHttpRequest]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ServiceSpec.FromJson]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|ServiceSpec.ToJson]] (method: belongs_to)
@@ -133,6 +137,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SpecPublisher]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SpecPublisher]] (class: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|addrinfo]] (struct: belongs_to) — *endif*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|dockerEnv]] (constant: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|envHost]] (constant: belongs_to) — *if defined(_WIN32)*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|timeval]] (struct: belongs_to) — *else*
 <!-- SYNC:END -->

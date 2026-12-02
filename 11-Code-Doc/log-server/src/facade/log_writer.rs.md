@@ -13,13 +13,13 @@ tags:
 Automatically generated mirror for `log-server/src/facade/log_writer.rs`.
 
 > **Essential Process**:
-> ! Asynchronous single-authority FIFO file writer and rotation coordinator. Assigns ! monotonic sequence numbers upon channel dequeue, drains bursts into contiguous batches, ! flushes transactionally to _main.log, handles size-based rotation, and feeds the ! in-memory circular ring buffer in exact persistence order. ! ! DATA FLOW: ! 1. LogPacket stream from MPSC channel (FIFO arrival order) ! 2. Single-authority sequence assignment and burst draining up to batch_size ! 3. Transactional disk batch write, rotation check, and flush ! 4. Committed LogRingBuffer publication and non-blocking background console dispatch ! ! KEY PARAMETERS: ! - max_file_bytes: 10MB per log chunk before rotation. ! - backup_count: Number of historical rotated log files preserved (default 10). cli:allow-print ! - gap_timeout_ms: Periodic flush interval clamping window in milliseconds. use crate::core::log_formatter::format_log_message; use crate::core::transactional_writer::TransactionalFileWriter; use crate::models::log_entry::LogEntry; use crate::models::log_packet::LogPacket; use crate::utils::helpers::{get_hostname, get_utc_timestamp}; use std::path::PathBuf; use std::sync::atomic::AtomicBool; use std::sync::Arc; use tokio::{ sync::mpsc, time::Duration, }; / Log writer configuration [derive(Clone)] pub struct WriterConfig { pub initial_batch_size: usize, pub buffer_size: usize, pub max_retries: usize, pub retry_delay_ms: u64, pub max_file_bytes: u64, pub backup_count: usize, pub gap_timeout_ms: u64, pub sync_on_flush: Arc<AtomicBool>, }
+> ! Asynchronous single-authority FIFO file writer and rotation coordinator. Assigns ! monotonic sequence numbers upon channel dequeue, drains bursts into contiguous batches, ! flushes transactionally to _main.log, handles size-based rotation, and feeds the ! in-memory circular ring buffer in exact persistence order. ! ! DATA FLOW: ! 1. LogPacket stream from MPSC channel (FIFO arrival order) ! 2. Single-authority sequence assignment and burst draining up to batch_size ! 3. Transactional disk batch write, rotation check, and flush ! 4. Committed LogRingBuffer publication and non-blocking background console dispatch ! ! KEY PARAMETERS: ! - max_file_bytes: 10MB per log chunk before rotation. ! - backup_count: Number of historical rotated log files preserved (default 10). cli:allow-print ! - gap_timeout_ms: Periodic flush interval clamping window in milliseconds. use crate::core::log_formatter::format_log_message; use crate::core::transactional_writer::TransactionalFileWriter; use crate::models::log_entry::LogEntry; use crate::models::log_packet::LogPacket; use crate::utils::helpers::{get_hostname, get_utc_timestamp}; use std::path::PathBuf; use std::sync::atomic::{AtomicBool, AtomicU64, Ordering}; use std::sync::Arc; use tokio::sync::mpsc; static DROPPED_CONSOLE_LOGS: AtomicU64 = AtomicU64::new(0); / Returns total count of console messages skipped due to slow terminal backpressure pub fn get_dropped_console_logs() -> u64 { DROPPED_CONSOLE_LOGS.load(Ordering::Relaxed) } / Log writer configuration [derive(Clone)] pub struct WriterConfig { pub initial_batch_size: usize, pub buffer_size: usize, pub max_retries: usize, pub retry_delay_ms: u64, pub max_file_bytes: u64, pub backup_count: usize, pub gap_timeout_ms: u64, pub sync_on_flush: Arc<AtomicBool>, }
 
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[log-server/src/core/log_formatter.rs.md|format_log_message]] (function: calls) — *Unified log message formatting - used by both protocols*
+- [[log-server/src/core/log_formatter.rs.md|format_log_message]] (function: calls) — *Unified log message formatting - single-buffer allocation path used by both protocols*
 - [[log-server/src/core/log_formatter.rs.md|log_formatter.rs]] (imports)
 - [[log-server/src/core/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.get_tail]] (method: calls) — *Retrieve the most recent entries up to `limit`, with optional filters*
@@ -51,7 +51,7 @@ Automatically generated mirror for `log-server/src/facade/log_writer.rs`.
 - [[log-server/src/models/mod.rs.md|mod.rs]] (imports)
 - [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
 - [[log-server/src/utils/helpers.rs.md|create_log_folder]] (function: calls) — *Create log folder if not exists*
-- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: calls) — *Get system hostname (cached)*
+- [[log-server/src/utils/helpers.rs.md|get_hostname]] (function: calls) — *Get system hostname (cached without redundant subprocess spawns when env or /etc/hostname is available)*
 - [[log-server/src/utils/helpers.rs.md|get_utc_timestamp]] (function: calls) — *Get current UTC timestamp as string*
 - [[log-server/src/utils/helpers.rs.md|helpers.rs]] (imports)
 - [[log-server/src/utils/helpers.rs.md|resolve_log_dir]] (function: calls) — *Resolve target log directory: LOG_DIR env var -> /var/log/log-server (Docker) -> <exec_parent>/logs.*
@@ -82,6 +82,7 @@ Automatically generated mirror for `log-server/src/facade/log_writer.rs`.
 - [[log-server/src/facade/log_writer.rs.md|WriterConfig.default]] (method: belongs_to)
 - [[log-server/src/facade/log_writer.rs.md|WriterConfig]] (struct: belongs_to) — *Log writer configuration*
 - [[log-server/src/facade/log_writer.rs.md|WriterConfig]] (struct: defines_method) — *Log writer configuration*
+- [[log-server/src/facade/log_writer.rs.md|get_dropped_console_logs]] (function: belongs_to) — *Returns total count of console messages skipped due to slow terminal backpressure*
 - [[log-server/src/facade/log_writer.rs.md|notify_disk_failure]] (function: belongs_to) — *Broadcast and record a fatal unrecoverable disk failure*
 - [[log-server/src/facade/log_writer.rs.md|test_rotate_files_cascading_and_pruning]] (function: belongs_to)
 - [[log-server/src/facade/log_writer.rs.md|test_rotate_files_zero_backups]] (function: belongs_to)

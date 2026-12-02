@@ -23,7 +23,11 @@ Automatically generated mirror for `config-server/src/helpers/config_updates.go`
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/core/request_handler.go.md|request_handler.go]] (calls)
+- [[config-server/src/grpc_control/service.go.md|service.go]] (calls)
 - [[config-server/src/helpers/config_updates.go.md|ApplyUpdates]] (function: belongs_to) — *It also supports key deletions via the "__DELETED__" sentinel value.*
+- [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: belongs_to) — *passwords, secrets, API keys) before writing audit or debug logs.*
 - [[config-server/src/helpers/config_updates_test.go.md|config_updates_test.go]] (calls)
 - [[config-server/src/helpers/config_updates_test.go.md|config_updates_test.go]] (same_package)
+- [[config-server/src/server/controller.go.md|controller.go]] (calls)
+- [[config-server/src/telegram/manager.go.md|manager.go]] (calls)
 <!-- SYNC:END -->

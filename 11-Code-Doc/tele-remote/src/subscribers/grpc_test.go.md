@@ -23,11 +23,11 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc_test.go`.
 - [[tele-remote/src/grpc_control/teleremote.pb.go.md|teleremote.pb.go]] (imports)
 - [[tele-remote/src/interfaces/subscriber.go.md|subscriber.go]] (imports)
 - [[tele-remote/src/publishers/grpc.go.md|GrpcPublisher.PublishCommand]] (method: calls) — *PublishCommand sends a command to the connected microservice if the context has not expired.*
-- [[tele-remote/src/publishers/grpc.go.md|NewGrpcPublisher]] (function: calls) — *NewGrpcPublisher creates a thread-safe gRPC stream publisher.*
+- [[tele-remote/src/publishers/grpc.go.md|NewGrpcPublisher]] (function: calls) — *NewGrpcPublisher creates a thread-safe gRPC stream publisher with an optional abort hook for stalled streams.*
 - [[tele-remote/src/publishers/grpc.go.md|grpc.go]] (imports)
 - [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: calls) — *Close gracefully stops the gRPC server within the bounded graceful timeout.*
 - [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: calls) — *ConfigureSecurity validates and initializes Option A TLS/mTLS credentials and auth token on the cold path.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: calls) — *Connect implements the grpc_control.TeleRemoteServiceServer stream loop*
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: calls) — *Connect implements the grpc_control.TeleRemoteServiceServer stream loop.*
 - [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: calls) — *UpdateRuntimeSecurity updates TLS enforcement policy and auth token dynamically while retaining valid active creds on...*
 - [[tele-remote/src/subscribers/grpc.go.md|NewGrpcSubscriber]] (function: calls) — *NewGrpcSubscriber instantiates a gRPC transport listener bound to ip:port.*
 - [[tele-remote/src/subscribers/grpc.go.md|grpc.go]] (same_package)
@@ -38,6 +38,8 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc_test.go`.
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Debug]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Error]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Info]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Logon]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Logout]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Warning]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|peerOverrideConn.RemoteAddr]] (method: defines_method)
 
@@ -61,6 +63,8 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc_test.go`.
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Debug]] (method: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Error]] (method: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Info]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Logon]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Logout]] (method: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger.Warning]] (method: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger]] (struct: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockLogger]] (struct: defines_method)

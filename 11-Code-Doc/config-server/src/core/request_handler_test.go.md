@@ -23,7 +23,7 @@ Automatically generated mirror for `config-server/src/core/request_handler_test.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[config-server/src/core/request_handler.go.md|ProcessRequest]] (function: calls) — *It may also trigger a broadcast and persistence via the provided callbacks.*
+- [[config-server/src/core/request_handler.go.md|ProcessRequest]] (function: calls) — *It delegates to ProcessRequestWithVersion for atomic version-stamped execution.*
 - [[config-server/src/core/request_handler.go.md|request_handler.go]] (same_package)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 - [[config-server/src/store/store.go.md|NewStore]] (function: calls) — *NewStore initializes a new Store with an empty config.*

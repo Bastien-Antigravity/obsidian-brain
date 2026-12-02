@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `safe-socket/src/facade/socket_client.go`.
 
 > **Essential Process**:
-> Implements the interfaces.Socket interface for client-side transport management, handling exponential-backoff dial reconnection, TLS/TCP/UDP/SHM transport setup, protocol handshakes, and thread-safe data sending and receiving.
+> Implements the interfaces.ClientSocket and interfaces.Socket contracts for client-side transport management, TLS/TCP/UDP/SHM setup, protocol handshakes, and thread-safe data sending and receiving.
 
 ## 🏗️ Architectural Context
 
@@ -21,7 +21,6 @@ Automatically generated mirror for `safe-socket/src/facade/socket_client.go`.
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/facade/enveloped_connection.go.md|NewEnvelopedConnection]] (function: calls)
 - [[safe-socket/src/facade/enveloped_connection.go.md|enveloped_connection.go]] (same_package)
-- [[safe-socket/src/facade/heartbeat_connection.go.md|HeartbeatConnection.ReadMessage]] (method: calls)
 - [[safe-socket/src/facade/heartbeat_connection.go.md|NewHeartbeatConnection]] (function: calls)
 - [[safe-socket/src/facade/heartbeat_connection.go.md|heartbeat_connection.go]] (same_package)
 - [[safe-socket/src/facade/reliable_connection.go.md|NewReliableConnection]] (function: calls)
@@ -35,7 +34,8 @@ Automatically generated mirror for `safe-socket/src/facade/socket_client.go`.
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Accept]] (method: defines_method)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Close]] (method: defines_method)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: defines_method)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: defines_method) — *If MaxRetries > 0, it will attempt reconnection on failure.*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: defines_method) — *Backoff and reconnection orchestration are delegated to higher layers (e.g. conn_manager).*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.ReadMessage]] (method: defines_method) — *ReadMessage aliases Receive to satisfy interfaces.ClientSocket and mirror TransportConnection.*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Read]] (method: defines_method) — *Read reads from the transport into the provided buffer (io.Reader compliance).*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Receive]] (method: defines_method) — *It returns the data read and any error encountered.*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Send]] (method: defines_method) — *Send writes the raw data to the transport.*
@@ -77,7 +77,8 @@ Automatically generated mirror for `safe-socket/src/facade/socket_client.go`.
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Accept]] (method: belongs_to)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Close]] (method: belongs_to)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: belongs_to)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: belongs_to) — *If MaxRetries > 0, it will attempt reconnection on failure.*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: belongs_to) — *Backoff and reconnection orchestration are delegated to higher layers (e.g. conn_manager).*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.ReadMessage]] (method: belongs_to) — *ReadMessage aliases Receive to satisfy interfaces.ClientSocket and mirror TransportConnection.*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Read]] (method: belongs_to) — *Read reads from the transport into the provided buffer (io.Reader compliance).*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Receive]] (method: belongs_to) — *It returns the data read and any error encountered.*
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Send]] (method: belongs_to) — *Send writes the raw data to the transport.*
@@ -92,4 +93,6 @@ Automatically generated mirror for `safe-socket/src/facade/socket_client.go`.
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient]] (struct: defines_method) — *Server-side methods (Listen, Accept) will return errors.*
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (calls)
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (imports)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 <!-- SYNC:END -->

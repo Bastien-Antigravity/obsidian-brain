@@ -20,13 +20,15 @@ Automatically generated mirror for `web-interface/web/static/lib/router/PageRout
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/static/js/WebSocketClient.js.md|EventEmitter.emit]] (method: calls)
 - [[web-interface/web/static/js/database-explorer.js.md|initDatabaseExplorer]] (function: calls)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|cleanupHomePage]] (function: calls)
 - [[web-interface/web/static/js/home-transport-mesh.js.md|initHomePage]] (function: calls)
+- [[web-interface/web/static/js/mfe-loader.js.md|cleanupMFE]] (function: calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|BastienUIClass.highlightCode]] (method: calls)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|ComponentRegistry.autoInit]] (method: calls)
 - [[web-interface/web/static/lib/components/ComponentRegistry.js.md|ComponentRegistry.destroyIn]] (method: calls)
+- [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.closeSidebar]] (method: calls)
+- [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.closeSidenav]] (method: calls)
 - [[web-interface/web/static/lib/router/PageRouter.js.md|PageRouter.bindLinkInterception]] (method: defines_method)
 - [[web-interface/web/static/lib/router/PageRouter.js.md|PageRouter.bindPopState]] (method: defines_method)
 - [[web-interface/web/static/lib/router/PageRouter.js.md|PageRouter.cleanScriptSrc]] (method: defines_method)

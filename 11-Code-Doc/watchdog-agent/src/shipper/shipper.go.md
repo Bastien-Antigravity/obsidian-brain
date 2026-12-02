@@ -47,6 +47,7 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper.go`.
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: defines_method) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: defines_method) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: defines_method) — *Start launches the continuous log shipper background loop.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: defines_method) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: defines_method) — *tailSingleFile reads complete newline-terminated lines from lastOffset up to maxRemaining errors.*
 
@@ -58,6 +59,7 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper.go`.
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: belongs_to) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: belongs_to) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: belongs_to) — *Start launches the continuous log shipper background loop.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: belongs_to) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: belongs_to) — *tailSingleFile reads complete newline-terminated lines from lastOffset up to maxRemaining errors.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper]] (struct: belongs_to) — *LogShipper coordinates multi-file tailing, checkpointing, and database syncing.*

@@ -23,7 +23,6 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade.
 - [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: calls) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: calls)
-- [[distributed-config/src/core/merger.go.md|DeepMerge]] (function: calls) — *Entries in source override entries in target.*
 - [[distributed-config/src/facade/config_facade.go.md|Config.ApplyFileOverride]] (method: defines_method)
 - [[distributed-config/src/facade/config_facade.go.md|Config.Close]] (method: defines_method)
 - [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKey]] (method: defines_method) — *DeleteKey removes a single key from a section.*
@@ -42,6 +41,7 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade.
 - [[distributed-config/src/factory/config_factory.go.md|NewStrategy]] (function: calls)
 - [[distributed-config/src/factory/config_factory.go.md|config_factory.go]] (imports)
 - [[distributed-config/src/interfaces/config_strategy.go.md|config_strategy.go]] (imports)
+- [[distributed-config/src/loader/loader.go.md|LoadYAML]] (function: calls) — *consistent string-typing (except for booleans) natively on the node tree.*
 - [[distributed-config/src/loader/validator.go.md|validator.go]] (imports)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.GetLastSeenVersion]] (method: calls)

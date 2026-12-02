@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `watchdog-agent/src/config/heal.go`.
 
 > **Essential Process**:
-> Automated configuration symlink self-healing subsystem. Audits, verifies, and repairs all base ecosystem standalone.yaml symlinks across 35 targets pointing to the authoritative native.yaml template.
+> Automated configuration symlink self-healing subsystem. Audits, verifies, and repairs top-level ecosystem standalone.yaml symlinks pointing to the authoritative native.yaml template without creating missing directories.
 
 ## 🏗️ Architectural Context
 
@@ -25,7 +25,7 @@ Automatically generated mirror for `watchdog-agent/src/config/heal.go`.
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/main.go.md|main.go]] (imports)
-- [[watchdog-agent/src/config/heal.go.md|HealSymlinks]] (function: belongs_to) — *HealSymlinks heals ecosystem configuration symlinks pointing to the central standalone.yaml*
+- [[watchdog-agent/src/config/heal.go.md|HealSymlinks]] (function: belongs_to) — *HealSymlinks heals ecosystem configuration symlinks pointing to the central native.yaml*
 - [[watchdog-agent/src/config/heal.go.md|SymlinkTarget]] (struct: belongs_to)
 - [[watchdog-agent/src/config/heal.go.md|safeLinkOrCopy]] (function: belongs_to)
 <!-- SYNC:END -->

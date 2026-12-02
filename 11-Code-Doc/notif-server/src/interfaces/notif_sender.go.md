@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `notif-server/src/interfaces/notif_sender.go`.
 
 > **Essential Process**:
-> Defines the standard interface for notification senders (e.g., Telegram, Discord). Ensures that all notification platforms implement a unified dispatch method.
+> Defines the standard interface for notification senders (e.g., Telegram, Discord, Matrix, Gmail). Ensures that all notification platforms implement a unified, context-bounded dispatch method.
 
 ## 🏗️ Architectural Context
 
@@ -22,5 +22,5 @@ Automatically generated mirror for `notif-server/src/interfaces/notif_sender.go`
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[notif-server/src/interfaces/notif_sender.go.md|INotifSender]] (interface: belongs_to)
+- [[notif-server/src/interfaces/notif_sender.go.md|NotifSender]] (interface: belongs_to) — *NotifSender defines the contract implemented by every outbound notification driver.*
 <!-- SYNC:END -->

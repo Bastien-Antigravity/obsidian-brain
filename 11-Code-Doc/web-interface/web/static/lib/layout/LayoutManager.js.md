@@ -13,9 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/backup_cleaned_assets/web/html/CV.html.md|#sidebar (div)]] (element: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/WebSocketClient.js.md|EventEmitter.emit]] (method: calls)
-- [[web-interface/backup_cleaned_assets/web/static/js/realtime-common.js.md|ConnectionManager.log]] (method: calls)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.bindEvents]] (method: defines_method)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.closeSidebar]] (method: defines_method)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.closeSidenav]] (method: defines_method)
@@ -25,9 +22,10 @@ tags:
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.toggleSidebar]] (method: defines_method)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.toggleSidenav]] (method: defines_method)
 - [[web-interface/web/static/lib/utils/DomUtils.js.md|DomUtils.buildDomMap]] (method: calls)
-- [[web-interface/web/static/lib/utils/Logger.js.md|BastienLogger.warn]] (method: calls)
+- [[web-interface/web/templates/base.html.md|#avatarTop (img)]] (element: calls)
 
 ### 🔌 Consumers (Inbound)
+- [[web-interface/web/static/js/home-transport-mesh.js.md|home-transport-mesh.js]] (calls)
 - [[web-interface/web/static/lib/bastien-ui.js.md|bastien-ui.js]] (imports)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.bindEvents]] (method: belongs_to)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.closeSidebar]] (method: belongs_to)
@@ -39,4 +37,5 @@ tags:
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager.toggleSidenav]] (method: belongs_to)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager]] (class: belongs_to)
 - [[web-interface/web/static/lib/layout/LayoutManager.js.md|LayoutManager]] (class: defines_method)
+- [[web-interface/web/static/lib/router/PageRouter.js.md|PageRouter.js]] (calls)
 <!-- SYNC:END -->

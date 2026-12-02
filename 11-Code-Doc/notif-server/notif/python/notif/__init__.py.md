@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `notif-server/notif/python/notif/__init__.py`.
 
 > **Essential Process**:
-> Standalone Python client wrapper for notif-server via libnotif CGO bridge.
+> Standalone Python client wrapper for notif-server via the libnotif CGO shared library bridge. Failure Policy: Fail-Fast on missing target_addr or unresolvable libnotif binary; raise NotifError with FFI diagnostic string on non-zero C ABI return codes.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -26,10 +26,12 @@ Automatically generated mirror for `notif-server/notif/python/notif/__init__.py`
 - [[notif-server/cmd/libnotif/main.go.md|Notif_FreeString]] (function: calls) — *export Notif_FreeString*
 - [[notif-server/cmd/libnotif/main.go.md|Notif_GetLastError]] (function: calls) — *export Notif_GetLastError*
 - [[notif-server/cmd/libnotif/main.go.md|Notif_SendWithTimeout]] (function: calls) — *export Notif_SendWithTimeout*
+- [[notif-server/notif/python/notif/exceptions.py.md|NotifError]] (class: calls) — *Exception raised when notification dispatch fails.*
+- [[notif-server/notif/python/notif/exceptions.py.md|exceptions.py]] (imports)
+- [[notif-server/notif/python/notif/exceptions.py.md|exceptions.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
 - [[notif-server/notif/python/notif/__init__.py.md|NotifClient]] (class: belongs_to)
-- [[notif-server/notif/python/notif/__init__.py.md|NotifError]] (class: belongs_to) — *Exception raised when notification dispatch fails.*
 - [[notif-server/notif/python/notif/__init__.py.md|__init__]] (function: belongs_to)
 - [[notif-server/notif/python/notif/__init__.py.md|_dispatch]] (function: belongs_to)
 - [[notif-server/notif/python/notif/__init__.py.md|_load_lib]] (function: belongs_to)

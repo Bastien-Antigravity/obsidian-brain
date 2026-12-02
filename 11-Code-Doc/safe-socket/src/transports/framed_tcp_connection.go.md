@@ -32,12 +32,15 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadDeadline]] (method: defines_method) — *SetReadDeadline sets the deadline for future Read calls.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: defines_method) — *SetWriteBuffer sets the size of the operating system's transmit buffer.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: defines_method) — *SetWriteDeadline sets the deadline for future Write calls.*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: defines_method) — *Write prepends length and writes data.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: defines_method) — *can never desynchronize the stream.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshWriteDeadline]] (method: defines_method)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.underlyingTCPConn]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/src/facade/heartbeat_restart_test.go.md|heartbeat_restart_test.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (same_package)
 - [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (calls)
 - [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (calls)
@@ -55,9 +58,10 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadDeadline]] (method: belongs_to) — *SetReadDeadline sets the deadline for future Read calls.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: belongs_to) — *SetWriteBuffer sets the size of the operating system's transmit buffer.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: belongs_to) — *SetWriteDeadline sets the deadline for future Write calls.*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: belongs_to) — *Write prepends length and writes data.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: belongs_to) — *can never desynchronize the stream.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshWriteDeadline]] (method: belongs_to)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.underlyingTCPConn]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket]] (struct: belongs_to) — *It uses a 4-byte BigEndian length header for every write.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket]] (struct: defines_method) — *It uses a 4-byte BigEndian length header for every write.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|MaxPayloadSize]] (constant: belongs_to) — *MaxPayloadSize defines the upper limit for incoming frames (default 64MB).*

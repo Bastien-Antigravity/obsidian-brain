@@ -21,13 +21,14 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/types.go`.
 ### 📦 Dependencies (Outbound)
 - [[watchdog-agent/src/supervisor/registry.go.md|registry.go]] (same_package)
 - [[watchdog-agent/src/supervisor/registry.go.md|resolveServiceAddr]] (function: calls)
-- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: defines_method) — *falling back to the service's baseline IP and Port.*
+- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: defines_method) — *falling back safely to the service's baseline IP and Port.*
 
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (imports)
 - [[watchdog-agent/src/config/heal.go.md|heal.go]] (imports)
 - [[watchdog-agent/src/control/control_plane.go.md|control_plane.go]] (calls)
 - [[watchdog-agent/src/control/control_plane.go.md|control_plane.go]] (imports)
+- [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (imports)
 - [[watchdog-agent/src/rest/rest_handler.go.md|rest_handler.go]] (imports)
 - [[watchdog-agent/src/server/controller.go.md|controller.go]] (imports)
 - [[watchdog-agent/src/server/controller_test.go.md|controller_test.go]] (imports)
@@ -46,8 +47,8 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/types.go`.
 - [[watchdog-agent/src/supervisor/types.go.md|ColorTeleRemote]] (constant: belongs_to)
 - [[watchdog-agent/src/supervisor/types.go.md|ColorWatchdog]] (constant: belongs_to)
 - [[watchdog-agent/src/supervisor/types.go.md|ColorWebInterface]] (constant: belongs_to)
-- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: belongs_to) — *falling back to the service's baseline IP and Port.*
-- [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: belongs_to) — *Service represents a managed service configurations*
-- [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: defines_method) — *Service represents a managed service configurations*
+- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: belongs_to) — *falling back safely to the service's baseline IP and Port.*
+- [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: belongs_to) — *Service represents a managed service configuration.*
+- [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: defines_method) — *Service represents a managed service configuration.*
 - [[watchdog-agent/src/telegram/manager.go.md|manager.go]] (imports)
 <!-- SYNC:END -->

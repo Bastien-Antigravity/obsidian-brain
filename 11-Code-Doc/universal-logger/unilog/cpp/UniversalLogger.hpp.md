@@ -21,6 +21,7 @@ Automatically generated mirror for `universal-logger/unilog/cpp/UniversalLogger.
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_Get]] (function: calls) — *export UniLog_Config_Get*
 - [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_Set]] (function: calls) — *export UniLog_Config_Set*
+- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_OnConfigUpdate]] (function: calls) — *export UniLog_OnConfigUpdate*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: calls) — *export UniLog_Close*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: calls) — *export UniLog_Init*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_AddMetadata]] (function: calls) — *export UniLog_AddMetadata*
@@ -39,10 +40,17 @@ Automatically generated mirror for `universal-logger/unilog/cpp/UniversalLogger.
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.info]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.log]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.log_with_metadata]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.logon]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.logout]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.on_config_update]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.report]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.schedule]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_config]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_level]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_metadata]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_notification_callback]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.stream]] (method: defines_method)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.trade]] (method: defines_method)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.warning]] (method: defines_method)
 - [[universal-logger/unilog/libunilog/libunilog.h.md|libunilog.h]] (imports)
 
@@ -51,6 +59,12 @@ Automatically generated mirror for `universal-logger/unilog/cpp/UniversalLogger.
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_DEBUG]] (macro: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_ERROR]] (macro: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_INFO]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_LOGON]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_LOGOUT]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_REPORT]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_SCHEDULE]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_STREAM]] (macro: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_TRADE]] (macro: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNILOG_WARNING]] (macro: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UNIVERSAL_LOGGER_HPP]] (macro: belongs_to) — *ifndef UNIVERSAL_LOGGER_HPP*
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.UniLog]] (method: belongs_to)
@@ -63,10 +77,17 @@ Automatically generated mirror for `universal-logger/unilog/cpp/UniversalLogger.
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.info]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.log]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.log_with_metadata]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.logon]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.logout]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.on_config_update]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.report]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.schedule]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_config]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_level]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_metadata]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.set_notification_callback]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.stream]] (method: belongs_to)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.trade]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog.warning]] (method: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog]] (class: belongs_to)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniLog]] (class: defines_method)
