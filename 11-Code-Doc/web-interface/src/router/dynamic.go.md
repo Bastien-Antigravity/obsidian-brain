@@ -69,6 +69,7 @@ Automatically generated mirror for `web-interface/src/router/dynamic.go`.
 - [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (same_package)
 - [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (calls)
 - [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (same_package)
+<<<<<<< HEAD
 - [[web-interface/src/router/dynamic.go.md|BuildServiceAIContext]] (function: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|BuildServiceRegistry]] (function: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|FleetHealthResponse]] (struct: belongs_to)
@@ -94,6 +95,33 @@ Automatically generated mirror for `web-interface/src/router/dynamic.go`.
 - [[web-interface/src/router/dynamic.go.md|fleetHealthCacheTTL]] (constant: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|formatCapabilityTitle]] (function: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|getSubCapabilityAddr]] (function: belongs_to)
+=======
+- [[web-interface/src/router/dynamic.go.md|BuildServiceAIContext]] (function: belongs_to) — *live runtime config, AI-Init.md, and AGENTS.md.*
+- [[web-interface/src/router/dynamic.go.md|BuildServiceRegistry]] (function: belongs_to) — *Adheres strictly to the principle that microservices own and return their own information.*
+- [[web-interface/src/router/dynamic.go.md|FleetHealthResponse]] (struct: belongs_to) — *FleetHealthResponse summarizes overall fleet health for UI alerting.*
+- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: belongs_to) — *GetMFERegistry returns the active MFE registry instance, if set.*
+- [[web-interface/src/router/dynamic.go.md|MCPCallRecord]] (struct: belongs_to) — *MCPCallRecord captures request and response metadata for the live FastMCP inspector.*
+- [[web-interface/src/router/dynamic.go.md|RecordServiceHeartbeat]] (function: belongs_to) — *RecordServiceHeartbeat marks a microservice capability as recently active from push telemetry.*
+- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: belongs_to) — *RegisterDynamicRoutes binds all API, Stock query, and OpenMFE dynamic routes.*
+- [[web-interface/src/router/dynamic.go.md|ServiceAIContextResponse]] (struct: belongs_to) — *ServiceAIContextResponse standardizes authoritative AI initialization context.*
+- [[web-interface/src/router/dynamic.go.md|ServiceHealthStatus]] (struct: belongs_to) — *ServiceHealthStatus holds individual service reachability state.*
+- [[web-interface/src/router/dynamic.go.md|ServiceProtocolSpec]] (struct: belongs_to) — *ServiceProtocolSpec describes an individual network port/protocol of a service.*
+- [[web-interface/src/router/dynamic.go.md|ServiceRegistryEntry]] (struct: belongs_to) — *ServiceRegistryEntry represents the complete dynamic and mechanical metadata for a microservice.*
+- [[web-interface/src/router/dynamic.go.md|ServiceRegistryResponse]] (struct: belongs_to) — *ServiceRegistryResponse holds the fleet map and metadata summary.*
+- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: belongs_to) — *SetMFERegistry associates the active MFE registry instance with the router.*
+- [[web-interface/src/router/dynamic.go.md|checkFleetServicesHealth]] (function: belongs_to)
+- [[web-interface/src/router/dynamic.go.md|clientInfo]] (struct: belongs_to)
+- [[web-interface/src/router/dynamic.go.md|computeConfigEndpointFingerprint]] (function: belongs_to) — *Discovers targets dynamically from appConfig capabilities and OpenMFE registrations without hardcoded slices.*
+- [[web-interface/src/router/dynamic.go.md|computeFleetServicesHealth]] (function: belongs_to)
+- [[web-interface/src/router/dynamic.go.md|dockerProbeCandidates]] (function: belongs_to) — *it prefers the sibling container DNS name and host.docker.internal so container loopback is avoided.*
+- [[web-interface/src/router/dynamic.go.md|extractMandatoryPrompt]] (function: belongs_to) — *extractMandatoryPrompt parses the mandatory prompt block from AI-Init.md.*
+- [[web-interface/src/router/dynamic.go.md|extractSectionFromMarkdown]] (function: belongs_to) — *extractSectionFromMarkdown extracts a named markdown section (e.g. ## Service Mission...).*
+- [[web-interface/src/router/dynamic.go.md|findRepoPath]] (function: belongs_to) — *workspace and any mounted multi-brain extra workspace directories.*
+- [[web-interface/src/router/dynamic.go.md|findWorkspaceRoot]] (function: belongs_to) — *findWorkspaceRoot searches upwards from current directory for AI-CONTEXT.md or obsidian-brain.*
+- [[web-interface/src/router/dynamic.go.md|fleetHealthCacheTTL]] (constant: belongs_to)
+- [[web-interface/src/router/dynamic.go.md|formatCapabilityTitle]] (function: belongs_to) — *formatCapabilityTitle converts capability keys like "config_server" to "Config Server".*
+- [[web-interface/src/router/dynamic.go.md|getSubCapabilityAddr]] (function: belongs_to) — *getSubCapabilityAddr extracts host:port for a nested capability block (e.g. capabilities.rag_engine.mcp).*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[web-interface/src/router/dynamic.go.md|hasFreshHeartbeat]] (function: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|menuItem]] (struct: belongs_to)
 - [[web-interface/src/router/dynamic.go.md|normalizeCapKey]] (function: belongs_to)

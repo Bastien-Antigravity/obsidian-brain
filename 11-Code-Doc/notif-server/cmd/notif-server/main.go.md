@@ -31,8 +31,13 @@ Automatically generated mirror for `notif-server/cmd/notif-server/main.go`.
 - [[notif-server/src/sanitizer/sanitizer.go.md|RedactSecrets]] (function: calls) — *from error strings and telemetry messages.*
 - [[notif-server/src/sanitizer/sanitizer.go.md|sanitizer.go]] (imports)
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
+<<<<<<< HEAD
 - [[notif-server/src/server/server.go.md|Server.Start]] (method: calls)
 - [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls)
+=======
+- [[notif-server/src/server/server.go.md|Server.Start]] (method: calls) — *Start listens for incoming TCP and gRPC connections.*
+- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls) — *waiting for active client handlers to exit.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/server/server.go.md|server.go]] (imports)
 - [[notif-server/src/telegram/manager.go.md|SetupTelegram]] (function: calls) — *SetupTelegram initializes the Tele-Remote client, binds dynamic updates, and registers with Lifecycle Manager.*
 - [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (imports)

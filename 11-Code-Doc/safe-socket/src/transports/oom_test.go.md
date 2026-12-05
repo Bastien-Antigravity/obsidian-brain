@@ -21,8 +21,13 @@ Automatically generated mirror for `safe-socket/src/transports/oom_test.go`.
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/interfaces/logger.go.md|NoOpLogger.Error]] (method: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls)
+<<<<<<< HEAD
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.ReadMessage]] (method: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls)
+=======
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.ReadMessage]] (method: calls) — *HEARTBEAT UPDATE: Automatically skips frames with length 0.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls) — *can never desynchronize the stream.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|NewFramedTCPSocket]] (function: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_server.go.md|Listen]] (function: calls) — *Listen creates a new FramedTCPListener.*

@@ -35,7 +35,11 @@ tags:
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: calls) — *Convenience functional entry point for mode runners.*
 - [[docker-deployment/scripts/operations.py.md|ensure_fleet_cloned]] (function: calls) — *Check and clone missing ecosystem repositories into WORKSPACE_ROOT.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
+<<<<<<< HEAD
 - [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with graceful SIGTERM drain before SIGKILL escalation.*
+=======
+- [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with full per-service visibility.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[docker-deployment/scripts/operations.py.md|verify_native_artifacts]] (function: calls)
 
 ### 🔌 Consumers (Inbound)

@@ -68,7 +68,10 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/mult
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|insert_edge]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|insert_node]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|is_file_changed]] (function: belongs_to)
+<<<<<<< HEAD
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|ping]] (function: belongs_to)
+=======
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|ping]] (function: belongs_to) — *Runs a lightweight SELECT 1 probe on the shared PostgreSQL pool.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|query]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|register_active_schema]] (function: belongs_to) — *Dynamically register a newly accessed or created schema in the active schema cache.*

@@ -3,7 +3,11 @@ source: safe-socket/safesock/python/safesocket/bridge.py
 workspace: safe-socket
 type: code-mirror
 status: auto-generated
+<<<<<<< HEAD
 last_sync: 2026-12-02T18:15:10.571666
+=======
+last_sync: 2026-11-29T15:48:57.463615
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 ---
 
 # Mirror: bridge.py

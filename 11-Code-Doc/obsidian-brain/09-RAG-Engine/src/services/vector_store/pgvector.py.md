@@ -41,7 +41,11 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/ve
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|get_all]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|get_all_source_paths]] (function: belongs_to) — *Retrieves distinct source file paths stored in the vector collection.*
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|model]] (function: belongs_to) — *Lazily loads and caches the shared BGE-M3 SentenceTransformer model instance.*
+<<<<<<< HEAD
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|query]] (function: belongs_to) — *Encodes query texts once into float vectors for reuse across multiple schemas.*
+=======
+- [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|query]] (function: belongs_to)
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|reset_store]] (function: belongs_to) — *Deletes and re-initializes the entire database.*
 - [[obsidian-brain/09-RAG-Engine/src/services/vector_store/pgvector.py.md|update_metadata]] (function: belongs_to) — *Merges metadata updates into existing JSONB metadata for a chunk.*
 <!-- SYNC:END -->

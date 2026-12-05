@@ -19,6 +19,7 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+<<<<<<< HEAD
 - [[notif-server/src/core/controller.go.md|Controller.GetStatus]] (method: calls)
 - [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls)
 - [[notif-server/src/core/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance.*
@@ -32,6 +33,21 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/notifier.go.md|Notifier.Reload]] (method: calls)
 - [[notif-server/src/core/notifier.go.md|Notifier.SendRaw]] (method: calls)
 - [[notif-server/src/core/notifier.go.md|Notifier.Stop]] (method: calls)
+=======
+- [[notif-server/src/core/controller.go.md|Controller.GetStatus]] (method: calls) — *GetStatus returns server health and real-time delivery/backpressure telemetry.*
+- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls) — *SetAlertingConfig updates a specific setting for a notification provider atomically.*
+- [[notif-server/src/core/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance.*
+- [[notif-server/src/core/controller.go.md|controller.go]] (same_package)
+- [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
+- [[notif-server/src/core/notifier.go.md|Notifier.GetActiveNotifiers]] (method: calls) — *GetActiveNotifiers returns dynamic health and telemetry about all active notification senders.*
+- [[notif-server/src/core/notifier.go.md|Notifier.GetDroppedIngestionCount]] (method: calls) — *GetDroppedIngestionCount returns the total number of notifications dropped because NotifChan was full.*
+- [[notif-server/src/core/notifier.go.md|Notifier.InitDefaultProviders]] (method: calls) — *if no dynamic providers have been registered for them.*
+- [[notif-server/src/core/notifier.go.md|Notifier.Notify]] (method: calls) — *Notify sends a structured notification message.*
+- [[notif-server/src/core/notifier.go.md|Notifier.RegisterSender]] (method: calls) — *RegisterSender registers a custom or programmatic notification sender with its dedicated worker.*
+- [[notif-server/src/core/notifier.go.md|Notifier.Reload]] (method: calls) — *senders that have changed or were added/removed.*
+- [[notif-server/src/core/notifier.go.md|Notifier.SendRaw]] (method: calls) — *SendRaw deserializes a binary Cap'n Proto notification frame and queues it.*
+- [[notif-server/src/core/notifier.go.md|Notifier.Stop]] (method: calls) — *It is fully idempotent and safe to call multiple times.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/core/notifier.go.md|Notifier.dispatchMessage]] (method: calls)
 - [[notif-server/src/core/notifier.go.md|notifier.go]] (same_package)
 - [[notif-server/src/core/notifier_test.go.md|blockingMockSender.GetLogLevel]] (method: defines_method)
@@ -64,9 +80,15 @@ Automatically generated mirror for `notif-server/src/core/notifier_test.go`.
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.GetTag]] (method: defines_method)
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.SendMessage]] (method: defines_method)
 - [[notif-server/src/core/notifier_test.go.md|toggleMockSender.setError]] (method: defines_method)
+<<<<<<< HEAD
 - [[notif-server/src/core/request_handler.go.md|DeserializeNotifMsg]] (function: calls)
 - [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls)
 - [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls)
+=======
+- [[notif-server/src/core/request_handler.go.md|DeserializeNotifMsg]] (function: calls) — *unnecessary heap allocations on empty optional fields.*
+- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls) — *NewNotifHandler creates a new NotifNcapHandler instance.*
+- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call and skips empty fields/lists to minimize allocations.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/core/request_handler.go.md|request_handler.go]] (same_package)
 - [[notif-server/src/core/test_logger_test.go.md|testNotifierLogger.Close]] (method: calls)
 - [[notif-server/src/core/test_logger_test.go.md|testNotifierLogger.Error]] (method: calls)

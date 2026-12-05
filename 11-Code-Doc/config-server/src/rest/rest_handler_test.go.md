@@ -20,8 +20,13 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
+<<<<<<< HEAD
 - [[config-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls)
 - [[config-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls)
+=======
+- [[config-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance*
+- [[config-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls) — *Handler returns the REST API handler with route registration and CORS wrapping.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[config-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.DeleteConfig]] (method: defines_method)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.GetConfig]] (method: defines_method)

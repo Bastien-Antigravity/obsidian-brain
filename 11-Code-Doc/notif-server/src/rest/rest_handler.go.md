@@ -20,7 +20,11 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
+<<<<<<< HEAD
 - [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls)
+=======
+- [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: defines_method) — *Handler returns the REST API handler with route registration and CORS wrapping.*
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: defines_method) — *RegisterRoutes registers the REST routes to the provided mux.*

@@ -21,7 +21,11 @@ Automatically generated mirror for `notif-server/src/server/server.go`.
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/grpc_control/notif_server_grpc.pb.go.md|RegisterNotifControlServiceServer]] (function: calls)
+<<<<<<< HEAD
 - [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls)
+=======
+- [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[notif-server/src/schemas/protobuf/notif_service.pb.go.md|notif_service.pb.go]] (imports)
 - [[notif-server/src/schemas/protobuf/notif_service_grpc.pb.go.md|RegisterNotifServiceServer]] (function: calls)

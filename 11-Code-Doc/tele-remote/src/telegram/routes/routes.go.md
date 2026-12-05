@@ -25,10 +25,17 @@ Automatically generated mirror for `tele-remote/src/telegram/routes/routes.go`.
 - [[tele-remote/src/telegram/core/bot.go.md|GetConvKey]] (function: calls)
 - [[tele-remote/src/telegram/core/bot.go.md|MaskChatID]] (function: calls)
 - [[tele-remote/src/telegram/core/bot_test.go.md|bot_test.go]] (imports)
+<<<<<<< HEAD
 - [[tele-remote/src/telegram/core/rate_limiter.go.md|Bot.RateLimitMiddleware]] (method: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|HandleDynamicText]] (function: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|RequestEmergencyConfirmation]] (function: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|ShowMainMenu]] (function: calls)
+=======
+- [[tele-remote/src/telegram/core/rate_limiter.go.md|Bot.RateLimitMiddleware]] (method: calls) — *RateLimitMiddleware drops rapid updates per ConversationKey before executing handlers.*
+- [[tele-remote/src/telegram/ui/menus.go.md|HandleDynamicText]] (function: calls) — *HandleDynamicText routes text messages from Reply buttons and user prompts back to actions.*
+- [[tele-remote/src/telegram/ui/menus.go.md|RequestEmergencyConfirmation]] (function: calls) — *RequestEmergencyConfirmation initiates a 2-step confirmation workflow for CmdPowerOff.*
+- [[tele-remote/src/telegram/ui/menus.go.md|ShowMainMenu]] (function: calls) — *ShowMainMenu displays the dynamic top-level menu.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[tele-remote/src/telegram/ui/menus_test.go.md|MockLogger.Info]] (method: calls)
 - [[tele-remote/src/telegram/ui/menus_test.go.md|fakeUIContext.Send]] (method: calls)
 - [[tele-remote/src/telegram/ui/menus_test.go.md|fakeUIContext.Text]] (method: calls)

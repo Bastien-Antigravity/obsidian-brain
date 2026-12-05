@@ -31,7 +31,11 @@ Automatically generated mirror for `config-server/src/grpc_control/service.go`.
 - [[config-server/src/grpc_control/service_test.go.md|mockLogger.Debug]] (method: calls)
 - [[config-server/src/grpc_control/service_test.go.md|mockLogger.Info]] (method: calls)
 - [[config-server/src/grpc_control/service_test.go.md|service_test.go]] (same_package)
+<<<<<<< HEAD
 - [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: calls)
+=======
+- [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: calls) — *passwords, secrets, API keys) before writing audit or debug logs.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[config-server/src/helpers/config_updates_test.go.md|config_updates_test.go]] (imports)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 

@@ -15,7 +15,11 @@ tags:
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/src/interfaces/models.go.md|models.go]] (imports)
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: defines_method) — *AddMetadata adds a single key-value pair to the logger's metadata.*
+<<<<<<< HEAD
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: defines_method) — *Flush drains any buffered log entries to the underlying sink without closing the logger.*
+=======
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: defines_method) — *Close closes the underlying logger idempotently and unbinds local notification queues safely.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Critical]] (method: defines_method) — *Critical logs a message at Critical level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Debug]] (method: defines_method) — *Debug logs a message at Debug level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Error]] (method: defines_method) — *Error logs a message at Error level.*
@@ -45,7 +49,11 @@ tags:
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
 - [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: belongs_to) — *NewUniLog initializes a new logger service from an existing logger instance.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: belongs_to) — *AddMetadata adds a single key-value pair to the logger's metadata.*
+<<<<<<< HEAD
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: belongs_to) — *Flush drains any buffered log entries to the underlying sink without closing the logger.*
+=======
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Close]] (method: belongs_to) — *Close closes the underlying logger idempotently and unbinds local notification queues safely.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Critical]] (method: belongs_to) — *Critical logs a message at Critical level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Debug]] (method: belongs_to) — *Debug logs a message at Debug level.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Error]] (method: belongs_to) — *Error logs a message at Error level.*

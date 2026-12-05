@@ -3,7 +3,11 @@ source: notif-server/notif/python/notif/exceptions.py
 workspace: notif-server
 type: code-mirror
 status: auto-generated
+<<<<<<< HEAD
 last_sync: 2026-12-02T18:15:10.193725
+=======
+last_sync: 2026-11-29T15:48:57.084130
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 ---
 
 # Mirror: exceptions.py

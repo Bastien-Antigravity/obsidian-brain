@@ -28,7 +28,11 @@ Automatically generated mirror for `watchdog-agent/src/shipper/checkpoint.go`.
 - [[watchdog-agent/src/shipper/checkpoint.go.md|CheckpointManager.Save]] (method: defines_method) — *Save atomically writes the current state to disk.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|CheckpointManager.SetOffset]] (method: defines_method) — *SetOffset updates the file cursor.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|CheckpointManager.load]] (method: defines_method) — *load reads the checkpoint file from disk.*
+<<<<<<< HEAD
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls)
+=======
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls) — *Close closes the underlying database pool.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/shipper/db.go.md|db.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

@@ -20,7 +20,11 @@ tags:
 - [[flexible-logger/src/profiles/no_lock.go.md|NewNoLockLogger]] (function: calls) — *- Notif (Async)*
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (same_package)
 - [[flexible-logger/src/profiles/notif_logger.go.md|NotifLoggerWrapper.SetLocalNotifQueue]] (method: defines_method)
+<<<<<<< HEAD
 - [[flexible-logger/src/profiles/notif_logger.go.md|NotifLoggerWrapper.Unwrap]] (method: defines_method) — *Flush drains buffered entries on the underlying logger without closing it.*
+=======
+- [[flexible-logger/src/profiles/notif_logger.go.md|NotifLoggerWrapper.Unwrap]] (method: defines_method) — *Unwrap returns the underlying Logger instance.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 
 ### 🔌 Consumers (Inbound)
 - [[flexible-logger/src/profiles/notif_logger.go.md|NewNotifLogger]] (function: belongs_to) — *NewNotifLogger creates an asynchronous logger wired with LocalNotifier.*

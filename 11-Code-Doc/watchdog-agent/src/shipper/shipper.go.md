@@ -43,11 +43,19 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper.go`.
 - [[watchdog-agent/src/shipper/parser.go.md|ComputeEventHash]] (function: calls) — *brain, file path, byte offset, and timestamp so crash replays are idempotent.*
 - [[watchdog-agent/src/shipper/parser.go.md|ParseLogLine]] (function: calls) — *Returns (log, true) strictly for canonical ERROR (10) and CRITICAL (11) entries.*
 - [[watchdog-agent/src/shipper/parser.go.md|parser.go]] (same_package)
+<<<<<<< HEAD
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: defines_method)
+=======
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: defines_method) — *Results are cached for 15 seconds to eliminate continuous filesystem traversal overhead.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: defines_method) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: defines_method) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: defines_method) — *Start launches the continuous log shipper background loop.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: defines_method) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: defines_method)
 
@@ -55,11 +63,19 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper.go`.
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/src/shipper/shipper.go.md|Config]] (struct: belongs_to) — *Config configures the LogShipper engine.*
 - [[watchdog-agent/src/shipper/shipper.go.md|DirExists]] (function: belongs_to) — *DirExists reports whether path exists and is a directory.*
+<<<<<<< HEAD
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: belongs_to)
+=======
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: belongs_to) — *Results are cached for 15 seconds to eliminate continuous filesystem traversal overhead.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: belongs_to) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: belongs_to) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: belongs_to) — *Start launches the continuous log shipper background loop.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: belongs_to) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper]] (struct: belongs_to) — *LogShipper coordinates multi-file tailing, checkpointing, and database syncing.*

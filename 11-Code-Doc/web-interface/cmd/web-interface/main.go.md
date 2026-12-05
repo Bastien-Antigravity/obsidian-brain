@@ -40,7 +40,11 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main.go`.
 - [[web-interface/src/postgres_browser/handler.go.md|RegisterPostgresBrowserRoutes]] (function: calls) — *RegisterPostgresBrowserRoutes maps browser HTTP endpoints and returns the wrapped handler.*
 - [[web-interface/src/postgres_browser/handler.go.md|handler.go]] (imports)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
+<<<<<<< HEAD
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls)
+=======
+- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[web-interface/src/router/log_bridge.go.md|CloseLogBridge]] (function: calls) — *CloseLogBridge closes the active gRPC log bridge connection on service shutdown.*
 - [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*

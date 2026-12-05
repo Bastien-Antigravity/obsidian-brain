@@ -21,7 +21,11 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/types.go`.
 ### 📦 Dependencies (Outbound)
 - [[watchdog-agent/src/supervisor/registry.go.md|registry.go]] (same_package)
 - [[watchdog-agent/src/supervisor/registry.go.md|resolveServiceAddr]] (function: calls)
+<<<<<<< HEAD
 - [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: defines_method)
+=======
+- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: defines_method) — *falling back safely to the service's baseline IP and Port.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (imports)
@@ -47,7 +51,11 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/types.go`.
 - [[watchdog-agent/src/supervisor/types.go.md|ColorTeleRemote]] (constant: belongs_to)
 - [[watchdog-agent/src/supervisor/types.go.md|ColorWatchdog]] (constant: belongs_to)
 - [[watchdog-agent/src/supervisor/types.go.md|ColorWebInterface]] (constant: belongs_to)
+<<<<<<< HEAD
 - [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: belongs_to)
+=======
+- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: belongs_to) — *falling back safely to the service's baseline IP and Port.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: belongs_to) — *Service represents a managed service configuration.*
 - [[watchdog-agent/src/supervisor/types.go.md|Service]] (struct: defines_method) — *Service represents a managed service configuration.*
 - [[watchdog-agent/src/telegram/manager.go.md|manager.go]] (imports)

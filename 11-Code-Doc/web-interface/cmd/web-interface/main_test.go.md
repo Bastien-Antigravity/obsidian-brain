@@ -36,8 +36,13 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main_test.go
 - [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
+<<<<<<< HEAD
 - [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls)
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls)
+=======
+- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls) — *GetMFERegistry returns the active MFE registry instance, if set.*
+- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*
 

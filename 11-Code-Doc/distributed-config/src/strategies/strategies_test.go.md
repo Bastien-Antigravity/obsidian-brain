@@ -29,11 +29,19 @@ Automatically generated mirror for `distributed-config/src/strategies/strategies
 - [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client and connects to the server.*
 - [[distributed-config/src/schemas/config.pb.go.md|config.pb.go]] (imports)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Close]] (method: calls)
+<<<<<<< HEAD
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls) — *Staging/Read-only behavior: Update locally only.*
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: calls) — *7. Start background hot-reload / self-healing listener after all cold-path checks pass*
+=======
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: calls) — *DeleteKeys sends key deletion request to the server and waits for ACK before deleting locally.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: calls)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls) — *SetWithOCC pushes updates with an expected version to validate OCC.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: calls)
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Sync]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|cloud.go]] (same_package)
 - [[distributed-config/src/strategies/cloud.go.md|syncCapabilitiesToLiveConfig]] (function: calls) — *into a map[string]map[string]string delta and merges them into cfg.LiveConfig via cfg.Set.*

@@ -14,6 +14,7 @@ tags:
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[tele-remote/src/models/ui_types.go.md|ui_types.go]] (imports)
+<<<<<<< HEAD
 - [[tele-remote/src/telegram/core/bot.go.md|Bot.OnDisconnect]] (method: calls)
 - [[tele-remote/src/telegram/core/bot.go.md|NewBot]] (function: calls)
 - [[tele-remote/src/telegram/core/bot.go.md|SetTestRoundTripper]] (function: calls)
@@ -23,6 +24,17 @@ tags:
 - [[tele-remote/src/telegram/ui/menus.go.md|RenderMenu]] (function: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|RequestEmergencyConfirmation]] (function: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|ShowMainMenu]] (function: calls)
+=======
+- [[tele-remote/src/telegram/core/bot.go.md|Bot.OnDisconnect]] (method: calls) — *preventing a late disconnect from an older stream from deleting a newly reconnected session.*
+- [[tele-remote/src/telegram/core/bot.go.md|NewBot]] (function: calls) — *NewBot registers Telebot settings, initializes memory maps, and starts the background telemetry worker.*
+- [[tele-remote/src/telegram/core/bot.go.md|SetTestRoundTripper]] (function: calls) — *SetTestRoundTripper overrides the base HTTP RoundTripper used by NewBot during unit tests.*
+- [[tele-remote/src/telegram/core/bot_test.go.md|bot_test.go]] (imports)
+- [[tele-remote/src/telegram/ui/menus.go.md|HandleDynamicText]] (function: calls) — *HandleDynamicText routes text messages from Reply buttons and user prompts back to actions.*
+- [[tele-remote/src/telegram/ui/menus.go.md|OnComponentConnected]] (function: calls) — *never wipe out an existing valid component session.*
+- [[tele-remote/src/telegram/ui/menus.go.md|RenderMenu]] (function: calls) — *RenderMenu builds and displays a CommandMenu as a Reply Keyboard.*
+- [[tele-remote/src/telegram/ui/menus.go.md|RequestEmergencyConfirmation]] (function: calls) — *RequestEmergencyConfirmation initiates a 2-step confirmation workflow for CmdPowerOff.*
+- [[tele-remote/src/telegram/ui/menus.go.md|ShowMainMenu]] (function: calls) — *ShowMainMenu displays the dynamic top-level menu.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[tele-remote/src/telegram/ui/menus.go.md|getMenuByPath]] (function: calls)
 - [[tele-remote/src/telegram/ui/menus.go.md|menus.go]] (same_package)
 - [[tele-remote/src/telegram/ui/menus_test.go.md|MockLogger.Critical]] (method: defines_method)

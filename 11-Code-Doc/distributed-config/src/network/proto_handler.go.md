@@ -27,7 +27,11 @@ Automatically generated mirror for `distributed-config/src/network/proto_handler
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: defines_method) — *HandleIncoming processes incoming configurations and registries*
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoingWithVersion]] (method: defines_method)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoing]] (method: defines_method)
+<<<<<<< HEAD
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: defines_method)
+=======
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: defines_method) — *restarted config-server with a lower store revision can be resynchronized via GET_SYNC.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnGapDetected]] (method: defines_method)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnLiveConfUpdate]] (method: defines_method)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnRegistryUpdate]] (method: defines_method)
@@ -46,7 +50,11 @@ Automatically generated mirror for `distributed-config/src/network/proto_handler
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: belongs_to) — *HandleIncoming processes incoming configurations and registries*
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoingWithVersion]] (method: belongs_to)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoing]] (method: belongs_to)
+<<<<<<< HEAD
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: belongs_to)
+=======
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: belongs_to) — *restarted config-server with a lower store revision can be resynchronized via GET_SYNC.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnGapDetected]] (method: belongs_to)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnLiveConfUpdate]] (method: belongs_to)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnRegistryUpdate]] (method: belongs_to)

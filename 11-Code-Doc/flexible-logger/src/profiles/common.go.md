@@ -3,7 +3,11 @@ source: flexible-logger/src/profiles/common.go
 workspace: flexible-logger
 type: code-mirror
 status: auto-generated
+<<<<<<< HEAD
 last_sync: 2026-12-02T18:15:08.929750
+=======
+last_sync: 2026-11-29T15:48:55.754961
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 ---
 
 # Mirror: common.go
@@ -19,7 +23,11 @@ Automatically generated mirror for `flexible-logger/src/profiles/common.go`.
 - [[flexible-logger/src/notifier/local_notifier.go.md|NewLocalNotifier]] (function: calls)
 - [[flexible-logger/src/notifier/local_notifier.go.md|local_notifier.go]] (imports)
 - [[flexible-logger/src/notifier/remote_notifier.go.md|NewRemoteNotifier]] (function: calls)
+<<<<<<< HEAD
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls)
+=======
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls) — *SetDropNotifier attaches a Notifier (e.g., RemoteNotifier / Telegram) to receive throttled buffer saturation alerts.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

@@ -22,8 +22,13 @@ Automatically generated mirror for `distributed-config/src/network/sync_logic_te
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls) — *Returns an empty string if not found.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.GetLastSeenVersion]] (method: calls)
+<<<<<<< HEAD
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: calls) — *HandleIncoming processes incoming configurations and registries*
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: calls)
+=======
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: calls)
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.ResetSessionVersion]] (method: calls) — *restarted config-server with a lower store revision can be resynchronized via GET_SYNC.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnLiveConfUpdate]] (method: calls)
 - [[distributed-config/src/network/proto_handler.go.md|NewConfigHandler]] (function: calls)
 - [[distributed-config/src/network/proto_handler.go.md|proto_handler.go]] (same_package)

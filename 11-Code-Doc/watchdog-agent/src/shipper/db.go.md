@@ -33,9 +33,15 @@ Automatically generated mirror for `watchdog-agent/src/shipper/db.go`.
 - [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (calls)
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (calls)
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (same_package)
+<<<<<<< HEAD
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: belongs_to)
+=======
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: belongs_to) — *Close closes the underlying database pool.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: belongs_to) — *EnsureSchema creates schema 'watchdog_agent', table 'fleet_error_logs', hypertable, and retention if missing.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: belongs_to) — *InsertBatch idempotently inserts parsed error logs inside an atomic bounded transaction.*
+>>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/shipper/db.go.md|DBClient]] (struct: belongs_to) — *DBClient manages the TimescaleDB connection pool and idempotent batch writes.*
 - [[watchdog-agent/src/shipper/db.go.md|DBClient]] (struct: defines_method) — *DBClient manages the TimescaleDB connection pool and idempotent batch writes.*
 - [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: belongs_to)
