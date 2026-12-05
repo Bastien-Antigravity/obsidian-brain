@@ -21,7 +21,7 @@ Automatically generated mirror for `config-server/src/server/server.go`.
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/server/connection.go.md|Server.handleConnection]] (method: calls)
 - [[config-server/src/server/connection.go.md|connection.go]] (same_package)
-- [[config-server/src/server/controller.go.md|Server.BuildBaselineConfig]] (method: calls) — *underneath any overlay (store snapshot or persisted state).*
+- [[config-server/src/server/controller.go.md|Server.BuildBaselineConfig]] (method: calls)
 - [[config-server/src/server/controller.go.md|controller.go]] (same_package)
 - [[config-server/src/server/server.go.md|Server.BroadcastConfig]] (method: defines_method)
 - [[config-server/src/server/server.go.md|Server.BroadcastFullRefresh]] (method: defines_method)
@@ -45,7 +45,7 @@ Automatically generated mirror for `config-server/src/server/server.go`.
 - [[config-server/src/server/server.go.md|Server.flushDirtyOnce]] (method: defines_method)
 - [[config-server/src/server/server.go.md|Server.persistenceWorker]] (method: defines_method)
 - [[config-server/src/server/server.go.md|Server.removeListener]] (method: defines_method)
-- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: defines_method) — *Close signals the mailbox to stop accepting or draining messages without closing send.*
+- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: defines_method)
 - [[config-server/src/server/server.go.md|clientMailbox.ensureInit]] (method: defines_method)
 - [[config-server/src/server/server_test.go.md|mockLogger.Error]] (method: calls)
 - [[config-server/src/server/server_test.go.md|mockLogger.Info]] (method: calls)
@@ -55,9 +55,9 @@ Automatically generated mirror for `config-server/src/server/server.go`.
 - [[config-server/src/store/persistence.go.md|PersistenceManager.Load]] (method: calls) — *If the file does not exist, it returns an empty ConfigMap and no error.*
 - [[config-server/src/store/persistence.go.md|PersistenceManager.SaveWithVersion]] (method: calls) — *SaveWithVersion writes the given ConfigMap (and optional version > 0) atomically to disk.*
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
-- [[config-server/src/store/store.go.md|Store.GetWithVersion]] (method: calls) — *Callers MUST treat the returned map as immutable.*
-- [[config-server/src/store/store.go.md|Store.Get]] (method: calls) — *Callers MUST treat the returned map as immutable.*
-- [[config-server/src/store/store.go.md|Store.ReplaceWithVersion]] (method: calls) — *otherwise it increments by 1.*
+- [[config-server/src/store/store.go.md|Store.GetWithVersion]] (method: calls) — *GetWithVersion returns the current immutable COW configuration snapshot and*
+- [[config-server/src/store/store.go.md|Store.Get]] (method: calls)
+- [[config-server/src/store/store.go.md|Store.ReplaceWithVersion]] (method: calls) — *the resulting monotonic version. If explicitVersion is supplied and higher*
 - [[config-server/src/store/store.go.md|Store]] (struct: calls) — *100% lock-free reads while maintaining atomic, side-effect-free updates.*
 
 ### 🔌 Consumers (Inbound)
@@ -91,12 +91,12 @@ Automatically generated mirror for `config-server/src/server/server.go`.
 - [[config-server/src/server/server.go.md|Server.flushDirtyOnce]] (method: belongs_to)
 - [[config-server/src/server/server.go.md|Server.persistenceWorker]] (method: belongs_to)
 - [[config-server/src/server/server.go.md|Server.removeListener]] (method: belongs_to)
-- [[config-server/src/server/server.go.md|Server]] (struct: belongs_to) — *Server represents the Config Server.*
-- [[config-server/src/server/server.go.md|Server]] (struct: defines_method) — *Server represents the Config Server.*
-- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: belongs_to) — *Close signals the mailbox to stop accepting or draining messages without closing send.*
+- [[config-server/src/server/server.go.md|Server]] (struct: belongs_to)
+- [[config-server/src/server/server.go.md|Server]] (struct: defines_method)
+- [[config-server/src/server/server.go.md|clientMailbox.Close]] (method: belongs_to)
 - [[config-server/src/server/server.go.md|clientMailbox.ensureInit]] (method: belongs_to)
-- [[config-server/src/server/server.go.md|clientMailbox]] (struct: belongs_to) — *clientMailbox represents a dedicated outgoing queue for a client.*
-- [[config-server/src/server/server.go.md|clientMailbox]] (struct: defines_method) — *clientMailbox represents a dedicated outgoing queue for a client.*
+- [[config-server/src/server/server.go.md|clientMailbox]] (struct: belongs_to)
+- [[config-server/src/server/server.go.md|clientMailbox]] (struct: defines_method)
 - [[config-server/src/server/server.go.md|newClientMailbox]] (function: belongs_to)
 - [[config-server/src/server/server_test.go.md|server_test.go]] (calls)
 - [[config-server/src/server/server_test.go.md|server_test.go]] (same_package)

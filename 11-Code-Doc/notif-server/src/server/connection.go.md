@@ -20,8 +20,8 @@ Automatically generated mirror for `notif-server/src/server/connection.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
-- [[notif-server/src/core/notifier.go.md|Notifier.Notify]] (method: calls) — *Notify sends a structured notification message.*
-- [[notif-server/src/core/request_handler.go.md|DeserializeNotifMsg]] (function: calls) — *unnecessary heap allocations on empty optional fields.*
+- [[notif-server/src/core/notifier.go.md|Notifier.Notify]] (method: calls)
+- [[notif-server/src/core/request_handler.go.md|DeserializeNotifMsg]] (function: calls)
 - [[notif-server/src/server/connection.go.md|Server.handleConnection]] (method: defines_method)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Close]] (method: calls)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Error]] (method: calls)

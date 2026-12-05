@@ -23,19 +23,19 @@ Automatically generated mirror for `notif-server/src/core/controller_test.go`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[notif-server/src/core/controller.go.md|Controller.AddProvider]] (method: calls) — *AddProvider initializes a new provider section with default template atomically.*
-- [[notif-server/src/core/controller.go.md|Controller.GetAlertingConfig]] (method: calls) — *GetAlertingConfig returns a deep copy of the current internal configuration of notification providers.*
-- [[notif-server/src/core/controller.go.md|Controller.RemoveProvider]] (method: calls) — *RemoveProvider deletes a provider section atomically.*
-- [[notif-server/src/core/controller.go.md|Controller.SendTestNotification]] (method: calls) — *SendTestNotification triggers a test notification through the engine and logger.*
-- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls) — *SetAlertingConfig updates a specific setting for a notification provider atomically.*
+- [[notif-server/src/core/controller.go.md|Controller.AddProvider]] (method: calls)
+- [[notif-server/src/core/controller.go.md|Controller.GetAlertingConfig]] (method: calls)
+- [[notif-server/src/core/controller.go.md|Controller.RemoveProvider]] (method: calls)
+- [[notif-server/src/core/controller.go.md|Controller.SendTestNotification]] (method: calls)
+- [[notif-server/src/core/controller.go.md|Controller.SetAlertingConfig]] (method: calls)
 - [[notif-server/src/core/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance.*
 - [[notif-server/src/core/controller.go.md|controller.go]] (same_package)
 - [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
-- [[notif-server/src/core/notifier.go.md|Notifier.GetActiveNotifiers]] (method: calls) — *GetActiveNotifiers returns dynamic health and telemetry about all active notification senders.*
-- [[notif-server/src/core/notifier.go.md|Notifier.Notify]] (method: calls) — *Notify sends a structured notification message.*
-- [[notif-server/src/core/notifier.go.md|Notifier.RegisterSender]] (method: calls) — *RegisterSender registers a custom or programmatic notification sender with its dedicated worker.*
-- [[notif-server/src/core/notifier.go.md|Notifier.ReloadFromLiveConfig]] (method: calls) — *preserving runtime-added providers and never polluting currentConf with unrelated service sections.*
-- [[notif-server/src/core/notifier.go.md|Notifier.Stop]] (method: calls) — *It is fully idempotent and safe to call multiple times.*
+- [[notif-server/src/core/notifier.go.md|Notifier.GetActiveNotifiers]] (method: calls)
+- [[notif-server/src/core/notifier.go.md|Notifier.Notify]] (method: calls)
+- [[notif-server/src/core/notifier.go.md|Notifier.RegisterSender]] (method: calls)
+- [[notif-server/src/core/notifier.go.md|Notifier.ReloadFromLiveConfig]] (method: calls)
+- [[notif-server/src/core/notifier.go.md|Notifier.Stop]] (method: calls)
 - [[notif-server/src/core/notifier.go.md|notifier.go]] (same_package)
 - [[notif-server/src/core/notifier_test.go.md|findNotifierStatus]] (function: calls)
 - [[notif-server/src/core/notifier_test.go.md|mockSender.getLastMsg]] (method: calls)

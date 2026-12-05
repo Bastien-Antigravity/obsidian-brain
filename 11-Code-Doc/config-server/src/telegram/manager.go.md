@@ -20,7 +20,7 @@ Automatically generated mirror for `config-server/src/telegram/manager.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
-- [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: calls) — *passwords, secrets, API keys) before writing audit or debug logs.*
+- [[config-server/src/helpers/config_updates.go.md|RedactValue]] (function: calls)
 - [[config-server/src/helpers/config_updates_test.go.md|config_updates_test.go]] (imports)
 - [[config-server/src/telegram/manager.go.md|MenuManager.BuildActions]] (method: defines_method) — *BuildActions constructs the deterministic Telegram action hierarchy from the current configuration map.*
 - [[config-server/src/telegram/manager.go.md|MenuManager.RebuildMenu]] (method: defines_method) — *RebuildMenu dynamically pulls the configuration map and registers it with the TeleClient.*

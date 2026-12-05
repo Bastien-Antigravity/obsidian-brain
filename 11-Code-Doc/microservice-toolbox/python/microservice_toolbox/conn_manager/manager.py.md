@@ -23,7 +23,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|_current_endpoint]] (function: calls) — *Returns the active Endpoint, refreshing from AppConfig if bound to a capability.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|connection.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|connection.py]] (same_package)
-- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|reconnect]] (function: calls)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|reconnect]] (function: calls) — *Spawns at most one background reconnect worker for infinite-retry policies.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|MaxRetriesReachedError]] (class: calls) — *Raised when the network manager gives up after the configured number of attempts.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|errors.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/errors.py.md|errors.py]] (same_package)

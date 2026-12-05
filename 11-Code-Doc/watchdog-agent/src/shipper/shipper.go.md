@@ -31,37 +31,37 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper.go`.
 - [[watchdog-agent/src/shipper/checkpoint.go.md|CheckpointManager.SetOffset]] (method: calls) — *SetOffset updates the file cursor.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|NewCheckpointManager]] (function: calls) — *NewCheckpointManager creates and loads a checkpoint manager.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (same_package)
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls) — *Close closes the underlying database pool.*
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: calls) — *InsertBatch idempotently inserts parsed error logs inside an atomic bounded transaction.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls)
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: calls)
 - [[watchdog-agent/src/shipper/db.go.md|NewDBClient]] (function: calls) — *NewDBClient establishes a connection pool to the configured base database.*
 - [[watchdog-agent/src/shipper/db.go.md|db.go]] (same_package)
 - [[watchdog-agent/src/shipper/incident.go.md|BuildIncidentEvent]] (function: calls) — *BuildIncidentEvent creates a structured IncidentEvent from a ParsedErrorLog.*
-- [[watchdog-agent/src/shipper/incident.go.md|IncidentThrottler.ShouldDispatch]] (method: calls) — *Returns (shouldDispatch, accumulatedCount).*
-- [[watchdog-agent/src/shipper/incident.go.md|LocalIncidentNotifier.PublishIncident]] (method: calls) — *PublishIncident records the incident locally.*
+- [[watchdog-agent/src/shipper/incident.go.md|IncidentThrottler.ShouldDispatch]] (method: calls)
+- [[watchdog-agent/src/shipper/incident.go.md|LocalIncidentNotifier.PublishIncident]] (method: calls)
 - [[watchdog-agent/src/shipper/incident.go.md|NewIncidentThrottler]] (function: calls) — *NewIncidentThrottler creates a throttler with a specified suppression window.*
 - [[watchdog-agent/src/shipper/incident.go.md|incident.go]] (same_package)
 - [[watchdog-agent/src/shipper/parser.go.md|ComputeEventHash]] (function: calls) — *brain, file path, byte offset, and timestamp so crash replays are idempotent.*
 - [[watchdog-agent/src/shipper/parser.go.md|ParseLogLine]] (function: calls) — *Returns (log, true) strictly for canonical ERROR (10) and CRITICAL (11) entries.*
 - [[watchdog-agent/src/shipper/parser.go.md|parser.go]] (same_package)
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: defines_method) — *Results are cached for 15 seconds to eliminate continuous filesystem traversal overhead.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: defines_method) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: defines_method) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: defines_method) — *Start launches the continuous log shipper background loop.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: defines_method) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: defines_method)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: defines_method)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: defines_method)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: defines_method)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: defines_method)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: defines_method)
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: defines_method) — *tailSingleFile reads complete newline-terminated lines from lastOffset up to maxRemaining errors.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/src/shipper/shipper.go.md|Config]] (struct: belongs_to) — *Config configures the LogShipper engine.*
 - [[watchdog-agent/src/shipper/shipper.go.md|DirExists]] (function: belongs_to) — *DirExists reports whether path exists and is a directory.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: belongs_to) — *Results are cached for 15 seconds to eliminate continuous filesystem traversal overhead.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: belongs_to) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: belongs_to) — *ScanDir returns the resolved external log scan directory (empty if scanning workspace RootDir).*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: belongs_to) — *Start launches the continuous log shipper background loop.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: belongs_to) — *Stop cancels the background shipper loop and waits for in-flight DB transactions and cleanup to complete.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanDir]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Start]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.Stop]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ensureConnected]] (method: belongs_to)
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: belongs_to) — *tailSingleFile reads complete newline-terminated lines from lastOffset up to maxRemaining errors.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper]] (struct: belongs_to) — *LogShipper coordinates multi-file tailing, checkpointing, and database syncing.*
 - [[watchdog-agent/src/shipper/shipper.go.md|LogShipper]] (struct: defines_method) — *LogShipper coordinates multi-file tailing, checkpointing, and database syncing.*
 - [[watchdog-agent/src/shipper/shipper.go.md|NewLogShipper]] (function: belongs_to) — *NewLogShipper initializes the shipper with persistent cursor state.*

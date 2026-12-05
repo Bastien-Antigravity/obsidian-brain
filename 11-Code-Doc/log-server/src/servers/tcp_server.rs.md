@@ -13,17 +13,17 @@ tags:
 Automatically generated mirror for `log-server/src/servers/tcp_server.rs`.
 
 > **Essential Process**:
-> ! High-throughput TCP server handling SafeSocket-framed Cap'n Proto log streams ! from universal-logger instances across the microservice ecosystem. ! ! DATA FLOW: ! 1. TCP Stream -> SafeSocket framing -> Cap'n Proto deserialization ! 2. LogEntry -> LogPacket -> writer_tx (sequenced authoritatively in LogWriter) ! ! KEY PARAMETERS: ! - host / port: Socket bind address (default 0.0.0.0:9020). ! - writer_tx: Channel to single-authority FIFO async file writer task. use crate::models::log_packet::LogPacket; use std::sync::Arc; use std::time::Instant; use tokio::net::{TcpListener, TcpStream}; use tokio::sync::{mpsc, Semaphore}; use tokio::task::JoinSet; use tokio::time::{timeout, Duration}; use crate::config::config::Config; use crate::core::protocol_handlers::{handle_tcp_message, identify_client_from_handshake}; use crate::line_str; use crate::transport::safe_socket::SafeSocket; use crate::utils::terminal_ui::print_internal_log; struct AbortOnDrop(tokio::task::JoinHandle<()>); impl Drop for AbortOnDrop { fn drop(&mut self) { self.0.abort(); } } / TCP server for Cap'n Proto log messages pub struct TcpServer { config: Config, }
+> ! High-throughput TCP server handling SafeSocket-framed Cap'n Proto log streams ! from universal-logger instances across the microservice ecosystem. ! ! DATA FLOW: ! 1. TCP Stream -> SafeSocket framing -> Cap'n Proto deserialization ! 2. LogEntry -> LogPacket -> writer_tx (sequenced authoritatively in LogWriter) ! ! KEY PARAMETERS: ! - host / port: Socket bind address (default 0.0.0.0:9020). ! - writer_tx: Channel to single-authority FIFO async file writer task. use crate::models::log_packet::LogPacket; use std::sync::Arc; use std::time::Instant; use tokio::net::{TcpListener, TcpStream}; use tokio::sync::{mpsc, Semaphore}; use tokio::task::JoinSet; use tokio::time::{timeout, Duration}; use crate::config::Config; use crate::protocols::handlers::{handle_tcp_message, identify_client_from_handshake}; use crate::line_str; use crate::transport::safe_socket::SafeSocket; use crate::utils::terminal_ui::print_internal_log; struct AbortOnDrop(tokio::task::JoinHandle<()>); impl Drop for AbortOnDrop { fn drop(&mut self) { self.0.abort(); } } / TCP server for Cap'n Proto log messages pub struct TcpServer { config: Config, }
 
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[log-server/src/config/config.rs.md|Config]] (struct: calls) — *Server configuration*
+- [[log-server/src/config/config.rs.md|Config]] (struct: calls)
 - [[log-server/src/config/config.rs.md|config.rs]] (imports)
 - [[log-server/src/core/mod.rs.md|mod.rs]] (imports)
-- [[log-server/src/core/protocol_handlers.rs.md|handle_tcp_message]] (function: calls) — *Handle incoming TCP client message without intermediate Vec<u8> copy*
-- [[log-server/src/core/protocol_handlers.rs.md|identify_client_from_handshake]] (function: calls) — *Identify client from SafeSocket Hello handshake (Unpacked Cap'n Proto `HelloMsg`)*
+- [[log-server/src/core/protocol_handlers.rs.md|handle_tcp_message]] (function: calls)
+- [[log-server/src/core/protocol_handlers.rs.md|identify_client_from_handshake]] (function: calls)
 - [[log-server/src/core/protocol_handlers.rs.md|protocol_handlers.rs]] (imports)
 - [[log-server/src/models/log_packet.rs.md|LogPacket]] (struct: calls) — *A packet containing a sequence number and the log entry*
 - [[log-server/src/models/log_packet.rs.md|log_packet.rs]] (imports)

@@ -25,14 +25,14 @@ Automatically generated mirror for `distributed-config/src/network/network_test.
 - [[distributed-config/src/core/config.go.md|Config.Set]] (method: calls) — *Performs a thread-safe atomic swap (Read-Copy-Update) serialized by writeMu.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: calls)
-- [[distributed-config/src/network/client.go.md|Client.DeleteKeysWithOCC]] (method: calls) — *Returns ErrVersionConflict if the server version does not match expectedVersion.*
-- [[distributed-config/src/network/client.go.md|Client.FullRefresh]] (method: calls) — *FullRefresh explicitly requests the full configuration from the server.*
-- [[distributed-config/src/network/client.go.md|Client.GetConfig]] (method: calls) — *GetConfig fetches configuration from the server.*
-- [[distributed-config/src/network/client.go.md|Client.GetVersion]] (method: calls) — *GetVersion returns the last seen server configuration version.*
-- [[distributed-config/src/network/client.go.md|Client.UpdateConfigMapWithOCC]] (method: calls) — *Returns ErrVersionConflict if the server version does not match expectedVersion.*
+- [[distributed-config/src/network/client.go.md|Client.DeleteKeysWithOCC]] (method: calls) — *DeleteKeys sends a deletion request for specific section keys to the server and waits for ACK.*
+- [[distributed-config/src/network/client.go.md|Client.FullRefresh]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.GetConfig]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.GetVersion]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.UpdateConfigMapWithOCC]] (method: calls)
 - [[distributed-config/src/network/client.go.md|client.go]] (same_package)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.GetLastSeenVersion]] (method: calls)
-- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: calls)
+- [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleIncoming]] (method: calls) — *HandleIncoming processes incoming configurations and registries*
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoingWithVersion]] (method: calls)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.HandleOutgoing]] (method: calls)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.SetOnGapDetected]] (method: calls)

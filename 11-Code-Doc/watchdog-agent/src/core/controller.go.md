@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `watchdog-agent/src/core/controller.go`.
 
 > **Essential Process**:
-> Core interface and telemetry data contract definitions for watchdog-agent. Defines service statuses, overall node health metrics, and control signatures.
+> Concrete implementation of interfaces.WatchdogController. Aggregates live process tree statuses, evaluates database/RAG connection liveness concurrently, and triggers graceful or forced child process group restarts.
 
 ## 🏗️ Architectural Context
 
@@ -22,9 +22,9 @@ Automatically generated mirror for `watchdog-agent/src/core/controller.go`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[watchdog-agent/src/core/controller.go.md|ServiceStatus]] (struct: belongs_to) — *ServiceStatus represents the current status of a managed process*
-- [[watchdog-agent/src/core/controller.go.md|WatchdogController]] (interface: belongs_to)
-- [[watchdog-agent/src/core/controller.go.md|WatchdogStatusInfo]] (struct: belongs_to) — *WatchdogStatusInfo represents the overall watchdog telemetry*
+- [[watchdog-agent/src/core/controller.go.md|ServiceStatus]] (struct: belongs_to)
+- [[watchdog-agent/src/core/controller.go.md|WatchdogController]] (interface: belongs_to) — *Re-export core contracts and models for convenience of external callers.*
+- [[watchdog-agent/src/core/controller.go.md|WatchdogStatusInfo]] (struct: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|rest_handler.go]] (imports)
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|rest_handler_test.go]] (imports)
 - [[watchdog-agent/src/server/controller.go.md|controller.go]] (imports)

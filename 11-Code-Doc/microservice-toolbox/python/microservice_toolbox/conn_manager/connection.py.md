@@ -37,7 +37,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|_current_endpoint]] (function: belongs_to) — *Returns the active Endpoint, refreshing from AppConfig if bound to a capability.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|close]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|get_endpoint]] (function: belongs_to) — *Returns current target coordinates.*
-- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|reconnect]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|reconnect]] (function: belongs_to) — *Spawns at most one background reconnect worker for infinite-retry policies.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|update_endpoint]] (function: belongs_to) — *Atomically updates the connection target coordinates.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|write]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|manager.py]] (calls)

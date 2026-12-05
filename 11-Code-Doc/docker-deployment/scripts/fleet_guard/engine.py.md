@@ -44,7 +44,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/engine
 - [[docker-deployment/scripts/fleet_guard/models.py.md|PreflightOptions]] (class: calls)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: calls) — *Audit all sensitive and required ecosystem parameters.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: calls) — *Audits all sensitive and required ecosystem parameters.*
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (same_package)
 

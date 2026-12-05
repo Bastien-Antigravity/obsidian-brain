@@ -83,7 +83,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/rag_
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_now]] (function: belongs_to) — *Triggers an immediate enrichment pass on all pending chunks.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_pending_records]] (function: belongs_to) — *Standalone run to enrich pending/unenriched records loaded from database.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|export_seed]] (function: belongs_to) — *Exports database tables in schema to a sanitized seed package.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_brain_stats]] (function: belongs_to) — *Calculates metadata stats while respecting squad firewalls.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_brain_stats]] (function: belongs_to) — *Calculates metadata stats via lightweight SQL summary while respecting squad firewalls.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_runtime_mode]] (function: belongs_to) — *Returns active RAG runtime mode ('indexing', 'watching', or 'paused').*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_web_root]] (function: belongs_to) — *Returns path to the dashboard static files.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|import_seed]] (function: belongs_to) — *Imports seed datasets from JSONL.gz into PostgreSQL schema.*

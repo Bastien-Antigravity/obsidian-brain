@@ -17,6 +17,9 @@ tags:
 ## 📝 Description
 Automatically generated mirror for `docker-deployment/scripts/fleet_guard/param_inspector.py`.
 
+> **Essential Process**:
+> Bastien-Antigravity Fleet Guard — Parameter Inspector. Audits critical configuration parameters across `native.yaml` (`local.*` and `capabilities.*`) and OS environment variables, enforcing the zero-`.env`-files policy and verifying `ENC(...)` RSA decryption. External boundary failure policy: Report structured `CheckStatus.FAILED` / `WARNING` records.
+
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
@@ -32,9 +35,9 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/param_
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|PARAM_SPECS]] (constant: belongs_to) — *Definition of critical parameters to audit*
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: belongs_to) — *Audit all sensitive and required ecosystem parameters.*
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|extract_yaml_value]] (function: belongs_to) — *Simple parser to extract a nested key from YAML content.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|PARAM_SPECS]] (constant: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: belongs_to) — *Audits all sensitive and required ecosystem parameters.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|extract_yaml_value]] (function: belongs_to) — *Extracts a scalar value at a dotted nested key path from raw YAML text.*
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

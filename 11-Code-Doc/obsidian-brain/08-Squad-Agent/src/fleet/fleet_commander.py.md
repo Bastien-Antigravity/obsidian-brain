@@ -47,7 +47,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/flee
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|audit_docs]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|audit_isolation_zone]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|execute_fleet_push]] (function: belongs_to) — *Main execution loop for mass git operations with Sovereignty compliance audits.*
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|execute_fleet_status]] (function: belongs_to) — *Audits git status, active branch, and working tree purity across repos.*
+- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|execute_fleet_status]] (function: belongs_to) — *Audits git status, active branch, and working tree purity across repos in topological order.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|execute_fleet_sync]] (function: belongs_to) — *Pulls latest changes on develop branch and pushes if ahead, strictly skipping dirty repos.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|execute_vault_sync]] (function: belongs_to) — *Performs atomic synchronization across all obsidian-brain submodules and parent pointer.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|main]] (function: belongs_to)

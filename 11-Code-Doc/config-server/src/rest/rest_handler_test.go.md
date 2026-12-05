@@ -20,7 +20,7 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
-- [[config-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance*
+- [[config-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls)
 - [[config-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls)
 - [[config-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.DeleteConfig]] (method: defines_method)
@@ -55,7 +55,7 @@ Automatically generated mirror for `config-server/src/rest/rest_handler_test.go`
 - [[config-server/src/rest/rest_handler_test.go.md|mockLogger.Trade]] (method: defines_method)
 - [[config-server/src/rest/rest_handler_test.go.md|mockLogger.Warning]] (method: defines_method)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
-- [[config-server/src/store/store.go.md|Store.Get]] (method: calls) — *Callers MUST treat the returned map as immutable.*
+- [[config-server/src/store/store.go.md|Store.Get]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/rest/contracts.go.md|contracts.go]] (calls)

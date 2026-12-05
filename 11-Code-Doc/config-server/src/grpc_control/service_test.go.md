@@ -24,9 +24,9 @@ Automatically generated mirror for `config-server/src/grpc_control/service_test.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[config-server/src/core/controller.go.md|controller.go]] (imports)
-- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.IsRunning]] (method: calls) — *IsRunning returns whether the gRPC server is running*
-- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Start]] (method: calls) — *Start starts the gRPC server (Non-blocking)*
-- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Stop]] (method: calls) — *Stop gracefully stops the gRPC server*
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.IsRunning]] (method: calls)
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Start]] (method: calls)
+- [[config-server/src/grpc_control/grpc_service.go.md|GRPCService.Stop]] (method: calls)
 - [[config-server/src/grpc_control/grpc_service.go.md|grpc_service.go]] (same_package)
 - [[config-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance*
 - [[config-server/src/grpc_control/service.go.md|service.go]] (same_package)

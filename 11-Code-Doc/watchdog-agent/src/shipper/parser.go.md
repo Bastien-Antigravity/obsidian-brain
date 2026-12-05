@@ -28,7 +28,7 @@ Automatically generated mirror for `watchdog-agent/src/shipper/parser.go`.
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/src/shipper/parser.go.md|ComputeEventHash]] (function: belongs_to) — *brain, file path, byte offset, and timestamp so crash replays are idempotent.*
 - [[watchdog-agent/src/shipper/parser.go.md|ParseLogLine]] (function: belongs_to) — *Returns (log, true) strictly for canonical ERROR (10) and CRITICAL (11) entries.*
-- [[watchdog-agent/src/shipper/parser.go.md|ParsedErrorLog]] (struct: belongs_to) — *ParsedErrorLog represents a structured error event ready for TimescaleDB storage.*
+- [[watchdog-agent/src/shipper/parser.go.md|ParsedErrorLog]] (struct: belongs_to) — *ParsedErrorLog aliases models.ParsedErrorLog for shipper package callers.*
 - [[watchdog-agent/src/shipper/parser.go.md|extractStackTrace]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/parser.go.md|parseCanonicalLevel]] (function: belongs_to)
 - [[watchdog-agent/src/shipper/parser.go.md|parseJSONLogLine]] (function: belongs_to)

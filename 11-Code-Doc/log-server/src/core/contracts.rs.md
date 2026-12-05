@@ -18,13 +18,13 @@ tags:
 Automatically generated mirror for `log-server/src/core/contracts.rs`.
 
 > **Essential Process**:
-> ! Constructs exhaustive, compile-time embedded Exchange Contracts directly ! from log-server schemas (log_service.proto, logger.capnp, and SafeSocket framing) ! and publishes ServiceSpec metadata to web-interface. ! ! DATA FLOW: ! 1. Active AppConfig + Config -> build_exchange_contracts_value() / resolve_web_interface_addr() ! 2. spawn_web_interface_registration() -> HTTP POST /api/v1/register -> web-interface ! ! KEY PARAMETERS: ! - config: Runtime TCP/gRPC host and port configuration. ! - ring_capacity: In-memory LogRingBuffer capacity reported in ServiceSpec. ! - app_config: Active pre-loaded AppConfig for web_interface service discovery. use microservice_toolbox::config::loader::AppConfig; pub use microservice_toolbox::contracts::LOGGER_CAPNP_SCHEMA; use microservice_toolbox::contracts::extract_capnp_operations; use microservice_toolbox::spec::{publish, ExchangeContract, ServiceSpec}; use serde_json::{json, Value}; use std::collections::HashMap; use crate::config::config::Config; pub const LOG_SERVICE_PROTO: &str = include_str!("../schema/proto/log_service.proto");
+> ! Constructs exhaustive, compile-time embedded Exchange Contracts directly ! from log-server schemas (log_service.proto, logger.capnp, and SafeSocket framing) ! and publishes ServiceSpec metadata to web-interface. ! ! DATA FLOW: ! 1. Active AppConfig + Config -> build_exchange_contracts_value() / resolve_web_interface_addr() ! 2. spawn_web_interface_registration() -> HTTP POST /api/v1/register -> web-interface ! ! KEY PARAMETERS: ! - config: Runtime TCP/gRPC host and port configuration. ! - ring_capacity: In-memory LogRingBuffer capacity reported in ServiceSpec. ! - app_config: Active pre-loaded AppConfig for web_interface service discovery. use microservice_toolbox::config::loader::AppConfig; pub use microservice_toolbox::contracts::LOGGER_CAPNP_SCHEMA; use microservice_toolbox::contracts::extract_capnp_operations; use microservice_toolbox::spec::{publish, ExchangeContract, ServiceSpec}; use serde_json::{json, Value}; use std::collections::HashMap; use crate::config::Config; pub const LOG_SERVICE_PROTO: &str = include_str!("../schema/proto/log_service.proto");
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls)
-- [[log-server/src/config/config.rs.md|Config]] (struct: calls) — *Server configuration*
+- [[log-server/src/config/config.rs.md|Config]] (struct: calls)
 - [[log-server/src/config/config.rs.md|config.rs]] (imports)
 - [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.new]] (method: calls) — *Create new ring buffer with given capacity and internal broadcast channel*
 - [[log-server/src/core/ring_buffer.rs.md|ring_buffer.rs]] (same_package)

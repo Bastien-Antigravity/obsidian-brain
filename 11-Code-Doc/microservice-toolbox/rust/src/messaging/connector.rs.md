@@ -34,5 +34,5 @@ Automatically generated mirror for `microservice-toolbox/rust/src/messaging/conn
 - [[microservice-toolbox/rust/src/utils/mod.rs.md|mod.rs]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[microservice-toolbox/rust/src/messaging/connector.rs.md|connect]] (function: belongs_to) — *Establishes an asynchronous connection to the NATS server and configures event logging.*
+- [[microservice-toolbox/rust/src/messaging/connector.rs.md|connect]] (function: belongs_to) — *Computes bounded exponential reconnect delay with 20% jitter for NATS broker recovery.*
 <!-- SYNC:END -->

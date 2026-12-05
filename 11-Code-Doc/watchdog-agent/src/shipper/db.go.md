@@ -23,22 +23,22 @@ Automatically generated mirror for `watchdog-agent/src/shipper/db.go`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: defines_method) — *Close closes the underlying database pool.*
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: defines_method) — *EnsureSchema creates schema 'watchdog_agent', table 'fleet_error_logs', hypertable, and retention if missing.*
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: defines_method) — *InsertBatch idempotently inserts parsed error logs inside an atomic bounded transaction.*
-- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: defines_method) — *DSN returns the formatted PostgreSQL connection URI.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: defines_method)
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: defines_method)
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: defines_method)
+- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (calls)
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (calls)
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (same_package)
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: belongs_to) — *Close closes the underlying database pool.*
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: belongs_to) — *EnsureSchema creates schema 'watchdog_agent', table 'fleet_error_logs', hypertable, and retention if missing.*
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: belongs_to) — *InsertBatch idempotently inserts parsed error logs inside an atomic bounded transaction.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.EnsureSchema]] (method: belongs_to)
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.InsertBatch]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/db.go.md|DBClient]] (struct: belongs_to) — *DBClient manages the TimescaleDB connection pool and idempotent batch writes.*
 - [[watchdog-agent/src/shipper/db.go.md|DBClient]] (struct: defines_method) — *DBClient manages the TimescaleDB connection pool and idempotent batch writes.*
-- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: belongs_to) — *DSN returns the formatted PostgreSQL connection URI.*
+- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: belongs_to)
 - [[watchdog-agent/src/shipper/db.go.md|DBConfig]] (struct: belongs_to) — *DBConfig encapsulates validated PostgreSQL connection parameters.*
 - [[watchdog-agent/src/shipper/db.go.md|DBConfig]] (struct: defines_method) — *DBConfig encapsulates validated PostgreSQL connection parameters.*
 - [[watchdog-agent/src/shipper/db.go.md|FleetErrorLogsSchemaSQL]] (constant: belongs_to) — *FleetErrorLogsSchemaSQL defines the canonical Option B DDL inside obsidiandb schema 'watchdog_agent'.*

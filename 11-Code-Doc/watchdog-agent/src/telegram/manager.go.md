@@ -23,7 +23,7 @@ Automatically generated mirror for `watchdog-agent/src/telegram/manager.go`.
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|mockWatchdogLogger.Error]] (method: calls)
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|mockWatchdogLogger.Info]] (method: calls)
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|mockWatchdogLogger.Warning]] (method: calls)
-- [[watchdog-agent/src/supervisor/supervisor.go.md|IsPortListening]] (function: calls) — *IsPortListening checks if TCP port listens*
+- [[watchdog-agent/src/supervisor/supervisor.go.md|IsPortListening]] (function: calls)
 - [[watchdog-agent/src/supervisor/types.go.md|types.go]] (imports)
 - [[watchdog-agent/src/telegram/manager.go.md|MenuManager.RebuildMenu]] (method: defines_method) — *RebuildMenu dynamically pulls status updates and registers actions*
 

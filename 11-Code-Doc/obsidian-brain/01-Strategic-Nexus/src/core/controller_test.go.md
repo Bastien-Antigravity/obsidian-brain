@@ -20,7 +20,7 @@ Automatically generated mirror for `obsidian-brain/01-Strategic-Nexus/src/core/c
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/01-Strategic-Nexus/src/core/controller.go.md|NewStrategicController]] (function: calls)
+- [[obsidian-brain/01-Strategic-Nexus/src/core/controller.go.md|NewStrategicController]] (function: calls) — *NewStrategicController constructs a StrategicController bound to store, evolution, and logger interfaces.*
 - [[obsidian-brain/01-Strategic-Nexus/src/core/controller.go.md|StrategicController.LogMilestone]] (method: calls)
 - [[obsidian-brain/01-Strategic-Nexus/src/core/controller.go.md|StrategicController.ProcessCommand]] (method: calls)
 - [[obsidian-brain/01-Strategic-Nexus/src/core/controller.go.md|controller.go]] (same_package)

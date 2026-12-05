@@ -18,18 +18,18 @@ tags:
 Automatically generated mirror for `config-server/src/server/server_test.go`.
 
 > **Essential Process**:
-> Unit tests for server.Server lifecycle, listener management, collision avoidance, controller accessors with baseline fallbacks, and health telemetry.
+> Unit tests for server.Server SafeSocket TCP transport, listener mailbox lifecycle, superseding collision avoidance, overflow recovery, and debounce.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[config-server/src/server/controller.go.md|Server.DeleteConfig]] (method: calls) — *DeleteConfig deletes a configuration key atomically and broadcasts the change.*
-- [[config-server/src/server/controller.go.md|Server.GetConfig]] (method: calls) — *GetConfig returns a specific configuration value from the dynamic store.*
-- [[config-server/src/server/controller.go.md|Server.GetStatus]] (method: calls) — *GetStatus returns the health status, active client counts, and client names.*
-- [[config-server/src/server/controller.go.md|Server.ListConfig]] (method: calls) — *ListConfig returns the full current configuration state, merging static base configurations with dynamic overrides.*
-- [[config-server/src/server/controller.go.md|Server.PersistConfig]] (method: calls) — *PersistConfig commits the current store state synchronously to disk, returning any persistence failure.*
-- [[config-server/src/server/controller.go.md|Server.SetConfigWithOCC]] (method: calls) — *SetConfigWithOCC updates a configuration value atomically with OCC verification, commits to persistence, and broadcasts.*
-- [[config-server/src/server/controller.go.md|Server.SetConfig]] (method: calls) — *SetConfig updates a configuration value atomically and broadcasts the change.*
+- [[config-server/src/server/controller.go.md|Server.DeleteConfig]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.GetConfig]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.GetStatus]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.ListConfig]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.PersistConfig]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.SetConfigWithOCC]] (method: calls)
+- [[config-server/src/server/controller.go.md|Server.SetConfig]] (method: calls)
 - [[config-server/src/server/controller.go.md|controller.go]] (same_package)
 - [[config-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Config Server.*
 - [[config-server/src/server/server.go.md|Server.BroadcastConfig]] (method: calls)
@@ -60,7 +60,7 @@ Automatically generated mirror for `config-server/src/server/server_test.go`.
 - [[config-server/src/store/persistence.go.md|PersistenceManager.Save]] (method: calls) — *prevent file corruption in case of crashes during the write process.*
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 - [[config-server/src/store/store.go.md|NewStore]] (function: calls) — *NewStore initializes a new Store with an empty config.*
-- [[config-server/src/store/store.go.md|Store.Get]] (method: calls) — *Callers MUST treat the returned map as immutable.*
+- [[config-server/src/store/store.go.md|Store.Get]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/server/connection.go.md|connection.go]] (calls)

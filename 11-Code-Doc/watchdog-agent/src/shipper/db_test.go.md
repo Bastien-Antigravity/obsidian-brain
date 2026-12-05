@@ -20,7 +20,7 @@ Automatically generated mirror for `watchdog-agent/src/shipper/db_test.go`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: calls) — *DSN returns the formatted PostgreSQL connection URI.*
+- [[watchdog-agent/src/shipper/db.go.md|DBConfig.DSN]] (method: calls)
 - [[watchdog-agent/src/shipper/db.go.md|ResolveBrainID]] (function: calls) — *documented in Multi-Brain Partitioning Standard: AppConfig -> env -> obsidian-brain.*
 - [[watchdog-agent/src/shipper/db.go.md|ResolveDBConfigWithAppConfig]] (function: calls) — *targeting Option B (base ecosystem 'obsidiandb') and fails fast on missing values.*
 - [[watchdog-agent/src/shipper/db.go.md|db.go]] (same_package)

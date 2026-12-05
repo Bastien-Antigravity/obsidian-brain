@@ -25,11 +25,11 @@ Automatically generated mirror for `watchdog-agent/src/shipper/shipper_test.go`.
 - [[watchdog-agent/src/shipper/checkpoint.go.md|CheckpointManager.SetOffset]] (method: calls) — *SetOffset updates the file cursor.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|NewCheckpointManager]] (function: calls) — *NewCheckpointManager creates and loads a checkpoint manager.*
 - [[watchdog-agent/src/shipper/checkpoint.go.md|checkpoint.go]] (same_package)
-- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls) — *Close closes the underlying database pool.*
+- [[watchdog-agent/src/shipper/db.go.md|DBClient.Close]] (method: calls)
 - [[watchdog-agent/src/shipper/db.go.md|db.go]] (same_package)
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: calls) — *Results are cached for 15 seconds to eliminate continuous filesystem traversal overhead.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: calls) — *ScanAndShip executes one bounded synchronization pass across monitored log files.*
-- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: calls) — *tailSingleFile reads complete newline-terminated lines from lastOffset up to maxRemaining errors.*
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.DiscoverFiles]] (method: calls)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.ScanAndShip]] (method: calls)
+- [[watchdog-agent/src/shipper/shipper.go.md|LogShipper.tailSingleFile]] (method: calls)
 - [[watchdog-agent/src/shipper/shipper.go.md|NewLogShipper]] (function: calls) — *NewLogShipper initializes the shipper with persistent cursor state.*
 - [[watchdog-agent/src/shipper/shipper.go.md|getFileInode]] (function: calls)
 - [[watchdog-agent/src/shipper/shipper.go.md|shipper.go]] (same_package)

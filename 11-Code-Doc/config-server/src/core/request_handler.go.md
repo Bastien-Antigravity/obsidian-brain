@@ -19,11 +19,11 @@ Automatically generated mirror for `config-server/src/core/request_handler.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[config-server/src/helpers/config_updates.go.md|ApplyUpdates]] (function: calls) — *It also supports key deletions via the "__DELETED__" sentinel value.*
+- [[config-server/src/helpers/config_updates.go.md|ApplyUpdates]] (function: calls)
 - [[config-server/src/helpers/config_updates_test.go.md|config_updates_test.go]] (imports)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
-- [[config-server/src/store/store.go.md|Store.GetWithVersion]] (method: calls) — *Callers MUST treat the returned map as immutable.*
-- [[config-server/src/store/store.go.md|Store.UpdateAtomicWithVersion]] (method: calls) — *and exact new version assigned to that commit.*
+- [[config-server/src/store/store.go.md|Store.GetWithVersion]] (method: calls) — *GetWithVersion returns the current immutable COW configuration snapshot and*
+- [[config-server/src/store/store.go.md|Store.UpdateAtomicWithVersion]] (method: calls) — *UpdateAtomicWithVersion applies a modification function atomically under s.mu*
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/core/request_handler.go.md|ProcessRequestWithVersion]] (function: belongs_to) — *stamping response and broadcast frames with the exact committed store version.*

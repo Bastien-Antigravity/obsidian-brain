@@ -25,12 +25,12 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc.go`.
 - [[tele-remote/src/interfaces/subscriber.go.md|subscriber.go]] (imports)
 - [[tele-remote/src/publishers/grpc.go.md|NewGrpcPublisher]] (function: calls) — *NewGrpcPublisher creates a thread-safe gRPC stream publisher with an optional abort hook for stalled streams.*
 - [[tele-remote/src/publishers/grpc.go.md|grpc.go]] (imports)
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Bind]] (method: defines_method) — *Bind synchronously binds the configured TCP address on the cold path so startup fails fast on port conflicts.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: defines_method) — *Close gracefully stops the gRPC server within the bounded graceful timeout.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: defines_method) — *ConfigureSecurity validates and initializes Option A TLS/mTLS credentials and auth token on the cold path.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: defines_method) — *Connect implements the grpc_control.TeleRemoteServiceServer stream loop.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.StartListen]] (method: defines_method) — *StartListen binds the TCP socket (if not already bound via Bind) and serves incoming gRPC component streams.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: defines_method) — *UpdateRuntimeSecurity updates TLS enforcement policy and auth token dynamically while retaining valid active creds on...*
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Bind]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.StartListen]] (method: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.shutdown]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|grpc_test.go]] (same_package)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockConnectStream.Context]] (method: calls)
@@ -46,16 +46,16 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[tele-remote/cmd/tele-remote/main.go.md|main.go]] (calls)
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Bind]] (method: belongs_to) — *Bind synchronously binds the configured TCP address on the cold path so startup fails fast on port conflicts.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: belongs_to) — *Close gracefully stops the gRPC server within the bounded graceful timeout.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: belongs_to) — *ConfigureSecurity validates and initializes Option A TLS/mTLS credentials and auth token on the cold path.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: belongs_to) — *Connect implements the grpc_control.TeleRemoteServiceServer stream loop.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.StartListen]] (method: belongs_to) — *StartListen binds the TCP socket (if not already bound via Bind) and serves incoming gRPC component streams.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: belongs_to) — *UpdateRuntimeSecurity updates TLS enforcement policy and auth token dynamically while retaining valid active creds on...*
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Bind]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.StartListen]] (method: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: belongs_to)
 - [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.shutdown]] (method: belongs_to)
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber]] (struct: belongs_to) — *GrpcSubscriber acts as the Tele-Remote generic gRPC Listener.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber]] (struct: defines_method) — *GrpcSubscriber acts as the Tele-Remote generic gRPC Listener.*
-- [[tele-remote/src/subscribers/grpc.go.md|NewGrpcSubscriber]] (function: belongs_to) — *NewGrpcSubscriber instantiates a gRPC transport listener bound to ip:port.*
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber]] (struct: belongs_to)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber]] (struct: defines_method)
+- [[tele-remote/src/subscribers/grpc.go.md|NewGrpcSubscriber]] (function: belongs_to)
 - [[tele-remote/src/subscribers/grpc.go.md|streamRecvResult]] (struct: belongs_to)
 - [[tele-remote/src/subscribers/grpc.go.md|validateStreamAuth]] (function: belongs_to)
 - [[tele-remote/src/subscribers/grpc_test.go.md|grpc_test.go]] (calls)

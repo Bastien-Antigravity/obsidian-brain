@@ -21,8 +21,8 @@ Automatically generated mirror for `notif-server/src/server/timeout_test.go`.
 ### 📦 Dependencies (Outbound)
 - [[notif-server/notif/cpp/NotificationClient.hpp.md|NotificationClient.Send]] (method: calls)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
-- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls) — *NewNotifHandler creates a new NotifNcapHandler instance.*
-- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls) — *Allocates a fresh message arena per call and skips empty fields/lists to minimize allocations.*
+- [[notif-server/src/core/request_handler.go.md|NewNotifHandler]] (function: calls)
+- [[notif-server/src/core/request_handler.go.md|NotifNcapHandler.NotifNcapSerialize]] (method: calls)
 - [[notif-server/src/interfaces/notifier.go.md|notifier.go]] (imports)
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
 - [[notif-server/src/server/server.go.md|Server.Start]] (method: calls) — *Start listens for incoming TCP and gRPC connections.*

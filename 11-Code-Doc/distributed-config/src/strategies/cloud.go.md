@@ -31,19 +31,19 @@ Automatically generated mirror for `distributed-config/src/strategies/cloud.go`.
 - [[distributed-config/src/loader/validator.go.md|CheckTestIPs]] (function: calls)
 - [[distributed-config/src/loader/validator.go.md|validator.go]] (imports)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
-- [[distributed-config/src/network/client.go.md|Client.GetConfig]] (method: calls) — *GetConfig fetches configuration from the server.*
-- [[distributed-config/src/network/client.go.md|Client.UpdateConfigMapWithOCC]] (method: calls) — *Returns ErrVersionConflict if the server version does not match expectedVersion.*
-- [[distributed-config/src/network/client.go.md|Client.UpdateConfig]] (method: calls) — *UpdateConfig sends the entire current live configuration to the server.*
-- [[distributed-config/src/network/client.go.md|Client.Watch]] (method: calls) — *Watch starts a background goroutine to handle asynchronous updates (BROADCASTs).*
+- [[distributed-config/src/network/client.go.md|Client.GetConfig]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.UpdateConfigMapWithOCC]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.UpdateConfig]] (method: calls)
+- [[distributed-config/src/network/client.go.md|Client.Watch]] (method: calls)
 - [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client and connects to the server.*
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Close]] (method: defines_method)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: defines_method) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: defines_method) — *DeleteKeys sends key deletion request to the server and waits for ACK before deleting locally.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: defines_method)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: defines_method)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.GetHandler]] (method: defines_method)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: defines_method)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Name]] (method: defines_method)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: defines_method) — *SetWithOCC pushes updates with an expected version to validate OCC.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: defines_method)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: defines_method) — *Staging/Read-only behavior: Update locally only.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: defines_method) — *7. Start background hot-reload / self-healing listener after all cold-path checks pass*
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Sync]] (method: defines_method)
 - [[distributed-config/src/strategies/strategies_test.go.md|strategies_test.go]] (same_package)
 - [[distributed-config/src/strategies/strategies_test.go.md|strategyTestLogger.Error]] (method: calls)
@@ -53,13 +53,13 @@ Automatically generated mirror for `distributed-config/src/strategies/cloud.go`.
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/factory/config_factory.go.md|config_factory.go]] (imports)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Close]] (method: belongs_to)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: belongs_to) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: belongs_to) — *DeleteKeys sends key deletion request to the server and waits for ACK before deleting locally.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: belongs_to)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.GetHandler]] (method: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Name]] (method: belongs_to)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: belongs_to) — *SetWithOCC pushes updates with an expected version to validate OCC.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: belongs_to)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: belongs_to) — *Staging/Read-only behavior: Update locally only.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: belongs_to) — *7. Start background hot-reload / self-healing listener after all cold-path checks pass*
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Sync]] (method: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy]] (struct: belongs_to)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy]] (struct: defines_method)

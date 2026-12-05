@@ -39,7 +39,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/al
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|close]] (function: belongs_to) — *Closes connection resource links (shared pool closed on program exit).*
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|delete_by_brain]] (function: belongs_to) — *Removes alignment links belonging to a specific brain partition.*
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_all_drifted]] (function: belongs_to) — *Returns a list of all documentation notes that are currently out of sync with code.*
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_dead_links]] (function: belongs_to) — *Identifies links where the code chunk ID no longer exists in the system.*
+- [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_dead_links]] (function: belongs_to) — *Identifies links where the code chunk ID no longer exists in vector store or on disk.*
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_drift_details]] (function: belongs_to) — *Returns details needed for a rewrite: current hash vs stored hash and linked docs.*
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_linked_code]] (function: belongs_to) — *Retrieves all code chunks linked to a specific Obsidian note.*
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|get_linked_docs]] (function: belongs_to) — *Retrieves all Obsidian documentation notes linked to a specific code chunk.*

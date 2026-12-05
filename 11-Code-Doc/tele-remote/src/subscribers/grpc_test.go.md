@@ -25,11 +25,11 @@ Automatically generated mirror for `tele-remote/src/subscribers/grpc_test.go`.
 - [[tele-remote/src/publishers/grpc.go.md|GrpcPublisher.PublishCommand]] (method: calls) — *PublishCommand sends a command to the connected microservice if the context has not expired.*
 - [[tele-remote/src/publishers/grpc.go.md|NewGrpcPublisher]] (function: calls) — *NewGrpcPublisher creates a thread-safe gRPC stream publisher with an optional abort hook for stalled streams.*
 - [[tele-remote/src/publishers/grpc.go.md|grpc.go]] (imports)
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: calls) — *Close gracefully stops the gRPC server within the bounded graceful timeout.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: calls) — *ConfigureSecurity validates and initializes Option A TLS/mTLS credentials and auth token on the cold path.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: calls) — *Connect implements the grpc_control.TeleRemoteServiceServer stream loop.*
-- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: calls) — *UpdateRuntimeSecurity updates TLS enforcement policy and auth token dynamically while retaining valid active creds on...*
-- [[tele-remote/src/subscribers/grpc.go.md|NewGrpcSubscriber]] (function: calls) — *NewGrpcSubscriber instantiates a gRPC transport listener bound to ip:port.*
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Close]] (method: calls)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.ConfigureSecurity]] (method: calls)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.Connect]] (method: calls)
+- [[tele-remote/src/subscribers/grpc.go.md|GrpcSubscriber.UpdateRuntimeSecurity]] (method: calls)
+- [[tele-remote/src/subscribers/grpc.go.md|NewGrpcSubscriber]] (function: calls)
 - [[tele-remote/src/subscribers/grpc.go.md|grpc.go]] (same_package)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockConnectStream.Context]] (method: defines_method)
 - [[tele-remote/src/subscribers/grpc_test.go.md|mockConnectStream.Recv]] (method: defines_method)
