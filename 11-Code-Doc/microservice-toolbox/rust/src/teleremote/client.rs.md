@@ -26,15 +26,15 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/go/pkg/teleremote/grpc_client/teleremote.pb.go.md|ComponentMessage]] (struct: calls) — *A message sent from the external component/service to the Bot*
 - [[microservice-toolbox/go/pkg/teleremote/grpc_client/teleremote.pb.go.md|Registration]] (struct: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: calls) — *Uses the hardened distributed-config engine for cross-language consistency.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: calls) — *Resolves a capability block as JSON via CGO bridge or local YAML tree.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: calls) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: calls) — *Resolves the REST Management address for a capability.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.on_live_conf_update]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Returns true when all fields are unset/empty.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: calls) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (imports)
 - [[microservice-toolbox/rust/src/config/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/network/mod.rs.md|mod.rs]] (imports)
@@ -44,16 +44,15 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.new]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_callback]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_input_prompt]] (method: defines_method)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_order]] (method: defines_method)
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_order]] (method: defines_method) — *TeleClient Implementation*
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_sub_menu]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.actions]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.add_action]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.build_menu_json]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.close]] (method: defines_method)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.configure_from_app_config]] (method: defines_method) — *Loads local X.509 credentials, fleet `tele_remote` TLS/auth policy, and registers*
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.configure_from_app_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.convert_action_to_btn]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.count_leaf_labels]] (method: defines_method)
-<<<<<<< HEAD
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.generate_menu_json]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.handlers]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.join_action_path]] (method: defines_method)
@@ -61,15 +60,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_capability_bool]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_tele_remote_capability]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.push_menu_update]] (method: defines_method)
-=======
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.generate_menu_json]] (method: defines_method) — *Returns the structured JSON representation of the action tree.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.handlers]] (method: defines_method) — *Returns a reference to the registered command handlers map.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.join_action_path]] (method: defines_method)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.new]] (method: defines_method) — *Creates a new TeleClient instance.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_capability_bool]] (method: defines_method)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_tele_remote_capability]] (method: defines_method)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.push_menu_update]] (method: defines_method) — *Manually triggers transmission of updated menu schema to tele-remote.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.rebuild_handlers]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.register_handlers_recursive]] (method: defines_method)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.send_telemetry]] (method: defines_method)
@@ -95,10 +85,10 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.new]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_callback]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_input_prompt]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_order]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_order]] (method: belongs_to) — *TeleClient Implementation*
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action.with_sub_menu]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action]] (struct: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action]] (struct: defines_method)
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action]] (struct: belongs_to) — *Returns a reference to the actions collection.*
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|Action]] (struct: defines_method) — *Returns a reference to the actions collection.*
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|BtnDef]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|MenuEnvelope]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|RowDef]] (struct: belongs_to)
@@ -106,10 +96,9 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.add_action]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.build_menu_json]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.close]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.configure_from_app_config]] (method: belongs_to) — *Loads local X.509 credentials, fleet `tele_remote` TLS/auth policy, and registers*
+- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.configure_from_app_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.convert_action_to_btn]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.count_leaf_labels]] (method: belongs_to)
-<<<<<<< HEAD
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.generate_menu_json]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.handlers]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.join_action_path]] (method: belongs_to)
@@ -117,15 +106,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_capability_bool]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_tele_remote_capability]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.push_menu_update]] (method: belongs_to)
-=======
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.generate_menu_json]] (method: belongs_to) — *Returns the structured JSON representation of the action tree.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.handlers]] (method: belongs_to) — *Returns a reference to the registered command handlers map.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.join_action_path]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.new]] (method: belongs_to) — *Creates a new TeleClient instance.*
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_capability_bool]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.parse_tele_remote_capability]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.push_menu_update]] (method: belongs_to) — *Manually triggers transmission of updated menu schema to tele-remote.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.rebuild_handlers]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.register_handlers_recursive]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/teleremote/client.rs.md|TeleClient.send_telemetry]] (method: belongs_to)

@@ -35,30 +35,30 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_file_override]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.common]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: defines_method) — *Uses the hardened distributed-config engine for cross-language consistency.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.default]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.extract_local_tls_config]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: defines_method) — *Creates an AppConfig wrapping explicit yaml value data.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_bridge_error]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: defines_method) — *Resolves a capability block as JSON via CGO bridge or local YAML tree.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: defines_method)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: defines_method)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: defines_method) — *Resolves the REST Management address for a capability.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_grpc_listen_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_public_ip]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: defines_method) — *Resolves the REST Management address for a capability.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_service_name]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_value]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_version]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.internal_cb]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.internal_reg_cb]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_config]] (method: defines_method) — *Loads and merges configuration data based on the provided profile.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_from_file]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_public_key]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.on_live_conf_update]] (method: defines_method)
@@ -69,10 +69,10 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.share_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync_from_bridge]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: defines_method) — *Parity with Go's UnmarshalLocal.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: defines_method) — *Returns true when all fields are unset/empty.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: defines_method) — *Defaults to true whenever `ca_file` is configured and `verify_client` is not explicitly `false`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: defines_method)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: defines_method) — *Not starting with ENC( — should pass through*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: defines_method) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/merger.rs.md|merger.rs]] (imports)
 - [[microservice-toolbox/rust/src/config/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|DefaultLogger.info]] (method: calls)
@@ -96,30 +96,30 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_file_override]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.common]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: belongs_to) — *Uses the hardened distributed-config engine for cross-language consistency.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.default]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.extract_local_tls_config]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: belongs_to) — *Creates an AppConfig wrapping explicit yaml value data.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_bridge_error]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: belongs_to) — *Resolves a capability block as JSON via CGO bridge or local YAML tree.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: belongs_to) — *Resolves the REST Management address for a capability.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_grpc_listen_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_public_ip]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: belongs_to) — *Resolves the REST Management address for a capability.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_service_name]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_value]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_version]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.internal_cb]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.internal_reg_cb]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_config]] (method: belongs_to) — *Loads and merges configuration data based on the provided profile.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_from_file]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.load_public_key]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.on_live_conf_update]] (method: belongs_to)
@@ -130,14 +130,14 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.share_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync_from_bridge]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: belongs_to) — *Parity with Go's UnmarshalLocal.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: belongs_to) — *Not starting with ENC( — should pass through*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: belongs_to) — *Returns true when all fields are unset/empty.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: belongs_to) — *Defaults to true whenever `ca_file` is configured and `verify_client` is not explicitly `false`.*
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: defines_method)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: belongs_to) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|MyConfig]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|get_live_cb]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|get_reg_cb]] (function: belongs_to)

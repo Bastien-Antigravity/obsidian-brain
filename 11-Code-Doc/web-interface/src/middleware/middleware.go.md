@@ -19,7 +19,7 @@ Automatically generated mirror for `web-interface/src/middleware/middleware.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)

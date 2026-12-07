@@ -19,18 +19,18 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/core/config.go.md|Config.Delete]] (method: defines_method) — *If keys slice is empty, removes the entire section.*
-- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: defines_method) — *It looks for "ip" and "port" keys in the capability configuration.*
-- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: defines_method) — *GetCapability extracts a specific capability dictionary and unmarshals it into the target struct.*
-- [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: defines_method) — *Requires explicit 'grpc_port' (and 'grpc_ip' falling back to 'ip').*
-- [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: defines_method) — *Requires explicit 'rest_port' (and 'rest_ip' falling back to 'ip').*
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method) — *GetVersion returns the last applied configuration revision.*
-- [[distributed-config/src/core/config.go.md|Config.Get]] (method: defines_method) — *Returns an empty string if not found.*
-- [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: defines_method) — *structurally sharing untouched immutable sections. Supports "__DELETED__" sentinel values.*
-- [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: defines_method) — *ReplaceLive atomically replaces the entire live configuration snapshot under writeMu.*
-- [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: defines_method) — *Precedence: dotted LiveConfig ("capabilities.<cap>.<k>") > direct LiveConfig ("<cap>.<k>") > static YAML.*
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: defines_method) — *SetVersion atomically updates the tracked configuration revision.*
-- [[distributed-config/src/core/config.go.md|Config.Set]] (method: defines_method) — *Performs a thread-safe atomic swap (Read-Copy-Update) serialized by writeMu.*
+- [[distributed-config/src/core/config.go.md|Config.Delete]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.Get]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.Set]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.getAddr]] (method: defines_method)
@@ -43,18 +43,18 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/core/config.go.md|CommonConfig]] (struct: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.Delete]] (method: belongs_to) — *If keys slice is empty, removes the entire section.*
-- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: belongs_to) — *It looks for "ip" and "port" keys in the capability configuration.*
-- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: belongs_to) — *GetCapability extracts a specific capability dictionary and unmarshals it into the target struct.*
-- [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: belongs_to) — *Requires explicit 'grpc_port' (and 'grpc_ip' falling back to 'ip').*
-- [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: belongs_to) — *Requires explicit 'rest_port' (and 'rest_ip' falling back to 'ip').*
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to) — *GetVersion returns the last applied configuration revision.*
-- [[distributed-config/src/core/config.go.md|Config.Get]] (method: belongs_to) — *Returns an empty string if not found.*
-- [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: belongs_to) — *structurally sharing untouched immutable sections. Supports "__DELETED__" sentinel values.*
-- [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: belongs_to) — *ReplaceLive atomically replaces the entire live configuration snapshot under writeMu.*
-- [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: belongs_to) — *Precedence: dotted LiveConfig ("capabilities.<cap>.<k>") > direct LiveConfig ("<cap>.<k>") > static YAML.*
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: belongs_to) — *SetVersion atomically updates the tracked configuration revision.*
-- [[distributed-config/src/core/config.go.md|Config.Set]] (method: belongs_to) — *Performs a thread-safe atomic swap (Read-Copy-Update) serialized by writeMu.*
+- [[distributed-config/src/core/config.go.md|Config.Delete]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.Get]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.Set]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getAddr]] (method: belongs_to)
@@ -63,7 +63,7 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 - [[distributed-config/src/core/config.go.md|Config.getStaticCapabilityField]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config]] (struct: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config]] (struct: defines_method)
-- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
+- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to)
 - [[distributed-config/src/core/config.go.md|isWildcardBindIP]] (function: belongs_to)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (calls)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (same_package)

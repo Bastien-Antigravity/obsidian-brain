@@ -55,11 +55,11 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_normalize_ip]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_read_and_expand_yaml]] (function: belongs_to) — *Helper to read YAML file with environment variable expansion.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_sync_from_bridge]] (function: belongs_to) — *Pulls the full configuration state from the Go bridge into self.data.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|close]] (function: belongs_to) — *Releases the underlying DistConf handle.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|common]] (function: belongs_to) — *Provides direct access to the 'common' configuration block.*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|close]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|common]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|decrypt_secret]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|deep_merge]] (function: belongs_to) — *Wrapper around standalone deep_merge for backward compatibility.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|env_expander]] (function: belongs_to) — *Expand Environment Variables: ${VAR}, ${VAR:default}, or ${VAR:-default}*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|env_expander]] (function: belongs_to) — *If network flags provided and not blocked by Docker Guard*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_capability]] (function: belongs_to) — *Returns the dictionary for a named capability from the 'capabilities' section.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_config]] (function: belongs_to) — *Retrieves a value from the bridge or local data.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_grpc_listen_addr]] (function: belongs_to)
@@ -69,7 +69,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_public_ip]] (function: belongs_to) — *Returns the configured public IP from common.public_ip.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_rest_addr]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_service_name]] (function: belongs_to) — *Returns the standardized program name.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_version]] (function: belongs_to) — *Returns the dynamic semantic version of the microservice from VERSION.txt.*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_version]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|load_config]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|load_config_with_logger]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|on_live_conf_update]] (function: belongs_to) — *Registers a callback for live configuration updates (Dynamic Fleet Config).*
@@ -77,10 +77,10 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|on_update]] (function: belongs_to) — *Deprecated: Use on_live_conf_update(). Semantic alias for backward compatibility.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|set_logger]] (function: belongs_to) — *Updates the logger after instantiation.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|share_config]] (function: belongs_to) — *Shares service configuration with the ecosystem.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|sync]] (function: belongs_to) — *Synchronizes configuration state with the remote Config Server via the bridge.*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|sync]] (function: belongs_to) — *Pulls the full configuration state from the Go bridge into self.data.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|unmarshal_local]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|validate_unique_ports]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|version]] (function: belongs_to) — *Property alias for get_version().*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|version]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (imports)
 - [[microservice-toolbox/python/test_logger.py.md|test_logger.py]] (calls)

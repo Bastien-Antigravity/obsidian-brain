@@ -23,7 +23,7 @@ Automatically generated mirror for `flexible-logger/src/engine/log_engine.go`.
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Critical]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Debug]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Error]] (method: defines_method)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: defines_method) — *GetLevel returns the current log level.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Info]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.LogWithCaller]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Log]] (method: defines_method)
@@ -31,16 +31,16 @@ Automatically generated mirror for `flexible-logger/src/engine/log_engine.go`.
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Logout]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Report]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Schedule]] (method: defines_method)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: defines_method) — *SetCallerSkip sets the number of stack frames to skip.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: defines_method) — *SetLevel sets the current log level.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: defines_method) — *SetSamplingRate updates the non-critical log sampling rate atomically.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: defines_method)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: defines_method)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Stream]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Trade]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Warning]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.dispatchEntry]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getCallerSkip]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getEntry]] (method: defines_method)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getProcessIDStr]] (method: defines_method)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getProcessIDStr]] (method: defines_method) — *GetLevel returns the current log level.*
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getSamplingRate]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.logInternal]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine_test.go.md|MockNotifier.Notify]] (method: calls)
@@ -64,7 +64,7 @@ Automatically generated mirror for `flexible-logger/src/engine/log_engine.go`.
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Critical]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Debug]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Error]] (method: belongs_to)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: belongs_to) — *GetLevel returns the current log level.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Info]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.LogWithCaller]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Log]] (method: belongs_to)
@@ -72,16 +72,16 @@ Automatically generated mirror for `flexible-logger/src/engine/log_engine.go`.
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Logout]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Report]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Schedule]] (method: belongs_to)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: belongs_to) — *SetCallerSkip sets the number of stack frames to skip.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: belongs_to) — *SetLevel sets the current log level.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: belongs_to) — *SetSamplingRate updates the non-critical log sampling rate atomically.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: belongs_to)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: belongs_to)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Stream]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Trade]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Warning]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.dispatchEntry]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getCallerSkip]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getEntry]] (method: belongs_to)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getProcessIDStr]] (method: belongs_to)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getProcessIDStr]] (method: belongs_to) — *GetLevel returns the current log level.*
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.getSamplingRate]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.logInternal]] (method: belongs_to)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine]] (struct: belongs_to) — *It orchestrates populating LogEntries and dispatching them to Sinks.*
