@@ -14,6 +14,19 @@ Welcome to the **Obsidian Brain**. This repository is the central Strategic Comm
 
 It is designed as a **Multi-Mode Engine** to balance between rigorous infrastructure hardening and rapid experimentation.
 
+### 📦 Public vs. Full-Fleet Submodule Clone
+`obsidian-brain` tracks 7 public governance/automation submodules (`01` through `08`) and 2 private runtime service submodules (`09-RAG-Engine` -> `obsidian-rag-mcp`, `10-Agent-Factory` -> `oop-agent-factory`).
+- **External / Public Clone (no private GitHub credentials required)**:
+  ```bash
+  git clone -b develop https://github.com/Bastien-Antigravity/obsidian-brain.git
+  cd obsidian-brain
+  git submodule update --init 01-Strategic-Nexus 02-Business-BDD 03-Tech-Stack 04-Rapid-Prototyping 05-Fleet-Operation 07-Core-KMS 08-Squad-Agent
+  ```
+- **Full Internal Fleet Clone (authorized members)**:
+  ```bash
+  git clone --recurse-submodules -b develop https://github.com/Bastien-Antigravity/obsidian-brain.git
+  ```
+
 ---
 
 ## 🕹️ Command & Control
