@@ -4,7 +4,7 @@
 Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/__init__.py`.
 
 > **Essential Process**:
-> Factory and entrypoint for the RAG facade layer of the Obsidian Brain RAG Engine. Coordinates the initialization of all internal services (VectorStore, LexicalStore, Pipeline, etc.).
+> Backward-compatible facade package shim re-exporting RAGFacade and get_rag_facade from src.core.
 
 ## 🏗️ Architectural Context
 
@@ -12,14 +12,14 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/__in
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/bootstrap/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantAlignmentServiceProxy]] (class: calls) — *Routes self-healing alignment operations to schema-specific PostgresAlignmentService instances.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantGraphDBProxy]] (class: calls) — *Routes relational graph schema mappings to schema-specific PostgresGraphDB instances.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantLexicalStoreProxy]] (class: calls) — *Routes lexical store operations to schema-specific PostgresLexicalStore instances.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantParentStoreProxy]] (class: calls) — *Routes parent raw content storage operations to schema-specific PostgresParentStore instances.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantVectorStoreProxy]] (class: calls) — *Routes vector store operations to schema-specific PgVectorStore instances.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantAlignmentServiceProxy]] (class: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantGraphDBProxy]] (class: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantLexicalStoreProxy]] (class: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantParentStoreProxy]] (class: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|MultiTenantVectorStoreProxy]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|multi_tenant_proxy.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/facade/multi_tenant_proxy.py.md|multi_tenant_proxy.py]] (same_package)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|RAGFacade]] (class: calls) — *Main entry point and orchestrator for the RAG engine.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|RAGFacade]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (same_package)
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|PostgresAlignmentService]] (class: calls)
@@ -63,7 +63,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/__in
 - [[obsidian-brain/09-RAG-Engine/main.py.md|main.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|runners.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|runners.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: belongs_to) — *Factory to construct and return a singleton RAGFacade instance.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|patched_get_language]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|patched_get_parser]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (calls)

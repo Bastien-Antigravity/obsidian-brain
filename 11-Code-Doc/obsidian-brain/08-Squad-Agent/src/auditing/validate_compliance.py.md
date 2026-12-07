@@ -53,19 +53,19 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|_audit_go_mod]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|_audit_unit_test_isolation]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|_is_external_local_path]] (function: belongs_to) — *Returns True if a manifest path escapes the repository root or uses an absolute/Windows path.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_cargo_toml]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_cmake_lists]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_dockerfile]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_file]] (function: belongs_to) — *Audits a single source file and returns a list of detected violations.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_github_workflow]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: belongs_to) — *Audits a path (file or recursive directory).*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_imports]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_manifest]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_staged]] (function: belongs_to) — *Audits git staged files in the current repository / workspace.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_cargo_toml]] (function: belongs_to) — *Audits a Cargo.toml file for local filesystem path dependencies.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_cmake_lists]] (function: belongs_to) — *Audits a service CMakeLists.txt for local path pollution.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_dockerfile]] (function: belongs_to) — *Audits a Dockerfile for runtime pinning, OCI labels, and go.work initialization.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_file]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_github_workflow]] (function: belongs_to) — *Audits .github/workflows/*.yml files for governance headers and master workflow delegation.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_imports]] (function: belongs_to) — *Audits a Python source file for Bastien Granular Functional Imports and camelCase aliasing.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_manifest]] (function: belongs_to) — *Audits pyproject.toml and requirements*.txt manifests for local filesystem dependency paths.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_staged]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|fix_go_mod]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|format_report]] (function: belongs_to) — *Formats violations list into human and agent readable report.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|format_report]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|load_canonical_ports_from_ssot]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|main]] (function: belongs_to) — *CLI runner for standalone audit execution.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|main]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/models/build_spec.py.md|build_spec.py]] (imports)
 <!-- SYNC:END -->
 

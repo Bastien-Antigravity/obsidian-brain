@@ -25,7 +25,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/agent
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|base_agent.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|discover_registered_domain_workspaces]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|slugify_role_name]] (function: calls) — *Normalizes a prompt stem or role label into a canonical lowercase slug.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|slugify_role_name]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_logger]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)

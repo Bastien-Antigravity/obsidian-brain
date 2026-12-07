@@ -4,7 +4,7 @@
 Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py`.
 
 > **Essential Process**:
-> Unified orchestrator for indexing and hybrid querying in the RAG Engine. Acts as the central point of contact for external consumers (CLI, MCP, Web).
+> Backward-compatible shim re-exporting RAGFacade from its canonical src.core.rag_facade location.
 
 ## 🏗️ Architectural Context
 
@@ -66,48 +66,44 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/rag_
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (same_package)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|RAGFacade]] (class: belongs_to) — *Main entry point and orchestrator for the RAG engine.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|RAGFacade]] (class: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_build_index_unlocked]] (function: belongs_to) — *Internal full-index builder executed while watcher is already paused.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_hydrate_chunk]] (function: belongs_to) — *Internal helper for concurrent hydration.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_index_directory_unlocked]] (function: belongs_to) — *Internal directory indexing helper executed while watcher is paused.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_index_workspace_unlocked]] (function: belongs_to) — *Internal workspace indexing helper executed while watcher is paused.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_reset_index_unlocked]] (function: belongs_to) — *Internal storage reset helper executed while watcher is paused.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_build_index_unlocked]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_hydrate_chunk]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_index_directory_unlocked]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_index_workspace_unlocked]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_reset_index_unlocked]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_sem_process]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_should_sync_code_mirror]] (function: belongs_to) — *Returns True only for source code files outside 11-Code-Doc mirror directories.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_toggle_indexing_mode]] (function: belongs_to) — *Serializes bulk re-indexing and toggles WATCHER -> INDEXING -> WATCHER automatically.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_should_sync_code_mirror]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|_toggle_indexing_mode]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|analyzer]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|build_index]] (function: belongs_to) — *Builds full index asynchronously (toggles Watcher -> Indexing -> Watcher).*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|build_index]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|delete_by_brain]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|delete_file]] (function: belongs_to) — *Orchestrates real-time removal of deleted file records asynchronously.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_now]] (function: belongs_to) — *Triggers an immediate enrichment pass on all pending chunks.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_pending_records]] (function: belongs_to) — *Standalone run to enrich pending/unenriched records loaded from database.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|export_seed]] (function: belongs_to) — *Exports database tables in schema to a sanitized seed package.*
-<<<<<<< HEAD
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_brain_stats]] (function: belongs_to) — *Calculates metadata stats via lightweight SQL summary while respecting squad firewalls.*
-=======
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_brain_stats]] (function: belongs_to) — *Calculates metadata stats while respecting squad firewalls.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_runtime_mode]] (function: belongs_to) — *Returns active RAG runtime mode ('indexing', 'watching', or 'paused').*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_web_root]] (function: belongs_to) — *Returns path to the dashboard static files.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|import_seed]] (function: belongs_to) — *Imports seed datasets from JSONL.gz into PostgreSQL schema.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_directory]] (function: belongs_to) — *Walks and indexes a specific directory or microservice repository path.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_document_content]] (function: belongs_to) — *Ingests and embeds a document directly into the specified brain partition.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_file]] (function: belongs_to) — *Orchestrates file processing asynchronously.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_workspace]] (function: belongs_to) — *Walks and indexes all supported files in a registered domain workspace.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|is_database_empty]] (function: belongs_to) — *Checks whether database has 0 indexed records.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|is_watcher_active]] (function: belongs_to) — *Returns True when the background file watcher is running and not paused.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|lexical_store]] (function: belongs_to) — *Provides direct access to lexical store (delegates to query_engine or pipeline).*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|pause_watcher]] (function: belongs_to) — *Pauses background file watching (e.g. before external/dashboard re-indexing).*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|query]] (function: belongs_to) — *Hybrid search with context hydration asynchronously.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|reset_and_build_index]] (function: belongs_to) — *Atomically resets all storage layers and rebuilds full index under one watcher toggle.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|reset_index]] (function: belongs_to) — *Resets all storage layers for a clean rebuild (toggles Watcher -> Indexing -> Watcher).*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|resume_watcher]] (function: belongs_to) — *Resumes background file watching as the default steady-state mode.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|delete_file]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_now]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_pending_records]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|export_seed]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_brain_stats]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_runtime_mode]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|get_web_root]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|import_seed]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_directory]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_document_content]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_file]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_workspace]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|is_database_empty]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|is_watcher_active]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|lexical_store]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|pause_watcher]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|query]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|reset_and_build_index]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|reset_index]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|resume_watcher]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|sem_process]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_enricher_loop]] (function: belongs_to) — *Starts the background LLM enrichment loop. Safe to call at server start.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_watcher]] (function: belongs_to) — *Starts background file monitoring.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_enricher_loop]] (function: belongs_to) — *Stops the background LLM enrichment loop gracefully.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_watcher]] (function: belongs_to) — *Stops background file monitoring.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_enricher_loop]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_watcher]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_enricher_loop]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_watcher]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|sync_docs]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|workspaces_root]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|rest_handler.py]] (calls)

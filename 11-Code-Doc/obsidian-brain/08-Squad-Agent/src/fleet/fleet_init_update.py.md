@@ -28,7 +28,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/flee
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|INVENTORY_PATH]] (constant: belongs_to) — *Path to the inventory*
+- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|INVENTORY_PATH]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|TEMPLATE]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|main]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|update_fleet]] (function: belongs_to)

@@ -23,12 +23,12 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/main.py`.
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|start_visualizer]] (function: calls) — *Helper to start visualizer.*
 - [[obsidian-brain/09-RAG-Engine/src/core/server.py.md|server.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: calls) — *Factory to construct and return a singleton RAGFacade instance.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_pending_records]] (function: calls) — *Standalone run to enrich pending/unenriched records loaded from database.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_enricher_loop]] (function: calls) — *Starts the background LLM enrichment loop. Safe to call at server start.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_watcher]] (function: calls) — *Starts background file monitoring.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_enricher_loop]] (function: calls) — *Stops the background LLM enrichment loop gracefully.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_watcher]] (function: calls) — *Stops background file monitoring.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|enrich_pending_records]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_enricher_loop]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|start_watcher]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_enricher_loop]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|stop_watcher]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|service.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/grpc_control/service.py.md|start_grpc_server]] (function: calls) — *Initializes and starts the asynchronous RAG Control gRPC server.*
 - [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|build_rag_mcp_contracts]] (function: calls)

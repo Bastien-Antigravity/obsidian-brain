@@ -32,7 +32,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/clients/di
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|DiscordClient]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|HAS_DISCORD]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|_resolve_channel_id]] (function: belongs_to) — *Resolves the designated Discord channel ID for squad chat monitoring.*
+- [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|_resolve_channel_id]] (function: belongs_to) — *Resolves and decrypts the designated Discord channel ID for squad chat monitoring.*
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|_resolve_token]] (function: belongs_to) — *Resolves the Discord bot token from environment or settings file.*
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|_setup_bot]] (function: belongs_to) — *Configures the discord.py client and registers handlers.*
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|_stream_squad_events_to_discord]] (function: belongs_to) — *Subscribes to NATS/LocalEventBus squad chat topics and mirrors agent communication into Discord.*

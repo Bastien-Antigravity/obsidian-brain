@@ -25,7 +25,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/config
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|_decrypt_secret_val]] (function: belongs_to) — *Safely decrypts an ENC(...) token using the AppConfig decrypt_secret method if available.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|_is_db_enabled]] (function: belongs_to) — *Checks if database connection capability is configured (guards against auto-specced mocks).*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_dashboard_settings]] (function: belongs_to) — *Resolves web dashboard configuration.*
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_db_settings]] (function: belongs_to) — *Resolves database connection settings with decrypted credentials and target RAG database.*
+- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_db_settings]] (function: belongs_to) — *Resolves database connection settings with decrypted credentials, target RAG DB, and mTLS params.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_enrichment_settings]] (function: belongs_to) — *Resolves LLM enrichment configuration with automatic secret decryption.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_mcp_settings]] (function: belongs_to) — *Resolves FastMCP network and protocol configuration.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_query_engine_settings]] (function: belongs_to) — *Resolves hybrid search, fusion, and reranker settings (config file overrides DB defaults).*

@@ -24,7 +24,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/sovere
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls) — *Appends a new turn to the isolated session buffer, capping per-session and total capacity.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
@@ -49,7 +49,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/sovere
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_isolation_zone]] (function: belongs_to) — *Checks for the presence and structure of the isolation zone.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_links]] (function: belongs_to) — *Identifies broken [[Links]], ignoring those inside code blocks.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_orphan_tags]] (function: belongs_to) — *Identifies tags not defined in the taxonomy, ignoring hex colors and code blocks.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_placeholders]] (function: belongs_to) — *Ensures that template placeholders like {{microservice}} are resolved.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_placeholders]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_session_state]] (function: belongs_to) — *Checks for Mission-ID in session states.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_taxonomy]] (function: belongs_to) — *Ensures mandatory and transversal tags are present.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|validate_telemetry]] (function: belongs_to) — *Ensures Roles have the [SCAN] block.*

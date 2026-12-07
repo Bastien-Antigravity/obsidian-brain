@@ -42,10 +42,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/rest/rest_
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_chat_history]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_commands]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_contracts]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_github_user]] (function: belongs_to) — *Returns the configured GitHub user handle or default organization.*
+- [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_github_user]] (function: belongs_to) — *Returns the decrypted configured GitHub user handle or default organization.*
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_incident]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|get_status]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|is_github_configured]] (function: belongs_to) — *Verifies if a valid GitHub personal access token is configured in environment or capability config.*
+- [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|is_github_configured]] (function: belongs_to) — *Verifies if a valid GitHub personal access token is configured and decryptable in memory.*
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|list_incidents]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|msg_cb]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|post_chat_message]] (function: belongs_to)

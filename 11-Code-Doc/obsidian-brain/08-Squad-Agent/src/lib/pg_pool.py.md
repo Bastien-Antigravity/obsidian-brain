@@ -31,7 +31,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/pg_poo
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|HAS_POSTGRES]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|_borrow_conn]] (function: belongs_to) — *Borrows a connection from pg_pool, rolling back cleanly on failure.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|close_pg_pool]] (function: belongs_to) — *Closes all active connections in the pool on shutdown.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|ensure_fleet_error_schema]] (function: belongs_to) — *Ensures Option B schema 'watchdog_agent' and triage tables exist in obsidiandb.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|ensure_fleet_error_schema]] (function: belongs_to) — *Ensures Option B schema 'watchdog_agent' and triage tables exist without requiring superuser DDL if pre-created.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|get_pg_pool]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|list_fleet_incidents]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|query_recent_fleet_errors]] (function: belongs_to)

@@ -35,10 +35,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|PostgresMemoryStore]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|RAGMemoryStore]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|ShortTermMemory]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls) — *Appends a new turn to the isolated session buffer, capping per-session and total capacity.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|retrieve]] (function: calls) — *Retrieves active conversation history strictly for the requested session.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|ensure_fleet_error_schema]] (function: calls) — *Ensures Option B schema 'watchdog_agent' and triage tables exist in obsidiandb.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|retrieve]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|ensure_fleet_error_schema]] (function: calls) — *Ensures Option B schema 'watchdog_agent' and triage tables exist without requiring superuser DDL if pre-created.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|get_pg_pool]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|list_fleet_incidents]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|pg_pool.py]] (imports)

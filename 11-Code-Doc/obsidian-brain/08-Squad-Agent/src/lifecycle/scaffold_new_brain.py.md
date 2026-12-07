@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py`.
 
 > **Essential Process**:
-> Scaffolds a new Bastien-Antigravity ecosystem directory by creating the standard folder structure, mandatory governance files, standalone.yaml symlink, and baking the AI Squad DNA into .agents/skills.
+> Scaffolds a new Bastien-Antigravity ecosystem directory or external domain workspace by orchestrating port allocation, YAML/repo-control seeding, vault/workspace template generation, IDE skill baking, optional Docker satellite launch, and 09-RAG-Engine registration/purge.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -41,12 +41,12 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_scan_root_for_crates]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_seed_workspace_cargo_config]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_seed_workspace_go_work]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_file]] (function: belongs_to) — *Creates a file with parent directory creation, respecting dry-run mode.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_symlink]] (function: belongs_to) — *Creates a symbolic link, respecting dry-run mode.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_file]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_symlink]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|destroy_sandbox_brain]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|generate_sandbox_standalone_yaml]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|get_allocated_ecosystem_ports]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|is_port_in_use]] (function: belongs_to) — *Checks whether a port is currently open and accepting connections.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|is_port_in_use]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|launch_satellite_docker]] (function: belongs_to) — *Launches the newly scaffolded satellite brain squad-agent in Docker.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|main]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|resolve_active_fleet_host]] (function: belongs_to)

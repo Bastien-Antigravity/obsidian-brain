@@ -11,7 +11,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/runner
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: calls) — *Factory to construct and return a singleton RAGFacade instance.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|server.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|start_async_server]] (function: calls) — *Starts the uvicorn server for FastAPI with harmonized logging.*
 

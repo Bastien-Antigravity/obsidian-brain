@@ -12,7 +12,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/server
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|FastMCP]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|register_tool]] (function: calls) — *Programmatically register a tool function without using the decorator.*
+- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|register_tool]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|ALL_TOOLS]] (constant: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|tools.py]] (imports)
 
