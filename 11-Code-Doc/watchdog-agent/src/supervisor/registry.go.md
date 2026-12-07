@@ -19,14 +19,10 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/registry.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/supervisor/supervisor.go.md|FindServiceByName]] (function: calls) — *FindServiceByName retrieves a registered service pointer by name*
-- [[watchdog-agent/src/supervisor/supervisor.go.md|LogInfo]] (function: calls) — *LogInfo writes a formatted message with watchdog prefix to stdout/logger*
+- [[watchdog-agent/src/supervisor/supervisor.go.md|FindServiceByName]] (function: calls)
+- [[watchdog-agent/src/supervisor/supervisor.go.md|LogInfo]] (function: calls)
 - [[watchdog-agent/src/supervisor/supervisor.go.md|supervisor.go]] (same_package)
-<<<<<<< HEAD
 - [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: calls)
-=======
-- [[watchdog-agent/src/supervisor/types.go.md|Service.ResolveAddr]] (method: calls) — *falling back safely to the service's baseline IP and Port.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/supervisor/types.go.md|types.go]] (same_package)
 - [[watchdog-agent/src/utils/lock_windows.go.md|lock_windows.go]] (imports)
 - [[watchdog-agent/src/utils/utils.go.md|FindPythonCmd]] (function: calls) — *FindPythonCmd locates python3 or python command in virtual environment or system fallback*

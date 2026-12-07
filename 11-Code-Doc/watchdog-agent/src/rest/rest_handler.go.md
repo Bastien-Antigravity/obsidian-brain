@@ -20,15 +20,9 @@ Automatically generated mirror for `watchdog-agent/src/rest/rest_handler.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[watchdog-agent/src/core/controller.go.md|controller.go]] (imports)
-<<<<<<< HEAD
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: defines_method)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: defines_method)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: defines_method)
-=======
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: defines_method) — *Handler returns HTTP multiplexer wrapped in CORS*
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: defines_method) — *RegisterRoutes registers the REST routes to the provided mux*
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: defines_method) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handlePauseService]] (method: defines_method)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleRestartAll]] (method: defines_method)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleRestartService]] (method: defines_method)
@@ -50,17 +44,10 @@ Automatically generated mirror for `watchdog-agent/src/rest/rest_handler.go`.
 - [[watchdog-agent/main.go.md|main.go]] (calls)
 - [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (calls)
 - [[watchdog-agent/src/rest/contracts.go.md|contracts.go]] (same_package)
-<<<<<<< HEAD
-- [[watchdog-agent/src/rest/rest_handler.go.md|NewRESTHandler]] (function: belongs_to)
+- [[watchdog-agent/src/rest/rest_handler.go.md|NewRESTHandler]] (function: belongs_to) — *NewRESTHandler creates a new RESTHandler instance*
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: belongs_to)
-=======
-- [[watchdog-agent/src/rest/rest_handler.go.md|NewRESTHandler]] (function: belongs_to) — *NewRESTHandler creates a new RESTHandler instance*
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: belongs_to) — *Handler returns HTTP multiplexer wrapped in CORS*
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: belongs_to) — *RegisterRoutes registers the REST routes to the provided mux*
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: belongs_to) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handlePauseService]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleRestartAll]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleRestartService]] (method: belongs_to)
@@ -68,8 +55,8 @@ Automatically generated mirror for `watchdog-agent/src/rest/rest_handler.go`.
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleStartPostgres]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.handleStatus]] (method: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler.sendJSON]] (method: belongs_to)
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler]] (struct: belongs_to)
-- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler]] (struct: defines_method)
+- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler]] (struct: belongs_to) — *RESTHandler handles HTTP management requests for watchdog*
+- [[watchdog-agent/src/rest/rest_handler.go.md|RESTHandler]] (struct: defines_method) — *RESTHandler handles HTTP management requests for watchdog*
 - [[watchdog-agent/src/rest/rest_handler.go.md|httpControlResponse]] (struct: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler.go.md|httpRestartRequest]] (struct: belongs_to)
 - [[watchdog-agent/src/rest/rest_handler_test.go.md|rest_handler_test.go]] (calls)
