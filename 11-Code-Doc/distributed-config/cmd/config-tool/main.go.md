@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `distributed-config/cmd/config-tool/main.go`.
 
 > **Essential Process**:
-> Fleet administrative utility for RSA-2048 keypair generation and plaintext token encryption into canonical ENC(...) format for configuration files.
+> Fleet administrative utility for RSA-2048 keypair generation (legacy or per-service), plaintext token encryption into canonical ENC(...) format, and X.509 mTLS issuance.
 
 ## 🏗️ Architectural Context
 
@@ -21,7 +21,7 @@ Automatically generated mirror for `distributed-config/cmd/config-tool/main.go`.
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|handleTLSGen]] (function: calls)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|tlsgen.go]] (same_package)
-- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls)
+- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls) — *Returns ENC(base64(ciphertext))*
 - [[distributed-config/src/secret/crypto.go.md|crypto.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
