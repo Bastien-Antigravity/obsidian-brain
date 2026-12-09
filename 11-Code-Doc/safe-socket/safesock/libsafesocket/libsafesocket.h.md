@@ -18,5 +18,5 @@ tags:
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.hpp]] (imports)
 - [[safe-socket/safesock/libsafesocket/libsafesocket.h.md|GO_CGO_EXPORT_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_EXPORT_PROLOGUE_H*
-- [[safe-socket/safesock/libsafesocket/libsafesocket.h.md|GO_CGO_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_PROLOGUE_H*
+- [[safe-socket/safesock/libsafesocket/libsafesocket.h.md|GO_CGO_PROLOGUE_H]] (macro: belongs_to) — *line 1 "cgo-gcc-export-header-prolog"*
 <!-- SYNC:END -->

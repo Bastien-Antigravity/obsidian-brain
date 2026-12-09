@@ -19,6 +19,6 @@ tags:
 - [[distributed-config/cmd/libdistconf/main.go.md|main.go]] (calls)
 - [[distributed-config/distconf/cpp/DistConf.hpp.md|DistConf.hpp]] (imports)
 - [[distributed-config/distconf/libdistconf/libdistconf.h.md|GO_CGO_EXPORT_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_EXPORT_PROLOGUE_H*
-- [[distributed-config/distconf/libdistconf/libdistconf.h.md|GO_CGO_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_PROLOGUE_H*
+- [[distributed-config/distconf/libdistconf/libdistconf.h.md|GO_CGO_PROLOGUE_H]] (macro: belongs_to) — *line 1 "cgo-gcc-export-header-prolog"*
 - [[distributed-config/distconf/libdistconf/libdistconf.h.md|call_config_update_cb]] (function: belongs_to) — *Helper to safely execute a C callback from Go*
 <!-- SYNC:END -->
