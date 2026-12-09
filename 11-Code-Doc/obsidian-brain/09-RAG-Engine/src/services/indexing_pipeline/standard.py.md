@@ -51,9 +51,9 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/in
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|StandardIndexingPipeline]] (class: belongs_to) — *Coordinates the multi-stage indexing process for files.*
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_batch_flusher_loop]] (function: belongs_to) — *Background task that aggregates FileResults and flushes them in batches.*
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_enrich_one]] (function: belongs_to) — *1. Enrich (in parallel, leveraging LLMEnricher's internal semaphore)*
+- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_enrich_one]] (function: belongs_to) — *1. Enrich (in parallel, leveraging LLMEnricher's internal semaphore) BEFORE touching DB*
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_ensure_loop_primitives]] (function: belongs_to) — *Rebinds asyncio Queue and Lock if the pipeline is invoked on a new/different event loop.*
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_flush_batch]] (function: belongs_to) — *Atomically enriches and stores a batch of files.*
+- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_flush_batch]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_get_supported_extensions]] (function: belongs_to) — *Returns set of normalized file extensions (e.g. {'.py', '.md', '.txt'}) supported by pipeline & analyzers.*
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_has_meaningful_codedoc_notes]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_lazy_init_graph_helpers]] (function: belongs_to) — *Lazy loads inventory.json and maps note stems if not already loaded.*

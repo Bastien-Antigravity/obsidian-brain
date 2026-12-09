@@ -4,7 +4,7 @@
 Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py`.
 
 > **Essential Process**:
-> Graph-RAG Query Engine that extends the Hybrid search engine. Retrieves semantic vector search seeds, traverses their 1/2-hop graph neighborhoods, and injects relational context maps directly into RAG results.
+> Graph-RAG Query Engine that extends the Hybrid search engine. Retrieves semantic/lexical hybrid seeds, performs a single batched 1-hop graph neighborhood traversal scoped by brain_id across only the owning schemas, and injects relational context maps into each returned chunk. Boundary failure policy: Fail-Safe graph enrichment (logs WARNING, returns base hybrid results).
 
 ## 🏗️ Architectural Context
 
@@ -24,6 +24,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/qu
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|GraphRAGQueryEngine]] (class: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|_format_subgraph_markdown]] (function: belongs_to) — *Formats nodes and edges list into a highly readable markdown map for the LLM.*
-- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|query]] (function: belongs_to) — *Performs hybrid search and enriches each result with its graph neighborhood.*
+- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|_format_subgraph_markdown]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/graph_rag.py.md|query]] (function: belongs_to) — *Performs hybrid search and enriches results via a single batched graph lookup.*
 <!-- SYNC:END -->

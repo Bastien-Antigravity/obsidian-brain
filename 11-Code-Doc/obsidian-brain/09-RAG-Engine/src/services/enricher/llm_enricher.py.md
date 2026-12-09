@@ -34,15 +34,15 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/en
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_SYSTEM_PROMPT]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_USER_PROMPT_TMPL]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_background_loop]] (function: belongs_to) — *Runs forever, calling enrich_pending() at each tick.*
+- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_background_loop]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_call_llm]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_mock_enrichment]] (function: belongs_to) — *Lightweight template fallback used when the LLM is unavailable or disabled.*
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_process_one]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|_reenrich_chunk]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|enrich]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|enrich]] (function: belongs_to) — *Lightweight template fallback used when the LLM is unavailable or disabled.*
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|enrich_pending]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|load_pending_from_store]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|set_stores]] (function: belongs_to) — *Late-bind stores (called by the facade factory after construction).*
+- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|set_stores]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|start_background_loop]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|stop_background_loop]] (function: belongs_to) — *Cancels the background enrichment loop gracefully.*
 <!-- SYNC:END -->

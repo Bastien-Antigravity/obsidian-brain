@@ -4,7 +4,7 @@
 Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py`.
 
 > **Essential Process**:
-> Hybrid search engine combining semantic (vector) and lexical (keyword) results. Uses Reciprocal Rank Fusion (RRF) to provide balanced and highly relevant search outcomes. Optionally applies a second-stage Cross-Encoder re-ranking for highest precision.
+> Hybrid search engine combining semantic (vector) and lexical (keyword) results. Uses Reciprocal Rank Fusion (RRF) with channel provenance tracking and optional bounded second-stage Cross-Encoder reranking with sigmoid-normalized post-rerank domain boosting. Boundary failure policy: Fail-Safe Cross-Encoder fallback (WARNING/ERROR log, returns RRF order).
 
 ## 🏗️ Architectural Context
 
@@ -36,5 +36,5 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/qu
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|_apply_cross_encoder]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|_apply_rrf]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|_re_rank_sync]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|query]] (function: belongs_to) — *Performs hybrid search and re-ranks results.*
+- [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|query]] (function: belongs_to) — *Performs hybrid search and optional pool-bounded Cross-Encoder reranking.*
 <!-- SYNC:END -->

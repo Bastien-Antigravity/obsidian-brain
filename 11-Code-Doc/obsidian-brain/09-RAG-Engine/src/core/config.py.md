@@ -27,7 +27,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/config
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_dashboard_settings]] (function: belongs_to) — *Resolves web dashboard configuration.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_db_settings]] (function: belongs_to) — *Resolves database connection settings with decrypted credentials, target RAG DB, and mTLS params.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_enrichment_settings]] (function: belongs_to) — *Resolves LLM enrichment configuration with automatic secret decryption.*
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_mcp_settings]] (function: belongs_to) — *Resolves FastMCP network and protocol configuration.*
+- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_mcp_settings]] (function: belongs_to) — *Resolves FastMCP network, authentication, CORS, and protocol configuration.*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_query_engine_settings]] (function: belongs_to) — *Resolves hybrid search, fusion, and reranker settings (config file overrides DB defaults).*
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_rag_setting]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_watch_settings]] (function: belongs_to) — *Resolves filesystem watcher configuration.*

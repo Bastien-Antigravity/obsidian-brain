@@ -12,7 +12,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/an
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/analyzer.py.md|Analyzer]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/analyzer.py.md|analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/capture_bridge.py.md|RAGCaptureBridge]] (class: calls) — *Helper to capture CodeEngine definitions as RAG-compatible chunks.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/capture_bridge.py.md|RAGCaptureBridge]] (class: calls) — *Helper to capture CodeEngine definitions as boundary-accurate RAG chunks.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/capture_bridge.py.md|capture_bridge.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/capture_bridge.py.md|capture_bridge.py]] (same_package)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/cpp_parser.py.md|CppParser]] (class: calls)

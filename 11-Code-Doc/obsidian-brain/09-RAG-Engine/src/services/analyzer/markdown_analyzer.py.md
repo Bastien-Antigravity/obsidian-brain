@@ -4,7 +4,7 @@
 Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py`.
 
 > **Essential Process**:
-> Markdown-specific analyzer for the RAG system. Splits markdown files into logical chunks based on hierarchical headers.
+> Markdown-specific analyzer for the RAG system. Splits Markdown documents into fence-aware hierarchical header sections and enforces a configurable token budget with line overlap so chunks fit cleanly within embedding and Cross-Encoder reranker limits while preserving exact start_line and end_line spans. Boundary failure policy: Fail-Safe YAML frontmatter parse (DEBUG log on malformed YAML).
 
 ## 🏗️ Architectural Context
 
@@ -20,7 +20,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/an
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: belongs_to) — *Hierarchical header-based chunker for Markdown.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: belongs_to) — *Fence-aware, token-bounded hierarchical header chunker for Markdown.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|analyze]] (function: belongs_to) — *Analyzes markdown files and splits them into logical chunks by headers.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|analyze]] (function: belongs_to) — *Analyzes Markdown files into fence-aware, token-bounded header chunks.*
 <!-- SYNC:END -->
