@@ -20,15 +20,15 @@ Automatically generated mirror for `web-interface/src/router/router_test.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: calls) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls) — *RegisterExtended registers a microservice with full extended metadata fields.*
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
-- [[web-interface/src/router/dynamic.go.md|BuildServiceRegistry]] (function: calls) — *Adheres strictly to the principle that microservices own and return their own information.*
-- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls) — *GetMFERegistry returns the active MFE registry instance, if set.*
-- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: calls) — *RegisterDynamicRoutes binds all API, Stock query, and OpenMFE dynamic routes.*
-- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
-- [[web-interface/src/router/dynamic.go.md|dockerProbeCandidates]] (function: calls) — *it prefers the sibling container DNS name and host.docker.internal so container loopback is avoided.*
+- [[web-interface/src/router/dynamic.go.md|BuildServiceRegistry]] (function: calls)
+- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls)
+- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: calls)
+- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls)
+- [[web-interface/src/router/dynamic.go.md|dockerProbeCandidates]] (function: calls)
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|findRepoPath]] (function: calls) — *workspace and any mounted multi-brain extra workspace directories.*
+- [[web-interface/src/router/dynamic.go.md|findRepoPath]] (function: calls)
 - [[web-interface/src/router/router_test.go.md|testLogger.Close]] (method: defines_method)
 - [[web-interface/src/router/router_test.go.md|testLogger.Critical]] (method: defines_method)
 - [[web-interface/src/router/router_test.go.md|testLogger.Debug]] (method: defines_method)

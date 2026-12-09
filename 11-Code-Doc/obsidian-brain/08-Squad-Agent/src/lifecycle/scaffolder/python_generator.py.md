@@ -21,7 +21,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|create_file]] (function: calls) — *Creates a file with parent directory creation, respecting dry-run mode.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|generate_openmfe_component_js]] (function: calls) — *Generates a standardized BastienMFEElement Web Component with dynamic Exchange Contract tabs.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|generate_openmfe_component_js]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (calls)

@@ -20,13 +20,13 @@ Automatically generated mirror for `web-interface/src/mfe/registry_test.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: calls) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
-- [[web-interface/src/mfe/registry.go.md|Registry.EnsureFoundationalServices]] (method: calls) — *have complete self-describing manifests loaded into the registry using dynamic parameters from appConfig.*
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
-- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: calls) — *6. RegisteredAt timestamp*
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls) — *RegisterExtended registers a microservice with full extended metadata fields.*
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: calls) — *RegisterHandlers binds the MFE endpoints to the HTTP ServeMux.*
-- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: calls) — *(such as local.web_interface.public_url) so MFE script URLs served from that host are permitted.*
-- [[web-interface/src/mfe/registry.go.md|isValidScriptURL]] (function: calls) — *isValidScriptURL validates MFE script bundle URLs against XSS/SSRF, metadata endpoints, and localhost invariants.*
+- [[web-interface/src/mfe/registry.go.md|Registry.EnsureFoundationalServices]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|isValidScriptURL]] (function: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (same_package)
 - [[web-interface/src/mfe/registry_test.go.md|mockLogger.Close]] (method: defines_method)
 - [[web-interface/src/mfe/registry_test.go.md|mockLogger.Critical]] (method: defines_method)
