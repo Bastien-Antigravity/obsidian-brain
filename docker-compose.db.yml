@@ -1,16 +1,16 @@
-version: '3.8'
-
+# NOTE: Canonical TimescaleDB + pgvector deployment lives in `docker-deployment/` (`./fleet.sh local --infra docker` / `./fleet.sh docker`).
+# This standalone DB file uses the canonical timescale/timescaledb-ha:pg16 image with zero hardcoded credentials.
 services:
-  postgres:
-    image: pgvector/pgvector:pg16
+  timescaledb:
+    image: timescale/timescaledb-ha:pg16
     container_name: obsidiandb
     restart: unless-stopped
     environment:
-      POSTGRES_USER: ${RAG_DBUSER:-dbuser}
-      POSTGRES_PASSWORD: ${RAG_DBPASSWORD:-dbuser}
-      POSTGRES_DB: ${RAG_DBNAME:-obsidiandb}
+      POSTGRES_USER: ${TS_USER:?TS_USER must be set}
+      POSTGRES_PASSWORD: ${TS_PASSWORD:?TS_PASSWORD must be set}
+      POSTGRES_DB: ${TS_DBNAME:-obsidiandb}
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - pgdata:/var/lib/postgresql/data
 

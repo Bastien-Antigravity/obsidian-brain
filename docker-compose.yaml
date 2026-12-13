@@ -1,3 +1,5 @@
+# NOTE: Canonical fleet orchestration lives in `docker-deployment/` (`./fleet.sh docker` / `./fleet.sh local`).
+# This standalone compose file is aligned with docker-deployment SSoT ports and network names.
 services:
   rag-engine:
     build:
@@ -8,13 +10,14 @@ services:
     restart: unless-stopped
     ports:
       - "${RG_MCP_PORT:-8090}:8090"
-      - "${RG_PORT:-8080}:8080"
+      - "${RG_GRPC_PORT:-8091}:8091"
+      - "${RG_REST_PORT:-8093}:8093"
       - "${DASHBOARD_PORT:-8082}:8082"
     volumes:
       # Mount this folder as the obsidian-brain workspace inside the RAG container
       - .:/app/obsidian-brain
     networks:
-      - teleremote-network
+      - bastien-fleet-net
     labels: [ com.centurylinklabs.watchtower.enable=true ]
 
   squad-agent:
@@ -25,18 +28,18 @@ services:
     container_name: squad-agent
     restart: unless-stopped
     ports:
-      - "${SA_PORT:-8085}:8085"
-      - "${SA_GRPC_PORT:-8087}:8087"
+      - "${SA_REST_PORT:-8085}:8085"
+      - "${SA_MCP_PORT:-8087}:8087"
     volumes:
       # Mount this folder to allow Squad Agent to read/write outputs in the workspace
       - .:/app/obsidian-brain
     depends_on:
       - rag-engine
     networks:
-      - teleremote-network
+      - bastien-fleet-net
     labels: [ com.centurylinklabs.watchtower.enable=true ]
 
 networks:
-  teleremote-network:
-    name: teleremote-network
+  bastien-fleet-net:
+    name: bastien-fleet-net
     external: true
