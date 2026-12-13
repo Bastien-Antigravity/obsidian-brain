@@ -23,7 +23,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_single_file_bloat]] (function: calls) — *Audits a single source file for mechanical and cognitive over-engineering.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_single_file_bloat]] (function: calls) — *Audits a single non-test source file for mechanical and cognitive over-engineering.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|debloat_audit.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|debloat_audit.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/lib/improved_transformer.py.md|CodeTransformer]] (class: calls)
@@ -62,7 +62,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_imports]] (function: belongs_to) — *Audits a Python source file for Bastien Granular Functional Imports and camelCase aliasing.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_python_manifest]] (function: belongs_to) — *Audits pyproject.toml and requirements*.txt manifests for local filesystem dependency paths.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_staged]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|fix_go_mod]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|fix_go_mod]] (function: belongs_to) — *Safely strips local filesystem replace directives from go.mod.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|format_report]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|load_canonical_ports_from_ssot]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|main]] (function: belongs_to)
