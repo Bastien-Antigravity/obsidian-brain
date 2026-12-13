@@ -21,7 +21,7 @@ Automatically generated mirror for `safe-socket/src/protocols/hello_protocol.go`
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
-- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: defines_method) — *It also reconstructs a partial HelloMsg for identity verification.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: defines_method) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Encapsulate]] (method: defines_method) — *Encapsulate wraps the user payload into a PacketEnvelope.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Initiate]] (method: defines_method) — *Initiate executes the handshake sequence or protocol logic (Client).*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.WaitInitiation]] (method: defines_method) — *WaitInitiation waits for a HelloMsg from the client and unmarshals it.*
@@ -50,7 +50,7 @@ Automatically generated mirror for `safe-socket/src/protocols/hello_protocol.go`
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (calls)
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (imports)
-- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: belongs_to) — *It also reconstructs a partial HelloMsg for identity verification.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: belongs_to) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Encapsulate]] (method: belongs_to) — *Encapsulate wraps the user payload into a PacketEnvelope.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Initiate]] (method: belongs_to) — *Initiate executes the handshake sequence or protocol logic (Client).*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.WaitInitiation]] (method: belongs_to) — *WaitInitiation waits for a HelloMsg from the client and unmarshals it.*

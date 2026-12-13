@@ -15,6 +15,9 @@ Mission-ID: MISSION-AUTONOMOUS-001
 Trace-ID: TRACE-AUTONOMOUS-001
 Status: Active / Ready
 
+## Latest Changes (2026-12-13)
+- **SafeSocket RC External Documentation & BDD Factual Alignment**: Audited and updated all 10 `safe-socket` BDD specs (`02-Business-BDD/02-Behavior-Specs/safe-socket/FEAT-000`..`FEAT-009`), `02-Business-BDD/01-Domain-Glossary/00-Glossary.md`, `03-Tech-Stack/02-Project-Architecture/ADRs/{ADR-001,ADR-003}`, `08-Networking-Protocols.md`, `05-Microservice-Map.md`, `03-Tech-Stack/03-Project-Coding/{Core-Libraries-and-Toolbox,06-Interface-Contracts}.md`, `06-Microservices/Safe-Socket-Hub.md`, and `11-Code-Doc/{safe-socket,sandbox-testing}/` mirrors. Removed pre-existing inaccuracies (false ping/pong heartbeats, false `SocketServer.MaxConnections`, false `sync.Pool` claim, false SHM file unlink on `Close()`, false warning log on generic identity fallback, non-existent `ForceClose()`) and synchronized all Release Candidate invariants (`SocketClient` 4-state machine, `Peek(4)` lossless header + fail-closed body reads, `smallWriteBuf [512]byte` zero-alloc write path, fail-closed `auto` TLS policy, `PeerVerification`, `ResolveRuntimeConfig`, SHM `0600` + `StatusConnecting` + `OffsetSessionGen`, ordered RUDP + `ErrDeliveryFailed`, lazy barrier-flushed WireTap telemetry, and C ABI v1).
+
 ## Latest Changes (2026-08-05)
 - **ChromaDB Purge**: Completely purged all obsolete ChromaDB references, `.chroma_db` directory, `chromadb` pip requirement, gitignore rules, BDD specs, and documentation across the codebase.
 - **Standards Alignment**: Standardized all RAG vector store references on PostgreSQL + pgvector.

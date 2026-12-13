@@ -29,7 +29,7 @@ Automatically generated mirror for `safe-socket/cmd/test/probe_resilience_test.g
 - [[safe-socket/safe_socket.go.md|CreateServerWithConfig]] (function: calls) — *CreateServerWithConfig creates a role-segregated ServerSocket with explicit configuration.*
 - [[safe-socket/safe_socket.go.md|CreateWithConfig]] (function: calls) — *Use this to set Deadlines or other advanced config options.*
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (imports)
-- [[safe-socket/src/facade/socket_server.go.md|SocketServer.GetAddr]] (method: calls) — *GetAddr returns the listener's network address, if the server is listening.*
+- [[safe-socket/src/facade/socket_server.go.md|SocketServer.GetAddr]] (method: calls)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

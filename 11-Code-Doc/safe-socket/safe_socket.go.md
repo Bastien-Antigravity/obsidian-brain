@@ -19,7 +19,7 @@ Automatically generated mirror for `safe-socket/safe_socket.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: calls) — *GetLastIdentity returns the sender identity of the last decapsulated packet in a thread-safe manner.*
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
@@ -51,14 +51,14 @@ Automatically generated mirror for `safe-socket/safe_socket.go`.
 - [[safe-socket/safe_socket.go.md|ResolveHybridTimeouts]] (function: belongs_to) — *ResolveHybridTimeouts returns the canonical (Deadline, HeartbeatInterval) pair for a transport & mode.*
 - [[safe-socket/safe_socket.go.md|SetTelemetryEnabled]] (function: belongs_to) — *SetTelemetryEnabled atomically enables or disables real-time connection tracking across safe-socket.*
 - [[safe-socket/safe_socket.go.md|SetTelemetryHook]] (function: belongs_to) — *SetTelemetryHook atomically registers or clears the non-blocking telemetry callback.*
-- [[safe-socket/safe_socket.go.md|TelemetryEventAccept]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TelemetryEventAccept]] (constant: belongs_to) — *3. Try peeling Heartbeat wrapper*
 - [[safe-socket/safe_socket.go.md|TelemetryEventConnect]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventDisconnect]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventRead]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventWrite]] (constant: belongs_to)
-- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to) — *Explicitly export Transport/Protocol constants via variables or just let users import interfaces?*
-- [[safe-socket/safe_socket.go.md|TransportSHM]] (constant: belongs_to) — *but aliasing commonly used ones is nicer.*
-- [[safe-socket/safe_socket.go.md|TransportUDP]] (constant: belongs_to) — *For a simple lib, letting them import "https://github.com/Bastien-Antigravity/safe-socket/src/interfaces" is okay,*
+- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TransportSHM]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TransportUDP]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|WrapConnectionWithTelemetry]] (function: belongs_to) — *or wraps it with TelemetryConnection if telemetry is enabled.*
 - [[safe-socket/src/cgo_bridge/socket.go.md|socket.go]] (imports)
 <!-- SYNC:END -->

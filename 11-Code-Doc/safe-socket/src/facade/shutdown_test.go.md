@@ -29,7 +29,7 @@ Automatically generated mirror for `safe-socket/src/facade/shutdown_test.go`.
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (same_package)
 - [[safe-socket/src/facade/socket_server.go.md|NewSocketServer]] (function: calls) — *NewSocketServer creates a new instance of SocketServer.*
-- [[safe-socket/src/facade/socket_server.go.md|SocketServer.GetAddr]] (method: calls) — *GetAddr returns the listener's network address, if the server is listening.*
+- [[safe-socket/src/facade/socket_server.go.md|SocketServer.GetAddr]] (method: calls)
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (same_package)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)

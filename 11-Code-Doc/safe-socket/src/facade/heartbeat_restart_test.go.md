@@ -23,7 +23,7 @@ Automatically generated mirror for `safe-socket/src/facade/heartbeat_restart_tes
 - [[safe-socket/src/facade/heartbeat_connection.go.md|heartbeat_connection.go]] (same_package)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Close]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: calls)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.SetIdleTimeout]] (method: calls) — *SetIdleTimeout updates the internal idle timeout and refreshes the current deadline.*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.SetIdleTimeout]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|NewFramedTCPSocket]] (function: calls)
 - [[safe-socket/src/transports/shm_client.go.md|shm_client.go]] (imports)

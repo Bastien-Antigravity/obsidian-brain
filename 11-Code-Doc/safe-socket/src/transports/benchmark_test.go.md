@@ -21,21 +21,16 @@ Automatically generated mirror for `safe-socket/src/transports/benchmark_test.go
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls)
-<<<<<<< HEAD
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls) — *Check Buffer Size BEFORE consuming header*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls)
-=======
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: calls) — *HEARTBEAT UPDATE: Automatically skips frames with length 0.*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls) — *can never desynchronize the stream.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|NewFramedTCPSocket]] (function: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
-- [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: calls) — *If the file is smaller than TotalSize, it is grown.*
+- [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: calls)
 - [[safe-socket/src/transports/shm_client.go.md|shm_client.go]] (same_package)
-- [[safe-socket/src/transports/shm_server.go.md|ListenShm]] (function: calls) — *ListenShm creates (or opens) the SHM file and prepares it for a client connection.*
+- [[safe-socket/src/transports/shm_server.go.md|ListenShm]] (function: calls) — *ListenShm creates (or opens) the SHM file with default 0600 permissions and prepares it for a client.*
 - [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (same_package)
-- [[safe-socket/src/transports/udp_server.go.md|UdpListener.Accept]] (method: calls) — *Accept waits for the next new remote UDP peer session and returns its demultiplexed socket.*
+- [[safe-socket/src/transports/udp_server.go.md|UdpListener.Accept]] (method: calls)
 - [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

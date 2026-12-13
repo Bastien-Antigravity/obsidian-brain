@@ -24,8 +24,8 @@ Automatically generated mirror for `safe-socket/src/interfaces/profile.go`.
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/src/interfaces/profile.go.md|ProtocolHello]] (constant: belongs_to)
 - [[safe-socket/src/interfaces/profile.go.md|ProtocolNone]] (constant: belongs_to)
-- [[safe-socket/src/interfaces/profile.go.md|ProtocolType]] (struct: belongs_to) — *ProtocolType defines the application-level handshake or startup protocol.*
-- [[safe-socket/src/interfaces/profile.go.md|SocketProfile]] (interface: belongs_to) — *SocketProfile defines the behavior for a connection strategy.*
+- [[safe-socket/src/interfaces/profile.go.md|ProtocolType]] (struct: belongs_to)
+- [[safe-socket/src/interfaces/profile.go.md|SocketProfile]] (interface: belongs_to)
 - [[safe-socket/src/interfaces/profile.go.md|TransportFramedTCP]] (constant: belongs_to)
 - [[safe-socket/src/interfaces/profile.go.md|TransportShm]] (constant: belongs_to)
 - [[safe-socket/src/interfaces/profile.go.md|TransportTLS]] (constant: belongs_to)

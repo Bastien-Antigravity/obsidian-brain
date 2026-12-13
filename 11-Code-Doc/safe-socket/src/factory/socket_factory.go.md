@@ -21,7 +21,7 @@ Automatically generated mirror for `safe-socket/src/factory/socket_factory.go`.
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/facade/socket_client.go.md|NewSocketClient]] (function: calls)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: calls)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls) — *Backoff and reconnection orchestration are delegated to higher layers (e.g. conn_manager).*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/facade/socket_server.go.md|NewSocketServer]] (function: calls) — *NewSocketServer creates a new instance of SocketServer.*
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)

@@ -20,7 +20,7 @@ Automatically generated mirror for `safe-socket/src/transports/shm_client.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls) — *Check Buffer Size BEFORE consuming header*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
 - [[safe-socket/src/transports/shm_connection.go.md|NewShmTransport]] (function: calls)
 - [[safe-socket/src/transports/shm_connection.go.md|shm_connection.go]] (same_package)
@@ -32,5 +32,5 @@ Automatically generated mirror for `safe-socket/src/transports/shm_client.go`.
 - [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (imports)
 - [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (calls)
 - [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (same_package)
-- [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: belongs_to) — *If the file is smaller than TotalSize, it is grown.*
+- [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: belongs_to)
 <!-- SYNC:END -->

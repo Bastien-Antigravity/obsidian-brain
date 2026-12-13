@@ -24,13 +24,13 @@ Automatically generated mirror for `safe-socket/src/transports/shm_connection.go
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Close]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.LocalAddr]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: defines_method)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: defines_method)
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: defines_method) — *HEARTBEAT AUDIT FIX: Check if peer is active even without data*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.RemoteAddr]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetIdleTimeout]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetWriteDeadline]] (method: defines_method)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: defines_method)
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: defines_method) — *1. Write Header (4 bytes, BigEndian)*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFrame]] (method: defines_method)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFromRing]] (method: defines_method)
@@ -67,13 +67,13 @@ Automatically generated mirror for `safe-socket/src/transports/shm_connection.go
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Close]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.LocalAddr]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.ReadMessage]] (method: belongs_to)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: belongs_to)
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Read]] (method: belongs_to) — *HEARTBEAT AUDIT FIX: Check if peer is active even without data*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.RemoteAddr]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetIdleTimeout]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.SetWriteDeadline]] (method: belongs_to)
-- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: belongs_to)
+- [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.Write]] (method: belongs_to) — *1. Write Header (4 bytes, BigEndian)*
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFrame]] (method: belongs_to)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.readFromRing]] (method: belongs_to)

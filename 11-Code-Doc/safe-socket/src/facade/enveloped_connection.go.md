@@ -20,11 +20,11 @@ Automatically generated mirror for `safe-socket/src/facade/enveloped_connection.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.Close]] (method: defines_method)
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: defines_method) — *GetLastIdentity returns the sender identity of the last decapsulated packet in a thread-safe manner.*
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.LocalAddr]] (method: defines_method) — *LocalAddr returns the local network address.*
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.ReadMessage]] (method: defines_method) — *ReadMessage implementation for Enveloped Connection*
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: defines_method)
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.LocalAddr]] (method: defines_method)
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.ReadMessage]] (method: defines_method)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.Read]] (method: defines_method)
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.RemoteAddr]] (method: defines_method) — *RemoteAddr returns the remote network address.*
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.RemoteAddr]] (method: defines_method)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetDeadline]] (method: defines_method)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetIdleTimeout]] (method: defines_method)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetReadDeadline]] (method: defines_method)
@@ -32,7 +32,7 @@ Automatically generated mirror for `safe-socket/src/facade/enveloped_connection.
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.Write]] (method: defines_method)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
-- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: calls) — *It also reconstructs a partial HelloMsg for identity verification.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: calls) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Encapsulate]] (method: calls) — *Encapsulate wraps the user payload into a PacketEnvelope.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|NewHelloProtocol]] (function: calls)
 - [[safe-socket/src/protocols/hello_protocol.go.md|hello_protocol.go]] (imports)
@@ -41,11 +41,11 @@ Automatically generated mirror for `safe-socket/src/facade/enveloped_connection.
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (calls)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.Close]] (method: belongs_to)
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: belongs_to) — *GetLastIdentity returns the sender identity of the last decapsulated packet in a thread-safe manner.*
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.LocalAddr]] (method: belongs_to) — *LocalAddr returns the local network address.*
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.ReadMessage]] (method: belongs_to) — *ReadMessage implementation for Enveloped Connection*
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.GetLastIdentity]] (method: belongs_to)
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.LocalAddr]] (method: belongs_to)
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.ReadMessage]] (method: belongs_to)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.Read]] (method: belongs_to)
-- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.RemoteAddr]] (method: belongs_to) — *RemoteAddr returns the remote network address.*
+- [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.RemoteAddr]] (method: belongs_to)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetDeadline]] (method: belongs_to)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetIdleTimeout]] (method: belongs_to)
 - [[safe-socket/src/facade/enveloped_connection.go.md|EnvelopedConnection.SetReadDeadline]] (method: belongs_to)

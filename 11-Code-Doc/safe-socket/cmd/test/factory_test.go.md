@@ -30,10 +30,10 @@ Automatically generated mirror for `safe-socket/cmd/test/factory_test.go`.
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (imports)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Accept]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|SocketClient.Listen]] (method: calls)
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls) — *Backoff and reconnection orchestration are delegated to higher layers (e.g. conn_manager).*
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Read]] (method: calls) — *Read reads from the transport into the provided buffer (io.Reader compliance).*
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Receive]] (method: calls) — *It returns the data read and any error encountered.*
-- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Send]] (method: calls) — *Send writes the raw data to the transport.*
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Open]] (method: calls)
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Read]] (method: calls)
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Receive]] (method: calls)
+- [[safe-socket/src/facade/socket_client.go.md|SocketClient.Send]] (method: calls)
 - [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
