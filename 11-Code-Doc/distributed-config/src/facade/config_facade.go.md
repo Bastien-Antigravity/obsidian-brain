@@ -20,7 +20,7 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: calls)
-- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: calls) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
+- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: calls)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: calls)
 - [[distributed-config/src/facade/config_facade.go.md|Config.ApplyFileOverride]] (method: defines_method)

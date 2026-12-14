@@ -20,8 +20,8 @@ Automatically generated mirror for `distributed-config/src/strategies/standalone
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: calls)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: calls) — *Service & Multi-Brain Identity (empty until configured via YAML, ENV, or CLI; zero silent fallback)*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/loader/env_loader.go.md|LoadCommonFromEnv]] (function: calls)
 - [[distributed-config/src/loader/loader.go.md|LoadConfigFromFile]] (function: calls) — *Fails fast if the file does not exist (never creates static fallback YAML files).*

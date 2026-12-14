@@ -19,7 +19,7 @@ Automatically generated mirror for `distributed-config/src/network/client.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: calls) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
+- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: calls)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/network/backoff.go.md|Backoff.GetDelay]] (method: calls) — *GetDelay calculates the delay for the current attempt.*
 - [[distributed-config/src/network/backoff.go.md|NewBackoff]] (function: calls) — *NewBackoff creates a new backoff strategy using parameters from the config*

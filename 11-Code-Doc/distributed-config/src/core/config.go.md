@@ -21,18 +21,18 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: defines_method) — *GetVersion returns the last applied configuration revision.*
 - [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: defines_method) — *Service & Multi-Brain Identity (empty until configured via YAML, ENV, or CLI; zero silent fallback)*
 - [[distributed-config/src/core/config.go.md|Config.Set]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: defines_method) — *Get returns a value from a specified section and key lock-free.*
+- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: defines_method) — *commonField returns the static CommonConfig field corresponding to a "common" section key.*
 - [[distributed-config/src/core/config.go.md|Config.getAddr]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.getCapabilityField]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.getListenHostField]] (method: defines_method)
@@ -42,28 +42,28 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 - [[distributed-config/src/utils/logger.go.md|logger.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[distributed-config/src/core/config.go.md|CommonConfig]] (struct: belongs_to) — *CommonConfig holds static node and transport identity parameters.*
+- [[distributed-config/src/core/config.go.md|CommonConfig]] (struct: belongs_to) — *CommonConfig holds static node, tenant, resilience, security, and observability parameters shared across the ecosystem.*
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: belongs_to) — *GetVersion returns the last applied configuration revision.*
 - [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.ResolveCapability]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: belongs_to) — *Service & Multi-Brain Identity (empty until configured via YAML, ENV, or CLI; zero silent fallback)*
 - [[distributed-config/src/core/config.go.md|Config.Set]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.ShareConfig]] (method: belongs_to) — *Get returns a value from a specified section and key lock-free.*
+- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: belongs_to) — *commonField returns the static CommonConfig field corresponding to a "common" section key.*
 - [[distributed-config/src/core/config.go.md|Config.getAddr]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getCapabilityField]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getListenHostField]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getStaticCapabilityField]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config]] (struct: belongs_to) — *CommonConfig holds static node and transport identity parameters.*
-- [[distributed-config/src/core/config.go.md|Config]] (struct: defines_method) — *CommonConfig holds static node and transport identity parameters.*
-- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
+- [[distributed-config/src/core/config.go.md|Config]] (struct: belongs_to) — *CommonConfig holds static node, tenant, resilience, security, and observability parameters shared across the ecosystem.*
+- [[distributed-config/src/core/config.go.md|Config]] (struct: defines_method) — *CommonConfig holds static node, tenant, resilience, security, and observability parameters shared across the ecosystem.*
+- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to)
 - [[distributed-config/src/core/config.go.md|isWildcardBindIP]] (function: belongs_to)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (calls)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (same_package)

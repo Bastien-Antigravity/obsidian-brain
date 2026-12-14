@@ -20,7 +20,7 @@ Automatically generated mirror for `distributed-config/src/loader/loader.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
-- [[distributed-config/src/core/merger.go.md|DeepMerge]] (function: calls) — *Entries in source override entries in target.*
+- [[distributed-config/src/core/merger.go.md|DeepMerge]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/facade/config_facade.go.md|config_facade.go]] (calls)

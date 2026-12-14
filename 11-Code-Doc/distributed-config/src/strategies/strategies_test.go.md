@@ -20,16 +20,16 @@ Automatically generated mirror for `distributed-config/src/strategies/strategies
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: calls)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls)
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls)
-- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: calls) — *commonField returns the static CommonConfig field corresponding to a "common" section key.*
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: calls)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
 - [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client, connects to config-server, and starts its single reader loop.*
 - [[distributed-config/src/schemas/config.pb.go.md|config.pb.go]] (imports)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Close]] (method: calls)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls)
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls)
