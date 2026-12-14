@@ -29,7 +29,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: calls) — *Resolves the REST Management address for a capability.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability_by_handle]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.on_live_conf_update]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)

@@ -25,7 +25,7 @@ Automatically generated mirror for `web-interface/src/middleware/middleware.go`.
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)
 - [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
 - [[web-interface/src/middleware/middleware.go.md|AuthMiddleware]] (function: belongs_to) — *AuthMiddleware Authentication*
-- [[web-interface/src/middleware/middleware.go.md|CSRFMiddleware]] (function: belongs_to) — *CSRFMiddleware Protection*
+- [[web-interface/src/middleware/middleware.go.md|CSRFMiddleware]] (function: belongs_to) — *checks whenever requests arrive over HTTPS or behind an HTTPS reverse proxy.*
 - [[web-interface/src/middleware/middleware.go.md|CorsMiddleware]] (function: belongs_to) — *CorsMiddleware allows cross-origin requests*
 - [[web-interface/src/middleware/middleware.go.md|LoggerMiddleware]] (function: belongs_to) — *LoggerMiddleware console output*
 <!-- SYNC:END -->

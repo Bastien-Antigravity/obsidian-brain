@@ -19,7 +19,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/config/DistConf.hpp.md|DistConfig.GetLastError]] (method: calls) — *Get the last error from the underlying engine*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/config/DistConf.hpp.md|DistConfig.GetLastError]] (method: calls)
 - [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (same_package)
 - [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|truncate]] (function: calls) — *Helper to truncate strings to a maximum length.*
 

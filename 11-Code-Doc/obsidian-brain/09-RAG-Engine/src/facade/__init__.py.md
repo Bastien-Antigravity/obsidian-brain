@@ -28,7 +28,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/__in
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|CodeEngineAnalyzerBridge]] (class: calls) — *Bridge analyzer that uses CodeEngine's AST-based parsers for structural chunking.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: calls) — *Hierarchical header-based chunker for Markdown.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: calls) — *Fence-aware, token-bounded hierarchical header chunker for Markdown.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|markdown_analyzer.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/text_analyzer.py.md|TextAnalyzer]] (class: calls) — *Handles chunking for generic text and configuration files.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/text_analyzer.py.md|text_analyzer.py]] (imports)

@@ -36,7 +36,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/engine
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|run_guided_setup]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/link_healer.py.md|audit_ecosystem_links]] (function: calls) — *Audit all standalone.yaml and inventory.json links across the workspace.*
+- [[docker-deployment/scripts/fleet_guard/link_healer.py.md|audit_ecosystem_links]] (function: calls) — *Audit all standalone.yaml, inventory.json, and init-db SQL links across the workspace.*
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|heal_all_ecosystem_links]] (function: calls) — *Repair all standalone.yaml and inventory.json links across the workspace.*
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (same_package)
@@ -44,7 +44,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/engine
 - [[docker-deployment/scripts/fleet_guard/models.py.md|PreflightOptions]] (class: calls)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: calls) — *Audits all sensitive and required ecosystem parameters.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: calls)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (same_package)
 

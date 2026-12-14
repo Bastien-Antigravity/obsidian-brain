@@ -22,7 +22,7 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler_test.go`.
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls) — *Handler returns the REST API handler with route registration and CORS wrapping.*
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: calls)
 - [[notif-server/src/rest/rest_handler.go.md|rest_handler.go]] (same_package)
 - [[notif-server/src/rest/rest_handler_test.go.md|mockNotifControl.AddProvider]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler_test.go.md|mockNotifControl.GetAlertingConfig]] (method: defines_method)

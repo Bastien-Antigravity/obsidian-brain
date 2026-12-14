@@ -20,7 +20,7 @@ Automatically generated mirror for `distributed-config/src/network/proto_handler
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: calls)
-- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.SetVersion]] (method: calls) — *Service & Multi-Brain Identity (empty until configured via YAML, ENV, or CLI; zero silent fallback)*
 - [[distributed-config/src/core/config.go.md|Config.Set]] (method: calls)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/network/proto_handler.go.md|ConfigProtoHandler.GetLastSeenVersion]] (method: defines_method)

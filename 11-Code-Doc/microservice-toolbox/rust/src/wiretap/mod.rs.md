@@ -25,7 +25,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: calls) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_value]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Semantic helper to match Go LoadConfigWithLogger().*

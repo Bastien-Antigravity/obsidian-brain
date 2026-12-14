@@ -47,13 +47,13 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/facade/rag_
 - [[obsidian-brain/09-RAG-Engine/src/models/request.py.md|MQueryRequest]] (class: calls) — *Encapsulates search parameters.*
 - [[obsidian-brain/09-RAG-Engine/src/models/request.py.md|request.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/models/result.py.md|result.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: calls) — *Hierarchical header-based chunker for Markdown.*
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|analyze]] (function: calls) — *Analyzes markdown files and splits them into logical chunks by headers.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|MarkdownAnalyzer]] (class: calls) — *Fence-aware, token-bounded hierarchical header chunker for Markdown.*
+- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|analyze]] (function: calls) — *Analyzes Markdown files into fence-aware, token-bounded header chunks.*
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|markdown_analyzer.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|set]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|load_pending_from_store]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|set_stores]] (function: calls) — *Late-bind stores (called by the facade factory after construction).*
+- [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|set_stores]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_batch_flusher_loop]] (function: calls) — *Background task that aggregates FileResults and flushes them in batches.*
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|_load_inventory_and_map_notes]] (function: calls) — *Loads inventory.json and builds a mapping of note stem names to file paths.*
 - [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|ensure_batcher]] (function: calls) — *Starts the batch flusher loop if not already running, tracking active concurrent callers.*

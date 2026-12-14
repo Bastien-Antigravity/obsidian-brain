@@ -22,24 +22,19 @@ Automatically generated mirror for `notif-server/cmd/notif-server/main.go`.
 - [[notif-server/src/core/controller.go.md|NewController]] (function: calls) — *NewController creates a new Controller instance.*
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
-- [[notif-server/src/core/notifier.go.md|Notifier.SetOnUpdate]] (method: calls) — *SetOnUpdate safely registers a callback invoked whenever alerting configuration reloads.*
+- [[notif-server/src/core/notifier.go.md|Notifier.SetOnUpdate]] (method: calls)
 - [[notif-server/src/rest/contracts.go.md|BuildExchangeContracts]] (function: calls) — *BuildExchangeContracts constructs the exhaustive contract catalog from notif-server sources.*
 - [[notif-server/src/rest/mfe.js.md|mfe.js]] (imports)
 - [[notif-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: calls) — *NewRESTHandler creates a new RESTHandler instance.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: calls) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: calls) — *StartServer starts an HTTP server for the REST API on the specified address.*
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: calls)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: calls)
 - [[notif-server/src/sanitizer/sanitizer.go.md|RedactSecrets]] (function: calls) — *from error strings and telemetry messages.*
 - [[notif-server/src/sanitizer/sanitizer.go.md|sanitizer.go]] (imports)
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
-<<<<<<< HEAD
 - [[notif-server/src/server/server.go.md|Server.Start]] (method: calls)
 - [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls)
-=======
-- [[notif-server/src/server/server.go.md|Server.Start]] (method: calls) — *Start listens for incoming TCP and gRPC connections.*
-- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls) — *waiting for active client handlers to exit.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/server/server.go.md|server.go]] (imports)
-- [[notif-server/src/telegram/manager.go.md|SetupTelegram]] (function: calls) — *SetupTelegram initializes the Tele-Remote client, binds dynamic updates, and registers with Lifecycle Manager.*
+- [[notif-server/src/telegram/manager.go.md|SetupTelegram]] (function: calls)
 - [[notif-server/src/telegram/manager_test.go.md|manager_test.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

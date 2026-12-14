@@ -13,7 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: calls) — *SetLevel sets the current log level.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
 - [[flexible-logger/src/serializers/capn_serializer.go.md|CapnpSerializer.Serialize]] (method: defines_method) — *Serialize converts LogEntry to bytes using LoggerMsg Cap'n Proto schema.*
 

@@ -23,7 +23,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/notification/f
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/rust/src/notification/client.rs.md|NotificationClient.new]] (method: calls) — *Initializes a NotificationClient pointing to a specific target address.*
+- [[microservice-toolbox/rust/src/notification/client.rs.md|NotificationClient.new]] (method: calls)
 - [[microservice-toolbox/rust/src/notification/client.rs.md|client.rs]] (same_package)
 
 ### 🔌 Consumers (Inbound)

@@ -27,8 +27,8 @@ Automatically generated mirror for `config-server/src/core/request_handler_test.
 - [[config-server/src/core/request_handler.go.md|request_handler.go]] (same_package)
 - [[config-server/src/store/persistence.go.md|persistence.go]] (imports)
 - [[config-server/src/store/store.go.md|NewStore]] (function: calls) — *NewStore initializes a new Store with an empty config.*
-- [[config-server/src/store/store.go.md|Store.Get]] (method: calls) — *Callers MUST treat the returned map as immutable.*
-- [[config-server/src/store/store.go.md|Store.Replace]] (method: calls) — *Ensures the store "owns" the data by performing a deep copy.*
+- [[config-server/src/store/store.go.md|Store.Get]] (method: calls)
+- [[config-server/src/store/store.go.md|Store.Replace]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/src/core/request_handler_test.go.md|TestProcessRequest_DeleteSync]] (function: belongs_to)

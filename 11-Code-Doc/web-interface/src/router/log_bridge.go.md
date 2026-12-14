@@ -28,7 +28,7 @@ Automatically generated mirror for `web-interface/src/router/log_bridge.go`.
 - [[web-interface/src/logclient/log_service_grpc.pb.go.md|logBridgeClient.GetTailLogs]] (method: calls)
 - [[web-interface/src/logclient/log_service_grpc.pb.go.md|logBridgeClient.StreamLogs]] (method: calls)
 - [[web-interface/src/logclient/log_service_grpc.pb.go.md|log_service_grpc.pb.go]] (imports)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|testLogger.Close]] (method: calls)
 - [[web-interface/src/router/router_test.go.md|testLogger.Error]] (method: calls)

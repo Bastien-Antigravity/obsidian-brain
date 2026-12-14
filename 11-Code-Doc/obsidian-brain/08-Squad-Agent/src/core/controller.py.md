@@ -20,7 +20,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/main.py.md|COMMANDS_MAP]] (constant: calls) — *Commands map (CLI alias -> themed python module namespace relative to src)*
+- [[obsidian-brain/08-Squad-Agent/main.py.md|COMMANDS_MAP]] (constant: calls)
 - [[obsidian-brain/08-Squad-Agent/main.py.md|main.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|set_enabled]] (function: calls) — *Enables or disables autonomous AutoRepair incident triage dynamically on the fly.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|unfreeze_service]] (function: calls) — *Resets 3-strike circuit breaker freeze for a service and closes stale FROZEN signature locks.*

@@ -21,10 +21,10 @@ Automatically generated mirror for `web-interface/src/router/mesh_topology_test.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: calls) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls) — *RegisterExtended registers a microservice with full extended metadata fields.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
-- [[web-interface/src/router/mesh_topology.go.md|BuildMeshTopology]] (function: calls) — *- Tier 3: Real-Time WireTap Telemetry (wiretap.Snapshot()) & External Clients (EXT)*
+- [[web-interface/src/router/mesh_topology.go.md|BuildMeshTopology]] (function: calls) — *BuildMeshTopology generates the authoritative, dynamic interservice topology graph.*
 - [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

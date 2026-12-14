@@ -33,7 +33,7 @@ Automatically generated mirror for `docker-deployment/modes/production/run.py`.
 - [[docker-deployment/scripts/operations.py.md|stop_all]] (function: calls) — *Terminate all services across Docker and Native.*
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/modes/production/run.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*
+- [[docker-deployment/modes/production/run.py.md|MODES_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/production/run.py.md|PROD_MODE_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/production/run.py.md|SCRIPTS_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/production/run.py.md|run_mode_production]] (function: belongs_to) — *Deploy production containerized fleet on public interfaces (0.0.0.0) with Watchtower.*

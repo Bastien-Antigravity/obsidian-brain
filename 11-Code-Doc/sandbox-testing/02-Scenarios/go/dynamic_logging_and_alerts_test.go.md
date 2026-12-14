@@ -28,7 +28,7 @@ Automatically generated mirror for `sandbox-testing/02-Scenarios/go/dynamic_logg
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetLevel]] (method: calls)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetNotifQueue]] (method: calls)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Info]] (method: calls)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: calls)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: calls) — *audit ensuring zero-knowledge boundaries, per-service key isolation, and non-shared configs.*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logon]] (method: calls)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logout]] (method: calls)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Report]] (method: calls)

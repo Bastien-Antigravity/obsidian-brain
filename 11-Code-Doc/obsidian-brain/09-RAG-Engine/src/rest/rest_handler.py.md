@@ -13,7 +13,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/rest/rest_h
 - [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|get_drifted_documents]] (function: calls) — *Retrieves drifted code-to-documentation alignment links.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|get_workspace_registry]] (function: calls) — *Returns the process-wide WorkspaceRegistry singleton.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|workspace_registry.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_workspace]] (function: calls) — *Walks and indexes all supported files in a registered domain workspace.*
+- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|index_workspace]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|build_rag_engine_contracts]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|contracts.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|contracts.py]] (same_package)

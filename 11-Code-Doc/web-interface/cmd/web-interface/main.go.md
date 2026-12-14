@@ -33,18 +33,14 @@ Automatically generated mirror for `web-interface/cmd/web-interface/main.go`.
 - [[web-interface/src/mfe/registry.go.md|Registry.Register]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
-- [[web-interface/src/middleware/middleware.go.md|CSRFMiddleware]] (function: calls) — *CSRFMiddleware Protection*
+- [[web-interface/src/middleware/middleware.go.md|CSRFMiddleware]] (function: calls) — *checks whenever requests arrive over HTTPS or behind an HTTPS reverse proxy.*
 - [[web-interface/src/middleware/middleware.go.md|LoggerMiddleware]] (function: calls) — *LoggerMiddleware console output*
 - [[web-interface/src/middleware/middleware.go.md|middleware.go]] (imports)
 - [[web-interface/src/postgres_browser/connection.go.md|CloseAllPools]] (function: calls) — *CloseAllPools closes all cached PostgreSQL connection pools during graceful shutdown.*
 - [[web-interface/src/postgres_browser/handler.go.md|RegisterPostgresBrowserRoutes]] (function: calls) — *RegisterPostgresBrowserRoutes maps browser HTTP endpoints and returns the wrapped handler.*
 - [[web-interface/src/postgres_browser/handler.go.md|handler.go]] (imports)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-<<<<<<< HEAD
 - [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls)
-=======
-- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: calls) — *SetMFERegistry associates the active MFE registry instance with the router.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[web-interface/src/router/log_bridge.go.md|CloseLogBridge]] (function: calls) — *CloseLogBridge closes the active gRPC log bridge connection on service shutdown.*
 - [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (imports)
 - [[web-interface/src/router/router.go.md|RegisterRoutes]] (function: calls) — *RegisterRoutes initializes the web interface endpoints on the provided ServeMux.*

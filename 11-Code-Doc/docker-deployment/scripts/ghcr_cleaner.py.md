@@ -36,7 +36,7 @@ Automatically generated mirror for `docker-deployment/scripts/ghcr_cleaner.py`.
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|check_token_scopes]] (function: belongs_to) — *Verify GitHub Token and return authenticated username and scopes.*
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|delete_package_version]] (function: belongs_to) — *Delete a specific package version on GHCR.*
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|fetch_package_versions]] (function: belongs_to) — *Fetch all versions of a container package.*
-- [[docker-deployment/scripts/ghcr_cleaner.py.md|get_token_and_user]] (function: belongs_to) — *Retrieve GitHub user and token from environment.*
+- [[docker-deployment/scripts/ghcr_cleaner.py.md|get_token_and_user]] (function: belongs_to) — *Retrieve GitHub user and token from environment (transparently decrypting ENC(...) if needed).*
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|run_cleaner]] (function: belongs_to) — *Audit and optionally purge untagged / orphaned container versions.*
 <!-- SYNC:END -->
 

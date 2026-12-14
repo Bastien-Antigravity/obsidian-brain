@@ -36,8 +36,8 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/param_
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|PARAM_SPECS]] (constant: belongs_to)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: belongs_to) — *Audits all sensitive and required ecosystem parameters.*
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|extract_yaml_value]] (function: belongs_to) — *Extracts a scalar value at a dotted nested key path from raw YAML text.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|extract_yaml_value]] (function: belongs_to) — *Extracts a scalar value at a dotted nested key path respecting YAML section & indentation boundaries.*
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

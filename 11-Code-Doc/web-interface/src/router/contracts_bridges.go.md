@@ -23,10 +23,10 @@ Automatically generated mirror for `web-interface/src/router/contracts_bridges.g
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
-- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: calls) — *6. RegisteredAt timestamp*
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: calls)
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|resolveAuthoritativeEndpoint]] (function: calls) — *- Secondary Fallback: Alternate endpoint if distinct*
+- [[web-interface/src/router/dynamic.go.md|resolveAuthoritativeEndpoint]] (function: calls)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|testLogger.Close]] (method: calls)
 

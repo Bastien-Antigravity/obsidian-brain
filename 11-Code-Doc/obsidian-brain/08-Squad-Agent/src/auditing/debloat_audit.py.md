@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py`.
 
 > **Essential Process**:
-> Unified Debloat Sentinel & AST Pattern Engine. Merges structural AST pattern extraction with bottom-up bloat & over-engineering analysis: - Level 1: Hardware & Memory Primitives (atomic types, immutable state, stack values). - Level 2: Runtime Concurrency Models (Go CSP channels, Python single-threaded asyncio). - Level 3: Component & Package Boundaries (1-to-1 interfaces, TOCTOU disk checks). - Level 4: Fleet & Network Boundaries (binary serialization schemas, DB constraints, transport auto-reconnect).
+> Unified Debloat Sentinel & AST Pattern Engine. Merges structural AST pattern extraction with bottom-up bloat, over-engineering, and over-defensive analysis across Python, Go, Rust, and C++: - Level 1: Hardware & Memory Primitives (atomic types, immutable state, stack values). - Level 2: Runtime Concurrency Models (Go CSP channels, Python single-threaded asyncio). - Level 3: Component & Package Boundaries (1-to-1 / dead interfaces, pass-through wrappers, precision TOCTOU disk checks, structural complexity budgets). - Level 4: Fleet & Network Boundaries (binary serialization schemas, DB constraints, auto-reconnecting transports, hot-path AppConfig trust).
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -35,7 +35,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/d
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_architectural_patterns]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_go_file]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_rust_file]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_single_file_bloat]] (function: belongs_to) — *Audits a single source file for mechanical and cognitive over-engineering.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|audit_single_file_bloat]] (function: belongs_to) — *Audits a single non-test source file for mechanical and cognitive over-engineering.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|generate_safe_by_design_markdown]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|get_default_baseline_path]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|main]] (function: belongs_to)

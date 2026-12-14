@@ -20,25 +20,21 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
-<<<<<<< HEAD
 - [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls)
-=======
-- [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (imports)
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: defines_method) — *Handler returns the REST API handler with route registration and CORS wrapping.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: defines_method) — *RegisterRoutes registers the REST routes to the provided mux.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: defines_method) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServerPort]] (method: defines_method) — *StartServerPort is a convenience helper that accepts an integer port.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: defines_method) — *StartServer starts an HTTP server for the REST API on the specified address.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Stop]] (method: defines_method) — *Stop gracefully shuts down the HTTP server.*
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServerPort]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Stop]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleAddProvider]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleGetAlertingConfig]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleGetSupportedTypes]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleListNotifiers]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleReloadConfig]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleRemoveProvider]] (method: defines_method)
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSendTest]] (method: defines_method)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSendTest]] (method: defines_method) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts*
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSetAlertingConfig]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleStatus]] (method: defines_method)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.sendJSON]] (method: defines_method)
@@ -61,19 +57,19 @@ Automatically generated mirror for `notif-server/src/rest/rest_handler.go`.
 - [[notif-server/src/rest/contracts.go.md|contracts.go]] (calls)
 - [[notif-server/src/rest/contracts.go.md|contracts.go]] (same_package)
 - [[notif-server/src/rest/rest_handler.go.md|NewRESTHandler]] (function: belongs_to) — *NewRESTHandler creates a new RESTHandler instance.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: belongs_to) — *Handler returns the REST API handler with route registration and CORS wrapping.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: belongs_to) — *RegisterRoutes registers the REST routes to the provided mux.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: belongs_to) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServerPort]] (method: belongs_to) — *StartServerPort is a convenience helper that accepts an integer port.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: belongs_to) — *StartServer starts an HTTP server for the REST API on the specified address.*
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Stop]] (method: belongs_to) — *Stop gracefully shuts down the HTTP server.*
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Handler]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.RegisterRoutes]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.SetAppConfig]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServerPort]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.StartServer]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.Stop]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleAddProvider]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleGetAlertingConfig]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleGetSupportedTypes]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleListNotifiers]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleReloadConfig]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleRemoveProvider]] (method: belongs_to)
-- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSendTest]] (method: belongs_to)
+- [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSendTest]] (method: belongs_to) — *SetAppConfig attaches the ecosystem AppConfig for live endpoint resolution in /api/v1/contracts*
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleSetAlertingConfig]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.handleStatus]] (method: belongs_to)
 - [[notif-server/src/rest/rest_handler.go.md|RESTHandler.sendJSON]] (method: belongs_to)

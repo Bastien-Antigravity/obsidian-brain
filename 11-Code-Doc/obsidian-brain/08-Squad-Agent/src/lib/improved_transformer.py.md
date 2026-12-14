@@ -24,7 +24,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/improv
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/08-Squad-Agent/src/bootstrap/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls) — *Appends a new turn to the isolated session buffer, capping per-session and total capacity.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)

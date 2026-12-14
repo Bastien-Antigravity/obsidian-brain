@@ -28,7 +28,7 @@ tags:
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/docker/run.py.md|DOCKER_MODE_DIR]] (constant: belongs_to)
-- [[docker-deployment/modes/docker/run.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*
+- [[docker-deployment/modes/docker/run.py.md|MODES_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/docker/run.py.md|SCRIPTS_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/docker/run.py.md|run_mode_docker]] (function: belongs_to) — *Run containerized Docker fleet bound to isolated loopback 127.0.0.2.*
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)

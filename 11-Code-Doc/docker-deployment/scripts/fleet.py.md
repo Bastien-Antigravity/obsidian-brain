@@ -36,12 +36,12 @@ tags:
 - [[docker-deployment/scripts/operations.py.md|compile_docker]] (function: calls) — *Build Docker container images from local sources across all compose modes [DD-01].*
 - [[docker-deployment/scripts/operations.py.md|compile_native]] (function: calls) — *Compile native binaries incrementally (or clean rebuild when force=True), build FFI libraries, and setup Python venvs.*
 - [[docker-deployment/scripts/operations.py.md|ensure_fleet_cloned]] (function: calls) — *Check and clone missing ecosystem repositories into WORKSPACE_ROOT.*
-- [[docker-deployment/scripts/operations.py.md|install_debloat_tools]] (function: calls) — *Install missing Debloat Sentinel and static analysis tools across Go, Rust, and Python.*
+- [[docker-deployment/scripts/operations.py.md|install_debloat_tools]] (function: calls) — *Install missing Debloat Sentinel, dead-code, and static analysis tools across Go, Rust, and Python.*
 - [[docker-deployment/scripts/operations.py.md|operations.py]] (imports)
 - [[docker-deployment/scripts/operations.py.md|operations.py]] (same_package)
 - [[docker-deployment/scripts/operations.py.md|run_doctor]] (function: calls) — *Verify prerequisites across the toolchain.*
 - [[docker-deployment/scripts/operations.py.md|run_guide]] (function: calls) — *Display native infrastructure setup guide.*
-- [[docker-deployment/scripts/operations.py.md|run_secrets]] (function: calls) — *Sovereign secret encryption, key security audit, and database credentials management.*
+- [[docker-deployment/scripts/operations.py.md|run_secrets]] (function: calls) — *Sovereign secret encryption, per-service keypair generation, key security audit, and database credentials management.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_all]] (function: calls) — *Terminate all services across Docker and Native.*
 - [[docker-deployment/scripts/operations.py.md|stop_docker]] (function: calls) — *Stop all Docker containers (compose fleet across modes, local databases, and standalone infra) [DD-01].*

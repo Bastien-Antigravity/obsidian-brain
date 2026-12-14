@@ -16,12 +16,12 @@ tags:
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Critical]] (method: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Debug]] (method: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Error]] (method: calls)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: calls) — *GetLevel returns the current log level.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.GetLevel]] (method: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Info]] (method: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Log]] (method: calls)
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: calls) — *SetCallerSkip sets the number of stack frames to skip.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: calls) — *SetLevel sets the current log level.*
-- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: calls) — *SetSamplingRate updates the non-critical log sampling rate atomically.*
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetCallerSkip]] (method: calls)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetLevel]] (method: calls)
+- [[flexible-logger/src/engine/log_engine.go.md|LogEngine.SetSamplingRate]] (method: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|isOnlyBufferFullErr]] (function: calls)
 - [[flexible-logger/src/engine/log_engine.go.md|log_engine.go]] (same_package)
 - [[flexible-logger/src/engine/log_engine_test.go.md|MockNotifier.Close]] (method: defines_method)

@@ -29,8 +29,8 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/p
 - [[obsidian-brain/08-Squad-Agent/src/auditing/hardening_yaml.py.md|WORKSPACE_ROOT]] (constant: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/hardening_yaml.py.md|hardening_yaml.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|ComplianceAuditor]] (class: calls) — *Mechanical compliance scanner for code files.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_file]] (function: calls) — *Audits a single source file and returns a list of detected violations.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: calls) — *Audits a path (file or recursive directory).*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_file]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/bootstrap/__init__.py.md|__init__.py]] (imports)
@@ -42,7 +42,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/p
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|setup_terminal]] (function: calls) — *Standardizes stdout terminal output encoding to UTF-8 on Windows and POSIX systems.*
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|SUBMODULE_MAP]] (constant: belongs_to) — *Submodule mapping: folder name inside vault -> sibling repo name*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|SUBMODULE_MAP]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|_check_ecosystem_tooling_parity]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|_check_essential_files]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|_check_ghcr_and_test_isolation]] (function: belongs_to)

@@ -20,10 +20,10 @@ tags:
 - [[docker-deployment/scripts/operations.py.md|check_debloat_prerequisites]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/modes/local/ide/setup_ide.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*
+- [[docker-deployment/modes/local/ide/setup_ide.py.md|MODES_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|SCRIPTS_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|_is_port_listening]] (function: belongs_to) — *Return True if a TCP listener is accepting connections on (host, port).*
-- [[docker-deployment/modes/local/ide/setup_ide.py.md|ensure_ai_context]] (function: belongs_to) — *Ensure AI-CONTEXT.md exists at WORKSPACE_ROOT.*
+- [[docker-deployment/modes/local/ide/setup_ide.py.md|ensure_ai_context]] (function: belongs_to) — *Ensure AI-CONTEXT.md and AGENTS.md exist at WORKSPACE_ROOT.*
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|ensure_go_work]] (function: belongs_to) — *Ensure go.work multi-module manifest exists and is synchronized.*
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|ensure_root_symlinks]] (function: belongs_to) — *Ensure essential root standalone.yaml configuration symlink exists.*
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|generate_code_workspace]] (function: belongs_to) — *Generate Bastien-Antigravity.code-workspace.*

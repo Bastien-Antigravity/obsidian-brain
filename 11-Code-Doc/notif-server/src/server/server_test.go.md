@@ -22,8 +22,8 @@ Automatically generated mirror for `notif-server/src/server/server_test.go`.
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/core/notifier.go.md|NewNotifier]] (function: calls) — *NewNotifier creates a new instance of the notification service.*
 - [[notif-server/src/server/server.go.md|NewServer]] (function: calls) — *NewServer creates a new Notification Server.*
-- [[notif-server/src/server/server.go.md|Server.Start]] (method: calls) — *Start listens for incoming TCP and gRPC connections.*
-- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls) — *waiting for active client handlers to exit.*
+- [[notif-server/src/server/server.go.md|Server.Start]] (method: calls)
+- [[notif-server/src/server/server.go.md|Server.Stop]] (method: calls)
 - [[notif-server/src/server/server.go.md|server.go]] (same_package)
 - [[notif-server/src/server/server_test.go.md|mockLogger.AddMetadata]] (method: defines_method)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Close]] (method: defines_method)

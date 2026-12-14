@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py`.
 
 > **Essential Process**:
-> Installs background post-commit and post-merge git hooks inside the vault's .git/ directory. This automates the synchronization of RAG indexing and AI coding personas on Git events.
+> Installs pre-commit, pre-push, post-commit, and post-merge git hooks inside the vault's resolved Git hooks directory (supporting standard repositories and Git submodules).
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -28,7 +28,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_hooks]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_hooks]] (function: belongs_to) — *Writes and enables pre-commit, pre-push, post-commit, and post-merge Git hooks.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|main]] (function: belongs_to)
 <!-- SYNC:END -->
 

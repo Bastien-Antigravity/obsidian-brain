@@ -31,7 +31,7 @@ Automatically generated mirror for `universal-logger/unilog/python/unilog/facade
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetLevel]] (function: calls) — *export UniLog_SetLevel*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetMetadata]] (function: calls) — *export UniLog_SetMetadata*
 - [[universal-logger/src/cgo_bridge/notif_callback.go.md|UniLog_RegisterNotifCallback]] (function: calls) — *export UniLog_RegisterNotifCallback*
-- [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_TYPE]] (constant: calls) — *Shared Bridge Callbacks (defined globally to prevent ImportErrors)*
+- [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_TYPE]] (constant: calls)
 - [[universal-logger/unilog/python/unilog/lib_loader.py.md|lib_loader.py]] (imports)
 - [[universal-logger/unilog/python/unilog/lib_loader.py.md|lib_loader.py]] (same_package)
 - [[universal-logger/unilog/python/unilog/listeners.py.md|ConfigUpdateListener]] (class: calls)

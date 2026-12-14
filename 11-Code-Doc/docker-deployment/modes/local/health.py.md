@@ -26,7 +26,7 @@ tags:
 - [[docker-deployment/modes/local/health.py.md|print_readiness_diagnostics]] (function: belongs_to)
 - [[docker-deployment/modes/local/health.py.md|probe_http_service]] (function: belongs_to) — *Probe an HTTP endpoint dynamically. Return True if response code is received (< 500).*
 - [[docker-deployment/modes/local/health.py.md|query_watchdog_status]] (function: belongs_to) — *Query watchdog-agent status endpoint dynamically at http://<host>:<port>/api/v1/status.*
-- [[docker-deployment/modes/local/health.py.md|tail_watchdog_log]] (function: belongs_to) — *Print the last N lines of watchdog.log for crash or panic diagnostics.*
+- [[docker-deployment/modes/local/health.py.md|tail_watchdog_log]] (function: belongs_to) — *Print key earlier root-cause crash lines plus the last N lines of watchdog.log.*
 - [[docker-deployment/modes/local/health.py.md|wait_for_fleet_readiness]] (function: belongs_to)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (calls)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (imports)

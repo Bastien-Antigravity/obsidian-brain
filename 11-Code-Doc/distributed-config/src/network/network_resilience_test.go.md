@@ -23,7 +23,7 @@ Automatically generated mirror for `distributed-config/src/network/network_resil
 - [[distributed-config/src/network/client.go.md|Client.Close]] (method: calls)
 - [[distributed-config/src/network/client.go.md|Client.IsConnected]] (method: calls)
 - [[distributed-config/src/network/client.go.md|Client.Watch]] (method: calls)
-- [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client and connects to the server.*
+- [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client, connects to config-server, and starts its single reader loop.*
 - [[distributed-config/src/network/client.go.md|client.go]] (same_package)
 - [[distributed-config/src/utils/logger.go.md|EnsureSafeLogger]] (function: calls) — *In strict mode (STRICT_LOGGER=true), it panics immediately.*
 - [[distributed-config/src/utils/logger.go.md|logger.go]] (imports)

@@ -19,7 +19,7 @@ Automatically generated mirror for `distributed-config/cmd/config-cli/main.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/distributed_config.go.md|New]] (function: calls) — *- "standalone": Local YAML only, No network connection.*
+- [[distributed-config/distributed_config.go.md|New]] (function: calls) — *NewE initializes a new configuration instance based on profile and returns cold-path errors explicitly.*
 - [[distributed-config/distributed_config.go.md|distributed_config.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

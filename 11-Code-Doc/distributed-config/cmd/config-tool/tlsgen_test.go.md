@@ -25,9 +25,9 @@ Automatically generated mirror for `distributed-config/cmd/config-tool/tlsgen_te
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|generateFleetCA]] (function: calls)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|generateServiceCert]] (function: calls)
 - [[distributed-config/cmd/config-tool/tlsgen.go.md|tlsgen.go]] (same_package)
-- [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: calls)
-- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls)
-- [[distributed-config/src/secret/crypto.go.md|ResetKeyCache]] (function: calls) — *ResetKeyCache clears the in-memory memoized RSA private key.*
+- [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: calls) — *It expects the format ENC(base64_ciphertext).*
+- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls) — *Returns ENC(base64(ciphertext))*
+- [[distributed-config/src/secret/crypto.go.md|ResetKeyCache]] (function: calls) — *ResetKeyCache clears all in-memory memoized RSA private keys and default service identity.*
 - [[distributed-config/src/secret/crypto.go.md|crypto.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

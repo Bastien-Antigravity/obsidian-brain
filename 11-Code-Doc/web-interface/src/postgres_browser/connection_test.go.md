@@ -23,9 +23,9 @@ Automatically generated mirror for `web-interface/src/postgres_browser/connectio
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.resolveDBConfig]] (method: calls) — *resolveDBConfig dynamically extracts pre-validated connection parameters from AppConfig.*
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.resolveTimescaleConfig]] (method: calls) — *resolveTimescaleConfig dynamically extracts connection settings and returns individual parameters.*
-- [[web-interface/src/postgres_browser/connection.go.md|DBConfig.FormatDSN]] (method: calls) — *FormatDSN formats a lib/pq PostgreSQL connection string with URL encoding [WI-02].*
+- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.resolveDBConfig]] (method: calls)
+- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.resolveTimescaleConfig]] (method: calls)
+- [[web-interface/src/postgres_browser/connection.go.md|DBConfig.FormatDSN]] (method: calls)
 - [[web-interface/src/postgres_browser/connection.go.md|connection.go]] (same_package)
 - [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Close]] (method: defines_method)
 - [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Critical]] (method: defines_method)

@@ -36,7 +36,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/c
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|CoherenceAuditor]] (class: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|ROLES]] (constant: belongs_to) — *Precedence matching mapping*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|ROLES]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|audit]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|fix_mismatch]] (function: belongs_to) — *Auto-resolves prompt-skill mismatches using the canonical builder from convert_agents.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/check_coherence.py.md|main]] (function: belongs_to)

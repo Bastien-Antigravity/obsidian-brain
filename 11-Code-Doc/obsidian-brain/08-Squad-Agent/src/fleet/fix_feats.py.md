@@ -33,7 +33,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/fix_
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|_get_hub_link]] (function: belongs_to) — *Try to find the hub file for a given microservice.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|_move_root_feats]] (function: belongs_to) — *Move root FEAT files to ontime-scheduler if appropriate.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|_process_single_file]] (function: belongs_to) — *Processes a single FEAT file to update frontmatter and backlinks.*
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|main]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|main]] (function: belongs_to) — *Processes a single FEAT file to update frontmatter and backlinks.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|process_feats]] (function: belongs_to) — *Iterates through all FEAT files and applies standardization rules.*
 <!-- SYNC:END -->
 

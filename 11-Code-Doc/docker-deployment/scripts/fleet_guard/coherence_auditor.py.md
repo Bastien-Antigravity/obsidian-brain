@@ -30,7 +30,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/cohere
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet_guard/__init__.py.md|__init__.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|MODE_PORTS]] (constant: belongs_to) — *Canonical listening ports to verify availability before launching*
+- [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|MODE_PORTS]] (constant: belongs_to) — *Fallback canonical port definitions used only when mode YAML files are unavailable*
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|_ENV_TEMPLATE_RE]] (constant: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|_INTRA_SERVICE_PORT_KEYS]] (constant: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|_repl]] (function: belongs_to)

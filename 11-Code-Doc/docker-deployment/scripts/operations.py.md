@@ -53,7 +53,7 @@ Automatically generated mirror for `docker-deployment/scripts/operations.py`.
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (same_package)
 - [[docker-deployment/scripts/operations.py.md|WORKSPACE_REPOSITORIES]] (constant: belongs_to)
 - [[docker-deployment/scripts/operations.py.md|_add_if_dir]] (function: belongs_to)
-- [[docker-deployment/scripts/operations.py.md|_detect_go_version]] (function: belongs_to) — *Detect Go toolchain version from existing go.work or active 'go' binary.*
+- [[docker-deployment/scripts/operations.py.md|_detect_go_version]] (function: belongs_to) — *Resolve the canonical ecosystem Go subversion for go.work without drifting to a newer host binary.*
 - [[docker-deployment/scripts/operations.py.md|_discover_workspace_python_sdks]] (function: belongs_to) — *Dynamically discover all local Python SDK directories present inside workspace_root.*
 - [[docker-deployment/scripts/operations.py.md|_ffi_needs_rebuild]] (function: belongs_to) — *Return True if a CGO shared library is missing, forced, or older than its Go sources.*
 - [[docker-deployment/scripts/operations.py.md|_is_rust_library_crate]] (function: belongs_to) — *Return True if crate_dir contains a Cargo.toml defining a Rust library crate.*
@@ -65,11 +65,11 @@ Automatically generated mirror for `docker-deployment/scripts/operations.py`.
 - [[docker-deployment/scripts/operations.py.md|compile_docker]] (function: belongs_to) — *Build Docker container images from local sources across all compose modes [DD-01].*
 - [[docker-deployment/scripts/operations.py.md|compile_native]] (function: belongs_to) — *Compile native binaries incrementally (or clean rebuild when force=True), build FFI libraries, and setup Python venvs.*
 - [[docker-deployment/scripts/operations.py.md|ensure_fleet_cloned]] (function: belongs_to) — *Check and clone missing ecosystem repositories into WORKSPACE_ROOT.*
-- [[docker-deployment/scripts/operations.py.md|install_debloat_tools]] (function: belongs_to) — *Install missing Debloat Sentinel and static analysis tools across Go, Rust, and Python.*
+- [[docker-deployment/scripts/operations.py.md|install_debloat_tools]] (function: belongs_to) — *Install missing Debloat Sentinel, dead-code, and static analysis tools across Go, Rust, and Python.*
 - [[docker-deployment/scripts/operations.py.md|load_fleet_inventory]] (function: belongs_to) — *Load ecosystem repositories strictly scoped to the active workspace and execution mode.*
 - [[docker-deployment/scripts/operations.py.md|run_doctor]] (function: belongs_to) — *Verify prerequisites across the toolchain.*
 - [[docker-deployment/scripts/operations.py.md|run_guide]] (function: belongs_to) — *Display native infrastructure setup guide.*
-- [[docker-deployment/scripts/operations.py.md|run_secrets]] (function: belongs_to) — *Sovereign secret encryption, key security audit, and database credentials management.*
+- [[docker-deployment/scripts/operations.py.md|run_secrets]] (function: belongs_to) — *Sovereign secret encryption, per-service keypair generation, key security audit, and database credentials management.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: belongs_to) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_all]] (function: belongs_to) — *Terminate all services across Docker and Native.*
 - [[docker-deployment/scripts/operations.py.md|stop_docker]] (function: belongs_to) — *Stop all Docker containers (compose fleet across modes, local databases, and standalone infra) [DD-01].*

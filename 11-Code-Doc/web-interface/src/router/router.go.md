@@ -24,7 +24,7 @@ Automatically generated mirror for `web-interface/src/router/router.go`.
 - [[web-interface/src/router/autodiscovery.go.md|InitAutoDiscovery]] (function: calls) — *InitAutoDiscovery scans the filesystem for static pages and compiles the navigation catalog.*
 - [[web-interface/src/router/autodiscovery.go.md|RegisterAutoDiscoveryRoutes]] (function: calls) — *RegisterAutoDiscoveryRoutes binds static page discovery routes, alias redirects, and API.*
 - [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: calls) — *RegisterDynamicRoutes binds all API, Stock query, and OpenMFE dynamic routes.*
+- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: calls)
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|testLogger.Info]] (method: calls)

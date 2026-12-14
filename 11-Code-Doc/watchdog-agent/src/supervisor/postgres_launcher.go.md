@@ -19,9 +19,9 @@ Automatically generated mirror for `watchdog-agent/src/supervisor/postgres_launc
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/supervisor/supervisor.go.md|IsPortListening]] (function: calls) — *IsPortListening checks if TCP port listens*
-- [[watchdog-agent/src/supervisor/supervisor.go.md|LogError]] (function: calls) — *LogError writes a formatted error message with watchdog prefix to stderr/logger*
-- [[watchdog-agent/src/supervisor/supervisor.go.md|LogInfo]] (function: calls) — *LogInfo writes a formatted message with watchdog prefix to stdout/logger*
+- [[watchdog-agent/src/supervisor/supervisor.go.md|IsPortListening]] (function: calls)
+- [[watchdog-agent/src/supervisor/supervisor.go.md|LogError]] (function: calls)
+- [[watchdog-agent/src/supervisor/supervisor.go.md|LogInfo]] (function: calls)
 - [[watchdog-agent/src/supervisor/supervisor.go.md|supervisor.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

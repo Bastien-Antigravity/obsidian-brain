@@ -19,7 +19,7 @@ Automatically generated mirror for `universal-logger/unilog/rust/build.rs`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/unilog/rust/src/lib.rs.md|UniLog.new]] (method: calls) — *Initializes a new logger session via the Go shared library.*
+- [[universal-logger/unilog/rust/src/lib.rs.md|UniLog.new]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/unilog/rust/build.rs.md|emit_link_directives]] (function: belongs_to)

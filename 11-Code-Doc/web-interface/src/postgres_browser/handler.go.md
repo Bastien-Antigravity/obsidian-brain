@@ -23,7 +23,7 @@ Automatically generated mirror for `web-interface/src/postgres_browser/handler.g
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.getDatabase]] (method: calls) — *getDatabase resolves connection settings from config and caches/returns the active pool.*
+- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.getDatabase]] (method: calls)
 - [[web-interface/src/postgres_browser/connection.go.md|connection.go]] (same_package)
 - [[web-interface/src/postgres_browser/connection_test.go.md|connection_test.go]] (same_package)
 - [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Error]] (method: calls)

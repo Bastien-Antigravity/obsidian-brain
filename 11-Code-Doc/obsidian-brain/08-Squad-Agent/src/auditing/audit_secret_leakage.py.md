@@ -31,11 +31,11 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/a
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|SENSITIVE_KEY_REGEX]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|SecretLeakAuditor]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|_resolve_private_key]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|_resolve_private_key]] (function: belongs_to) — *Resolves sovereign and Phase 2 per-service scoped RSA private keys strictly outside Git.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|audit_config_files]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|audit_log_files]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|decrypt_secret]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|extract_known_secrets]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|extract_known_secrets]] (function: belongs_to) — *Decrypts only ENC(...) tokens belonging to sensitive YAML keys (excluding generic usernames/identifiers).*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/audit_secret_leakage.py.md|main]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|discord_client.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|pg_pool.py]] (calls)

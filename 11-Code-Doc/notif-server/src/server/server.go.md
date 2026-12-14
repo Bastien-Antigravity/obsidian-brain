@@ -21,18 +21,14 @@ Automatically generated mirror for `notif-server/src/server/server.go`.
 ### 📦 Dependencies (Outbound)
 - [[notif-server/src/core/controller.go.md|controller.go]] (imports)
 - [[notif-server/src/grpc_control/notif_server_grpc.pb.go.md|RegisterNotifControlServiceServer]] (function: calls)
-<<<<<<< HEAD
 - [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls)
-=======
-- [[notif-server/src/grpc_control/service.go.md|NewControlService]] (function: calls) — *NewControlService creates a new ControlServiceImpl instance.*
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[notif-server/src/grpc_control/service.go.md|service.go]] (imports)
 - [[notif-server/src/schemas/protobuf/notif_service.pb.go.md|notif_service.pb.go]] (imports)
 - [[notif-server/src/schemas/protobuf/notif_service_grpc.pb.go.md|RegisterNotifServiceServer]] (function: calls)
 - [[notif-server/src/server/connection.go.md|Server.handleConnection]] (method: calls)
 - [[notif-server/src/server/connection.go.md|connection.go]] (same_package)
-- [[notif-server/src/server/server.go.md|Server.Start]] (method: defines_method) — *Start listens for incoming TCP and gRPC connections.*
-- [[notif-server/src/server/server.go.md|Server.Stop]] (method: defines_method) — *waiting for active client handlers to exit.*
+- [[notif-server/src/server/server.go.md|Server.Start]] (method: defines_method)
+- [[notif-server/src/server/server.go.md|Server.Stop]] (method: defines_method)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Close]] (method: calls)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Debug]] (method: calls)
 - [[notif-server/src/server/server_test.go.md|mockLogger.Error]] (method: calls)
@@ -49,8 +45,8 @@ Automatically generated mirror for `notif-server/src/server/server.go`.
 - [[notif-server/src/core/notifier_test.go.md|notifier_test.go]] (calls)
 - [[notif-server/src/notifiers/notifiers_test.go.md|notifiers_test.go]] (calls)
 - [[notif-server/src/server/server.go.md|NewServer]] (function: belongs_to) — *NewServer creates a new Notification Server.*
-- [[notif-server/src/server/server.go.md|Server.Start]] (method: belongs_to) — *Start listens for incoming TCP and gRPC connections.*
-- [[notif-server/src/server/server.go.md|Server.Stop]] (method: belongs_to) — *waiting for active client handlers to exit.*
+- [[notif-server/src/server/server.go.md|Server.Start]] (method: belongs_to)
+- [[notif-server/src/server/server.go.md|Server.Stop]] (method: belongs_to)
 - [[notif-server/src/server/server.go.md|Server]] (struct: belongs_to) — *Server orchestrates the TCP and gRPC listeners for notif-server.*
 - [[notif-server/src/server/server.go.md|Server]] (struct: defines_method) — *Server orchestrates the TCP and gRPC listeners for notif-server.*
 - [[notif-server/src/server/server_test.go.md|server_test.go]] (calls)

@@ -30,7 +30,7 @@ Automatically generated mirror for `config-server/src/rest/contracts.go`.
 - [[config-server/src/rest/rest_handler_test.go.md|mockControl.GetStatus]] (method: calls)
 - [[config-server/src/rest/rest_handler_test.go.md|mockLogger.Error]] (method: calls)
 - [[config-server/src/rest/rest_handler_test.go.md|rest_handler_test.go]] (same_package)
-- [[config-server/src/store/store.go.md|Store.Get]] (method: calls) — *Callers MUST treat the returned map as immutable.*
+- [[config-server/src/store/store.go.md|Store.Get]] (method: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[config-server/cmd/config-server/main.go.md|main.go]] (calls)
