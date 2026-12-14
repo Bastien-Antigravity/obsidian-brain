@@ -28,7 +28,7 @@ Automatically generated mirror for `distributed-config/src/loader/loader.go`.
 - [[distributed-config/src/loader/loader.go.md|LoadConfigFromFile]] (function: belongs_to) — *Fails fast if the file does not exist (never creates static fallback YAML files).*
 - [[distributed-config/src/loader/loader.go.md|LoadYAML]] (function: belongs_to) — *consistent string-typing (except for booleans) natively on the node tree.*
 - [[distributed-config/src/loader/loader.go.md|ProcessNode]] (function: belongs_to) — *It expands env variables and forces all scalars to strings, except for unquoted booleans.*
-- [[distributed-config/src/loader/loader.go.md|loadPublicKey]] (function: belongs_to) — *loadPublicKey attempts to find and load public.pem into Common.PublicKey*
+- [[distributed-config/src/loader/loader.go.md|loadPublicKey]] (function: belongs_to) — *loadPublicKey attempts to find and load the service or fleet public key into Common.PublicKey.*
 - [[distributed-config/src/loader/loader_test.go.md|loader_test.go]] (calls)
 - [[distributed-config/src/loader/loader_test.go.md|loader_test.go]] (same_package)
 - [[distributed-config/src/loader/path_resolver_test.go.md|path_resolver_test.go]] (calls)

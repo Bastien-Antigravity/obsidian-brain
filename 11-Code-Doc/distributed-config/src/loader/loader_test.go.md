@@ -19,7 +19,7 @@ Automatically generated mirror for `distributed-config/src/loader/loader_test.go
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: calls) — *GetCapability extracts a specific capability dictionary and unmarshals it into the target struct.*
+- [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: calls)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/loader/loader.go.md|LoadConfigFromFileSafe]] (function: calls) — *config tags like CF_IP/CF_PORT are provided via ENV variables.*
 - [[distributed-config/src/loader/loader.go.md|LoadConfigFromFile]] (function: calls) — *Fails fast if the file does not exist (never creates static fallback YAML files).*

@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `distributed-config/src/cgo_bridge/initialize.go`.
 
 > **Essential Process**:
-> CGO session manager tracking active library instances in thread-safe memory, assigning integer uintptr handles to callers across FFI boundaries.
+> CGO session manager tracking active library instances with lock-free atomic per-session reference counting and deterministic non-blocking shutdown drainage. Boundary Failure Policy: NewE fails fast on initialization errors returning handle 0; Close removes the handle, cancels active network operations, and drains outstanding callers without holding the global FacadeMu lock.
 
 ## 🏗️ Architectural Context
 
@@ -30,9 +30,9 @@ Automatically generated mirror for `distributed-config/src/cgo_bridge/initialize
 - [[distributed-config/cmd/libdistconf/main.go.md|main.go]] (imports)
 - [[distributed-config/src/cgo_bridge/bridge_test.go.md|bridge_test.go]] (calls)
 - [[distributed-config/src/cgo_bridge/bridge_test.go.md|bridge_test.go]] (same_package)
-- [[distributed-config/src/cgo_bridge/initialize.go.md|Close]] (function: belongs_to) — *Close is a Go-native wrapper for DistConf_Close.*
-- [[distributed-config/src/cgo_bridge/initialize.go.md|ConfigSession]] (struct: belongs_to) — *ConfigSession holds the state for a single library instantiation.*
-- [[distributed-config/src/cgo_bridge/initialize.go.md|New]] (function: belongs_to) — *New is a Go-native wrapper for DistConf_New.*
+- [[distributed-config/src/cgo_bridge/initialize.go.md|Close]] (function: belongs_to)
+- [[distributed-config/src/cgo_bridge/initialize.go.md|ConfigSession]] (struct: belongs_to) — *ConfigSession holds the state and atomic reference-counted lifecycle for a single FFI session.*
+- [[distributed-config/src/cgo_bridge/initialize.go.md|New]] (function: belongs_to) — *the exact initialization error on failure (with handle 0).*
 - [[distributed-config/src/cgo_bridge/stress_test.go.md|stress_test.go]] (calls)
 - [[distributed-config/src/cgo_bridge/stress_test.go.md|stress_test.go]] (same_package)
 <!-- SYNC:END -->

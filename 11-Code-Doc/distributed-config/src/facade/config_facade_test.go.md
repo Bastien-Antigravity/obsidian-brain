@@ -20,15 +20,15 @@ Automatically generated mirror for `distributed-config/src/facade/config_facade_
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[distributed-config/src/facade/config_facade.go.md|Config.Close]] (method: calls)
-- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKey]] (method: calls) — *DeleteKey removes a single key from a section.*
-- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeysWithOCC]] (method: calls) — *Returns ErrVersionConflict if expectedVersion does not match server version.*
-- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeys]] (method: calls) — *DeleteKeys removes specified section keys from live configuration and syncs to server.*
-- [[distributed-config/src/facade/config_facade.go.md|Config.GetVersion]] (method: calls) — *GetVersion returns the last seen server configuration version.*
+- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKey]] (method: calls)
+- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeysWithOCC]] (method: calls)
+- [[distributed-config/src/facade/config_facade.go.md|Config.DeleteKeys]] (method: calls)
+- [[distributed-config/src/facade/config_facade.go.md|Config.GetVersion]] (method: calls)
 - [[distributed-config/src/facade/config_facade.go.md|Config.OnLiveConfUpdate]] (method: calls)
-- [[distributed-config/src/facade/config_facade.go.md|Config.SetSingle]] (method: calls) — *SetSingle is a helper for updating a single configuration value.*
-- [[distributed-config/src/facade/config_facade.go.md|Config.SetWithOCC]] (method: calls) — *Returns ErrVersionConflict if expectedVersion does not match server version.*
-- [[distributed-config/src/facade/config_facade.go.md|Config.ShareConfigWithOCC]] (method: calls) — *ShareConfigWithOCC converts payload and updates configuration with optimistic concurrency control.*
-- [[distributed-config/src/facade/config_facade.go.md|NewConfig]] (function: calls)
+- [[distributed-config/src/facade/config_facade.go.md|Config.SetSingle]] (method: calls)
+- [[distributed-config/src/facade/config_facade.go.md|Config.SetWithOCC]] (method: calls) — *SetSingle is a helper for updating a single configuration value.*
+- [[distributed-config/src/facade/config_facade.go.md|Config.ShareConfigWithOCC]] (method: calls)
+- [[distributed-config/src/facade/config_facade.go.md|NewConfig]] (function: calls) — *Intentional offline cloud boot remains permitted when CloudStrategy.Load succeeds with a valid seed.*
 - [[distributed-config/src/facade/config_facade.go.md|config_facade.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

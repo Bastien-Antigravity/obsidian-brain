@@ -22,8 +22,8 @@ Automatically generated mirror for `distributed-config/src/strategies/test.go`.
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Close]] (method: defines_method)
-- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeysWithOCC]] (method: defines_method) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
-- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeys]] (method: defines_method) — *DeleteKeys sends key deletion request to the server.*
+- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeysWithOCC]] (method: defines_method) — *DeleteKeys sends key deletion request to the server.*
+- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeys]] (method: defines_method) — *SetWithOutcome pushes updates with OCC validation and returns an explicit WriteOutcome.*
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.GetHandler]] (method: defines_method)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Load]] (method: defines_method)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Name]] (method: defines_method)
@@ -34,8 +34,8 @@ Automatically generated mirror for `distributed-config/src/strategies/test.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Close]] (method: belongs_to)
-- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeysWithOCC]] (method: belongs_to) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
-- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeys]] (method: belongs_to) — *DeleteKeys sends key deletion request to the server.*
+- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeysWithOCC]] (method: belongs_to) — *DeleteKeys sends key deletion request to the server.*
+- [[distributed-config/src/strategies/test.go.md|TestStrategy.DeleteKeys]] (method: belongs_to) — *SetWithOutcome pushes updates with OCC validation and returns an explicit WriteOutcome.*
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.GetHandler]] (method: belongs_to)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Load]] (method: belongs_to)
 - [[distributed-config/src/strategies/test.go.md|TestStrategy.Name]] (method: belongs_to)

@@ -23,8 +23,8 @@ Automatically generated mirror for `distributed-config/cmd/libdistconf/main.go`.
 - [[distributed-config/src/cgo_bridge/errors.c.md|get_last_error]] (function: calls)
 - [[distributed-config/src/cgo_bridge/errors.c.md|get_last_error_code]] (function: calls)
 - [[distributed-config/src/cgo_bridge/errors.c.md|set_last_error]] (function: calls)
-- [[distributed-config/src/cgo_bridge/initialize.go.md|Close]] (function: calls) — *Close is a Go-native wrapper for DistConf_Close.*
-- [[distributed-config/src/cgo_bridge/initialize.go.md|New]] (function: calls) — *New is a Go-native wrapper for DistConf_New.*
+- [[distributed-config/src/cgo_bridge/initialize.go.md|Close]] (function: calls)
+- [[distributed-config/src/cgo_bridge/initialize.go.md|New]] (function: calls) — *the exact initialization error on failure (with handle 0).*
 - [[distributed-config/src/cgo_bridge/initialize.go.md|initialize.go]] (imports)
 - [[distributed-config/src/cgo_bridge/validation.go.md|IsValid]] (function: calls) — *IsValid is a Go-native wrapper for checking handle validity.*
 

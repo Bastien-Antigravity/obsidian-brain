@@ -19,7 +19,7 @@ Automatically generated mirror for `distributed-config/distributed_config.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/facade/config_facade.go.md|NewConfig]] (function: calls)
+- [[distributed-config/src/facade/config_facade.go.md|NewConfig]] (function: calls) — *Intentional offline cloud boot remains permitted when CloudStrategy.Load succeeds with a valid seed.*
 - [[distributed-config/src/facade/config_facade_test.go.md|config_facade_test.go]] (imports)
 - [[distributed-config/src/loader/validator.go.md|validator.go]] (imports)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
@@ -29,7 +29,7 @@ Automatically generated mirror for `distributed-config/distributed_config.go`.
 - [[distributed-config/cmd/config-cli/main.go.md|main.go]] (calls)
 - [[distributed-config/cmd/config-cli/main.go.md|main.go]] (imports)
 - [[distributed-config/distributed_config.go.md|Decrypt]] (function: belongs_to) — *Decrypt decrypts a single ENC(...) ciphertext string.*
-- [[distributed-config/distributed_config.go.md|New]] (function: belongs_to) — *- "standalone": Local YAML only, No network connection.*
+- [[distributed-config/distributed_config.go.md|New]] (function: belongs_to) — *NewE initializes a new configuration instance based on profile and returns cold-path errors explicitly.*
 - [[distributed-config/distributed_config.go.md|ProcessConfigSecrets]] (function: belongs_to) — *ProcessConfigSecrets is a helper that decrypts all ENC(...) blocks in a raw byte slice.*
 - [[distributed-config/distributed_config.go.md|ProcessNode]] (function: belongs_to) — *ProcessNode is a helper that expands environment variables in a YAML node.*
 - [[distributed-config/distributed_config.go.md|ResolveConfigPath]] (function: belongs_to) — *ResolveConfigPath returns the absolute path to the configuration file based on platform search rules.*

@@ -89,7 +89,7 @@ Automatically generated mirror for `web-interface/src/mfe/registry.go`.
 - [[web-interface/src/mfe/registry.go.md|Registry.setAllowedPublicHostLocked]] (method: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|Registry]] (struct: belongs_to) — *Registry manages the registration and listing of microfrontend services.*
 - [[web-interface/src/mfe/registry.go.md|Registry]] (struct: defines_method) — *Registry manages the registration and listing of microfrontend services.*
-- [[web-interface/src/mfe/registry.go.md|Service]] (struct: belongs_to)
+- [[web-interface/src/mfe/registry.go.md|Service]] (struct: belongs_to) — *Register adds or updates a microfrontend service in the registry with automatic deduplication.*
 - [[web-interface/src/mfe/registry.go.md|computeSpecHash]] (function: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|extractAllowedHost]] (function: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|isValidDNSLabel]] (function: belongs_to)

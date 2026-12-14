@@ -19,10 +19,10 @@ Automatically generated mirror for `distributed-config/src/secret/crypto_test.go
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: calls)
-- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls)
-- [[distributed-config/src/secret/crypto.go.md|ProcessConfigSecrets]] (function: calls)
-- [[distributed-config/src/secret/crypto.go.md|ResetKeyCache]] (function: calls) — *ResetKeyCache clears the in-memory memoized RSA private key.*
+- [[distributed-config/src/secret/crypto.go.md|Decrypt]] (function: calls) — *It expects the format ENC(base64_ciphertext).*
+- [[distributed-config/src/secret/crypto.go.md|Encrypt]] (function: calls) — *Returns ENC(base64(ciphertext))*
+- [[distributed-config/src/secret/crypto.go.md|ProcessConfigSecrets]] (function: calls) — *Fails fast if any ENC(...) token is present and the key is missing or decryption fails.*
+- [[distributed-config/src/secret/crypto.go.md|ResetKeyCache]] (function: calls) — *ResetKeyCache clears all in-memory memoized RSA private keys and default service identity.*
 - [[distributed-config/src/secret/crypto.go.md|crypto.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

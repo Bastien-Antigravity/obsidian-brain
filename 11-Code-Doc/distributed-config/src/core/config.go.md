@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `distributed-config/src/core/config.go`.
 
 > **Essential Process**:
-> Core configuration model defining the unified Config struct, atomic LiveConfig snapshot pointer swaps (RCU), and typed capability extraction helpers.
+> Core configuration model defining the unified Config struct, immutable atomic capability snapshots, atomic RuntimeSnapshot (sections + server_epoch + version), and explicit distributed write outcome contracts. Boundary Failure Policy: Rejects stale snapshots, version gaps, and epoch mismatches explicitly via sentinel errors without mutating local runtime state.
 
 ## 🏗️ Architectural Context
 
@@ -24,7 +24,7 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 - [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: defines_method)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: defines_method) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: defines_method)
 - [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: defines_method)
@@ -42,13 +42,13 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 - [[distributed-config/src/utils/logger.go.md|logger.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[distributed-config/src/core/config.go.md|CommonConfig]] (struct: belongs_to)
+- [[distributed-config/src/core/config.go.md|CommonConfig]] (struct: belongs_to) — *CommonConfig holds static node and transport identity parameters.*
 - [[distributed-config/src/core/config.go.md|Config.Delete]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetCapability]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetGRPCAddress]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.GetRESTAddress]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: belongs_to) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
 - [[distributed-config/src/core/config.go.md|Config.Get]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.PreviewSet]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.ReplaceLive]] (method: belongs_to)
@@ -61,9 +61,9 @@ Automatically generated mirror for `distributed-config/src/core/config.go`.
 - [[distributed-config/src/core/config.go.md|Config.getCapabilityField]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getListenHostField]] (method: belongs_to)
 - [[distributed-config/src/core/config.go.md|Config.getStaticCapabilityField]] (method: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config]] (struct: belongs_to)
-- [[distributed-config/src/core/config.go.md|Config]] (struct: defines_method)
-- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to)
+- [[distributed-config/src/core/config.go.md|Config]] (struct: belongs_to) — *CommonConfig holds static node and transport identity parameters.*
+- [[distributed-config/src/core/config.go.md|Config]] (struct: defines_method) — *CommonConfig holds static node and transport identity parameters.*
+- [[distributed-config/src/core/config.go.md|ParseSharePayload]] (function: belongs_to) — *Supports map[string]map[string]string, map[string]string, and map[string]interface{}.*
 - [[distributed-config/src/core/config.go.md|isWildcardBindIP]] (function: belongs_to)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (calls)
 - [[distributed-config/src/core/config_test.go.md|config_test.go]] (same_package)

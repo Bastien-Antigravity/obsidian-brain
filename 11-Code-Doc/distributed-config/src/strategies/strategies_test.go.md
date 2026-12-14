@@ -19,32 +19,24 @@ Automatically generated mirror for `distributed-config/src/strategies/strategies
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: calls) — *It looks for "ip" and "port" keys in the capability configuration.*
-- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls) — *GetVersion returns the last applied configuration revision.*
-- [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls) — *Returns an empty string if not found.*
+- [[distributed-config/src/core/config.go.md|Config.GetAddress]] (method: calls)
+- [[distributed-config/src/core/config.go.md|Config.GetVersion]] (method: calls) — *ErrVersionGap is returned when a delta broadcast skips one or more revisions.*
+- [[distributed-config/src/core/config.go.md|Config.Get]] (method: calls)
 - [[distributed-config/src/core/config.go.md|Config.ValidateMandatoryServices]] (method: calls)
 - [[distributed-config/src/core/config.go.md|config.go]] (imports)
 - [[distributed-config/src/core/defaults.go.md|NewDefaultConfig]] (function: calls)
 - [[distributed-config/src/network/backoff_test.go.md|backoff_test.go]] (imports)
-- [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client and connects to the server.*
+- [[distributed-config/src/network/client.go.md|NewClient]] (function: calls) — *NewClient creates a new Config Client, connects to config-server, and starts its single reader loop.*
 - [[distributed-config/src/schemas/config.pb.go.md|config.pb.go]] (imports)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Close]] (method: calls)
-<<<<<<< HEAD
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: calls)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls) — *Staging/Read-only behavior: Update locally only.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: calls) — *7. Start background hot-reload / self-healing listener after all cold-path checks pass*
-=======
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeysWithOCC]] (method: calls) — *DeleteKeysWithOCC sends key deletion request to the server with OCC validation.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.DeleteKeys]] (method: calls) — *DeleteKeys sends key deletion request to the server and waits for ACK before deleting locally.*
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Load]] (method: calls)
-- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls) — *SetWithOCC pushes updates with an expected version to validate OCC.*
+- [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.SetWithOCC]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Set]] (method: calls)
->>>>>>> e1ad5672a7391f79d3de3882470085aab46e376e
 - [[distributed-config/src/strategies/cloud.go.md|CloudStrategy.Sync]] (method: calls)
 - [[distributed-config/src/strategies/cloud.go.md|cloud.go]] (same_package)
-- [[distributed-config/src/strategies/cloud.go.md|syncCapabilitiesToLiveConfig]] (function: calls) — *into a map[string]map[string]string delta and merges them into cfg.LiveConfig via cfg.Set.*
+- [[distributed-config/src/strategies/cloud.go.md|syncCapabilitiesToLiveConfig]] (function: calls) — *capabilities snapshot into a map[string]map[string]string delta and merges them into LiveConfig.*
 - [[distributed-config/src/strategies/strategies_test.go.md|strategyTestLogger.Critical]] (method: defines_method)
 - [[distributed-config/src/strategies/strategies_test.go.md|strategyTestLogger.Debug]] (method: defines_method)
 - [[distributed-config/src/strategies/strategies_test.go.md|strategyTestLogger.Error]] (method: defines_method)

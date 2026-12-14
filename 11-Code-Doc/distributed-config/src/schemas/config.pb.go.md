@@ -13,8 +13,8 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.Descriptor]] (method: defines_method) — *Deprecated: Use ConfigMsg.ProtoReflect.Descriptor instead.*
-- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetCommand]] (method: defines_method)
+- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.Descriptor]] (method: defines_method)
+- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetCommand]] (method: defines_method) — *Deprecated: Use ConfigMsg.ProtoReflect.Descriptor instead.*
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetPayload]] (method: defines_method)
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetVersion]] (method: defines_method)
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.ProtoMessage]] (method: defines_method)
@@ -33,8 +33,8 @@ tags:
 - [[distributed-config/src/network/network_test.go.md|network_test.go]] (imports)
 - [[distributed-config/src/network/proto_handler.go.md|proto_handler.go]] (imports)
 - [[distributed-config/src/network/sync_logic_test.go.md|sync_logic_test.go]] (imports)
-- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.Descriptor]] (method: belongs_to) — *Deprecated: Use ConfigMsg.ProtoReflect.Descriptor instead.*
-- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetCommand]] (method: belongs_to)
+- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.Descriptor]] (method: belongs_to)
+- [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetCommand]] (method: belongs_to) — *Deprecated: Use ConfigMsg.ProtoReflect.Descriptor instead.*
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetPayload]] (method: belongs_to)
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.GetVersion]] (method: belongs_to)
 - [[distributed-config/src/schemas/config.pb.go.md|ConfigMsg.ProtoMessage]] (method: belongs_to)

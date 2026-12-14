@@ -17,11 +17,11 @@ Automatically generated mirror for `web-interface/src/router/mfe_proxy.go`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
-- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls) — *GetMFERegistry returns the active MFE registry instance, if set.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
+- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: calls)
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|getSubCapabilityAddr]] (function: calls) — *getSubCapabilityAddr extracts host:port for a nested capability block (e.g. capabilities.rag_engine.mcp).*
-- [[web-interface/src/router/dynamic.go.md|normalizeCapKey]] (function: calls) — *normalizeCapKey normalizes capability identifiers to canonical snake_case capability keys.*
+- [[web-interface/src/router/dynamic.go.md|getSubCapabilityAddr]] (function: calls)
+- [[web-interface/src/router/dynamic.go.md|normalizeCapKey]] (function: calls)
 - [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
 - [[web-interface/src/router/router_test.go.md|testLogger.Error]] (method: calls)
 

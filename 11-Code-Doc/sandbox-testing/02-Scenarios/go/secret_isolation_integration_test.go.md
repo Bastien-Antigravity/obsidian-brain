@@ -22,16 +22,16 @@ tags:
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetMetadata]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetNotifQueue]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Info]] (method: defines_method)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: defines_method)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: defines_method) — *audit ensuring zero-knowledge boundaries, per-service key isolation, and non-shared configs.*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Log]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logon]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logout]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Report]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Schedule]] (method: defines_method)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetCallerSkip]] (method: defines_method)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetCallerSkip]] (method: defines_method) — *TestScenario_ZeroKnowledgeSecretsIntegration performs an end-to-end integration*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetLevel]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetLocalNotifQueue]] (method: defines_method)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetMetadata]] (method: defines_method)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetMetadata]] (method: defines_method) — *1. Generate distinct key pairs for Service A (Tele-Remote) and Service B (Notif-Server)*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Stream]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Trade]] (method: defines_method)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Warning]] (method: defines_method)
@@ -70,16 +70,16 @@ tags:
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetMetadata]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.GetNotifQueue]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Info]] (method: belongs_to)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: belongs_to)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.LogWithCaller]] (method: belongs_to) — *audit ensuring zero-knowledge boundaries, per-service key isolation, and non-shared configs.*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Log]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logon]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Logout]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Report]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Schedule]] (method: belongs_to)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetCallerSkip]] (method: belongs_to)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetCallerSkip]] (method: belongs_to) — *TestScenario_ZeroKnowledgeSecretsIntegration performs an end-to-end integration*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetLevel]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetLocalNotifQueue]] (method: belongs_to)
-- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetMetadata]] (method: belongs_to)
+- [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.SetMetadata]] (method: belongs_to) — *1. Generate distinct key pairs for Service A (Tele-Remote) and Service B (Notif-Server)*
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Stream]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Trade]] (method: belongs_to)
 - [[sandbox-testing/02-Scenarios/go/secret_isolation_integration_test.go.md|scenarioMockLogger.Warning]] (method: belongs_to)

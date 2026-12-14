@@ -24,13 +24,13 @@ Automatically generated mirror for `web-interface/src/router/contracts_bridges_t
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: calls) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls) — *RegisterExtended registers a microservice with full extended metadata fields.*
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: calls)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
 - [[web-interface/src/router/contracts_bridges.go.md|buildNatsContractsFromIntrospection]] (function: calls)
 - [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (same_package)
 - [[web-interface/src/router/contracts_bridges.go.md|handleGetNatsContracts]] (function: calls)
 - [[web-interface/src/router/contracts_bridges.go.md|handleGetTeleRemoteContracts]] (function: calls)
-- [[web-interface/src/router/dynamic.go.md|BuildServiceAIContext]] (function: calls) — *live runtime config, AI-Init.md, and AGENTS.md.*
+- [[web-interface/src/router/dynamic.go.md|BuildServiceAIContext]] (function: calls)
 - [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
 - [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: calls) — *falling back only to log-server's own published ServiceSpec in the MFE registry if gRPC is unavailable.*
 - [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (same_package)
