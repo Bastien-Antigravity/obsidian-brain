@@ -18,14 +18,14 @@ tags:
 Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs`.
 
 > **Essential Process**:
-> High-performance, lock-free WireTap transport telemetry engine for Rust. Aggregates inter-service and external network connections and segregated information channels with cache-line padded atomics and branch-free power-of-two sampling. Periodically flushes snapshots to web-interface topology hub and syncs toggle state.
+> High-performance WireTap transport telemetry engine for Rust using RwLock-backed bounded registries and cache-line aligned atomic counters. Aggregates inter-service and external network connections, enforces cardinality bounds, isolates per-reporter remote snapshots with TTL expiration, and flushes to web-interface with M2M auth.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: calls) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_value]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Semantic helper to match Go LoadConfigWithLogger().*
@@ -47,7 +47,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicEdgeEntry]] (struct: defines_method)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|ChannelMetric]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|EdgeReport]] (struct: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestPayload]] (struct: belongs_to)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestPayload]] (struct: belongs_to) — *Replaces the authoritative snapshot for a single reporting process instance.*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestResponse]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|MAX_PAYLOAD_SUMMARY_BYTES]] (constant: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|REDACTED_ENC_TOKEN]] (constant: belongs_to)
@@ -60,20 +60,20 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|get_local_service_name]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|get_web_hub_url]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|is_enabled]] (function: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|merge_remote_snapshot]] (function: belongs_to)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|merge_remote_snapshot]] (function: belongs_to) — *the "_legacy_remote" bucket, upserting each edge key faithfully (including active_conns == 0).*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|normalize_service_id]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|post_ingest_once]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|record_event]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|record_event_with_conn_delta]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|reporter_loop]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|reset]] (function: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|sanitize_payload_summary]] (function: belongs_to) — *Global Telemetry State & Thread-Local Bitmask Sampling*
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|sanitize_payload_summary]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_enabled]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_local_service]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_local_service_name]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|set_web_hub_url]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|should_sample]] (function: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|snapshot]] (function: belongs_to) — *information channels with cache-line padded atomics and branch-free power-of-two sampling.*
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|snapshot]] (function: belongs_to) — *and external network connections, enforces cardinality bounds, isolates per-reporter*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|yaml_scalar_to_string]] (function: belongs_to)
 <!-- SYNC:END -->
 

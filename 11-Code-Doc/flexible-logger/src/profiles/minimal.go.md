@@ -25,7 +25,7 @@ tags:
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[flexible-logger/src/profiles/minimal.go.md|NewMinimalLogger]] (function: belongs_to) — *- Console output (Async)*
+- [[flexible-logger/src/profiles/minimal.go.md|NewMinimalLogger]] (function: belongs_to) — *- Console output (Async, 1024 buffer)*
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (calls)
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (same_package)
 <!-- SYNC:END -->

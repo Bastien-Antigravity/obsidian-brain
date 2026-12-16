@@ -14,11 +14,11 @@ tags:
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Error]] (method: calls)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls) — *Release decrements the reference count and returns the entry to the pool if 0.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: calls) — *Reset clears the LogEntry for reuse.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: calls) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: calls)

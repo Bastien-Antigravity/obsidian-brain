@@ -47,14 +47,14 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_apply_cli_overrides]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_apply_file_override]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_bridge_cb]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_check_and_add]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_check_and_add]] (function: belongs_to) — *Registers a callback for live configuration updates (Dynamic Fleet Config).*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_get_addr]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_is_wildcard]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_load_from_file]] (function: belongs_to) — *Full merge of all file data into self.data*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_load_public_key]] (function: belongs_to) — *Finds and loads scoped service or fleet public key into self.data['common']['public_key'].*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_normalize_ip]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_read_and_expand_yaml]] (function: belongs_to) — *Helper to read YAML file with environment variable expansion.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_sync_from_bridge]] (function: belongs_to) — *Pulls the full configuration state from the Go bridge into self.data.*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_sync_from_bridge]] (function: belongs_to) — *Pulls the full authoritative configuration snapshot from the Go bridge into self.data.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|close]] (function: belongs_to) — *Releases the underlying DistConf handle.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|common]] (function: belongs_to) — *Provides direct access to the 'common' configuration block.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|decrypt_secret]] (function: belongs_to)
@@ -77,7 +77,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|on_update]] (function: belongs_to) — *Deprecated: Use on_live_conf_update(). Semantic alias for backward compatibility.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|set_logger]] (function: belongs_to) — *Updates the logger after instantiation.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|share_config]] (function: belongs_to) — *Shares service configuration with the ecosystem.*
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|sync]] (function: belongs_to) — *Pulls the full configuration state from the Go bridge into self.data.*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|sync]] (function: belongs_to) — *Pulls the full authoritative configuration snapshot from the Go bridge into self.data.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|unmarshal_local]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|validate_unique_ports]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|version]] (function: belongs_to) — *Returns the dynamic semantic version of the microservice from VERSION.txt.*

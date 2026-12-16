@@ -14,7 +14,7 @@ tags:
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls) — *Release decrements the reference count and returns the entry to the pool if 0.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
 - [[flexible-logger/src/sink/sink_test.go.md|MockSerializer.Serialize]] (method: calls)
 - [[flexible-logger/src/sink/sink_test.go.md|sink_test.go]] (same_package)
@@ -35,6 +35,6 @@ tags:
 - [[flexible-logger/src/sink/writer.go.md|NewWriterSink]] (function: belongs_to)
 - [[flexible-logger/src/sink/writer.go.md|WriterSink.Close]] (method: belongs_to)
 - [[flexible-logger/src/sink/writer.go.md|WriterSink.Write]] (method: belongs_to)
-- [[flexible-logger/src/sink/writer.go.md|WriterSink]] (struct: belongs_to) — *WriterSink wraps an io.Writer (like a file or socket).*
-- [[flexible-logger/src/sink/writer.go.md|WriterSink]] (struct: defines_method) — *WriterSink wraps an io.Writer (like a file or socket).*
+- [[flexible-logger/src/sink/writer.go.md|WriterSink]] (struct: belongs_to)
+- [[flexible-logger/src/sink/writer.go.md|WriterSink]] (struct: defines_method)
 <!-- SYNC:END -->

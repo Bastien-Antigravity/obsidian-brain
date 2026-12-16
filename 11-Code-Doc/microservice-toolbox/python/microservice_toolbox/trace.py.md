@@ -17,7 +17,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|reset]] (function: calls) — *Clears all recorded edges (useful for unit tests).*
+- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|reset]] (function: calls) — *Clears all recorded local edges and remote reporter snapshots (useful for unit tests).*
 - [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|wiretap.py]] (same_package)
 - [[microservice-toolbox/rust/src/business/models.rs.md|decode]] (function: calls)
 - [[microservice-toolbox/rust/src/business/models.rs.md|encode]] (function: calls)

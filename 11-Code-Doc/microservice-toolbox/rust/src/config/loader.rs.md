@@ -49,7 +49,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_grpc_listen_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_public_ip]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: defines_method)
@@ -110,7 +110,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_grpc_listen_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local_tls_config]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_public_ip]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_rest_addr]] (method: belongs_to)

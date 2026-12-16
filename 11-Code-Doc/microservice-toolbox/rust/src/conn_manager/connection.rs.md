@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/connection.rs`.
 
 > **Essential Process**:
-> Represents a resilient, auto-reconnecting network connection with exponential backoff.
+> Represents a resilient, auto-reconnecting SafeSocket-backed network connection with exponential backoff, partial-write non-replay guards, full-duplex I/O, and WireTap per-connection SAFESOCKET telemetry.
 
 ## 🏗️ Architectural Context
 
@@ -36,7 +36,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/c
 - [[microservice-toolbox/rust/src/conn_manager/errors.rs.md|errors.rs]] (same_package)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.establish_connection]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.get_next_delay]] (method: calls)
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: calls) — *- Context-Aware Recovery: Unified error reporting via on_error.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: calls) — *NetworkManager handles reliable connection establishment with retries.*
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (same_package)
 - [[microservice-toolbox/rust/src/conn_manager/mod.rs.md|mod.rs]] (imports)
@@ -57,8 +57,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/c
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.swap_endpoint]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.update_endpoint]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.write]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: belongs_to) — *background reconnections if a network failure is detected during use.*
-- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: defines_method) — *background reconnections if a network failure is detected during use.*
+- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: belongs_to) — *automated recovery, full-duplex read/write separation, and WireTap telemetry.*
+- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: defines_method) — *automated recovery, full-duplex read/write separation, and WireTap telemetry.*
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (calls)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (same_package)

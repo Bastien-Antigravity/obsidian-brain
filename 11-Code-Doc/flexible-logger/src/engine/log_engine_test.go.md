@@ -34,7 +34,7 @@ tags:
 - [[flexible-logger/src/engine/log_engine_test.go.md|MockSink.GetWriteCount]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine_test.go.md|MockSink.IsClosed]] (method: defines_method)
 - [[flexible-logger/src/engine/log_engine_test.go.md|MockSink.Write]] (method: defines_method)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls) — *Release decrements the reference count and returns the entry to the pool if 0.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (imports)

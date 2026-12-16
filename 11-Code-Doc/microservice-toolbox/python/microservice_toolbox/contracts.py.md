@@ -35,7 +35,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|_extract_brace_body]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|build_contracts_envelope]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|display_address]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|extract_capnp_operations]] (function: belongs_to) — *Parses enum and struct declarations from raw .capnp IDL text.*
+- [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|extract_capnp_operations]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|extract_fastapi_operations]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|extract_proto_operations]] (function: belongs_to) — *Parses protobuf service and rpc declarations from raw .proto IDL text.*
 - [[microservice-toolbox/python/microservice_toolbox/contracts.py.md|from_dict]] (function: belongs_to)

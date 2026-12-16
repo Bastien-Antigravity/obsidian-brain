@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 
 > **Essential Process**:
-> Asynchronous channel-buffered sink decoupling caller execution from underlying I/O latency.
+> Asynchronous channel-buffered sink decoupling caller execution from underlying I/O latency. Failure policy: Drop-Newest + Throttled WARNING on buffer saturation; bounded drain timeout with fast abort on Close().
 
 ## 🏗️ Architectural Context
 
@@ -22,12 +22,12 @@ Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 - [[flexible-logger/src/error_handler/fallback_logger.go.md|ReportInternalError]] (function: calls) — *It formats the error as a LogEntry to maintain consistency.*
 - [[flexible-logger/src/error_handler/fallback_logger.go.md|fallback_logger.go]] (imports)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls) — *Release decrements the reference count and returns the entry to the pool if 0.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: calls) — *Must be called when passing the entry to an additional async consumer.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Close]] (method: defines_method)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: defines_method) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: defines_method)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: defines_method)
@@ -47,7 +47,7 @@ Automatically generated mirror for `flexible-logger/src/sink/async.go`.
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (calls)
 - [[flexible-logger/src/profiles/standard.go.md|standard.go]] (calls)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.Close]] (method: belongs_to)
-- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: belongs_to) — *by s.next.Write's deferred Release() while we are still processing it.*
+- [[flexible-logger/src/sink/async.go.md|AsyncSink.DroppedCount]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDrainTimeout]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropAlertInterval]] (method: belongs_to)
 - [[flexible-logger/src/sink/async.go.md|AsyncSink.SetDropNotifier]] (method: belongs_to)

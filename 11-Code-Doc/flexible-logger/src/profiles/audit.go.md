@@ -40,7 +40,7 @@ tags:
 - [[flexible-logger/cmd/test-log-server/connection_test.go.md|connection_test.go]] (imports)
 - [[flexible-logger/cmd/test-log-server/main.go.md|main.go]] (imports)
 - [[flexible-logger/cmd/test/main.go.md|main.go]] (imports)
-- [[flexible-logger/src/profiles/audit.go.md|NewAuditLogger]] (function: belongs_to) — *- Notif (Async)*
+- [[flexible-logger/src/profiles/audit.go.md|NewAuditLogger]] (function: belongs_to) — *- Notif (Local or Async Remote)*
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (calls)
 - [[flexible-logger/src/profiles/profiles_test.go.md|profiles_test.go]] (same_package)
 <!-- SYNC:END -->

@@ -21,8 +21,8 @@ Automatically generated mirror for `flexible-logger/src/sink/rolling_file_test.g
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[flexible-logger/src/sink/rolling_file.go.md|NewRollingFileWriter]] (function: calls) — *NewRollingFileWriter initializes a new RollingFileWriter.*
-- [[flexible-logger/src/sink/rolling_file.go.md|RollingFileWriter.Close]] (method: calls) — *Flush syncs buffered OS writes for the active log file to disk without closing it.*
-- [[flexible-logger/src/sink/rolling_file.go.md|RollingFileWriter.Write]] (method: calls) — *Write writes data to the current file, rotating beforehand if size exceeds maxBytes.*
+- [[flexible-logger/src/sink/rolling_file.go.md|RollingFileWriter.Close]] (method: calls)
+- [[flexible-logger/src/sink/rolling_file.go.md|RollingFileWriter.Write]] (method: calls)
 - [[flexible-logger/src/sink/rolling_file.go.md|rolling_file.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)

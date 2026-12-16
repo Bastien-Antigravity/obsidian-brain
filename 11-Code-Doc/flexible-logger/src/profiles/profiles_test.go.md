@@ -17,10 +17,10 @@ tags:
 - [[flexible-logger/src/engine/log_engine.go.md|LogEngine.Info]] (method: calls)
 - [[flexible-logger/src/engine/log_engine_test.go.md|log_engine_test.go]] (imports)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls) — *Release decrements the reference count and returns the entry to the pool if 0.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
-- [[flexible-logger/src/profiles/audit.go.md|NewAuditLogger]] (function: calls) — *- Notif (Async)*
+- [[flexible-logger/src/profiles/audit.go.md|NewAuditLogger]] (function: calls) — *- Notif (Local or Async Remote)*
 - [[flexible-logger/src/profiles/audit.go.md|audit.go]] (same_package)
 - [[flexible-logger/src/profiles/cloud_native.go.md|NewCloudLogger]] (function: calls) — *- Notif (Async)*
 - [[flexible-logger/src/profiles/cloud_native.go.md|cloud_native.go]] (same_package)
@@ -28,9 +28,9 @@ tags:
 - [[flexible-logger/src/profiles/devel.go.md|devel.go]] (same_package)
 - [[flexible-logger/src/profiles/high_perf.go.md|NewHighPerfLogger]] (function: calls) — *- Notif (Async)*
 - [[flexible-logger/src/profiles/high_perf.go.md|high_perf.go]] (same_package)
-- [[flexible-logger/src/profiles/minimal.go.md|NewMinimalLogger]] (function: calls) — *- Console output (Async)*
+- [[flexible-logger/src/profiles/minimal.go.md|NewMinimalLogger]] (function: calls) — *- Console output (Async, 1024 buffer)*
 - [[flexible-logger/src/profiles/minimal.go.md|minimal.go]] (same_package)
-- [[flexible-logger/src/profiles/no_lock.go.md|NewNoLockLogger]] (function: calls) — *- Notif (Async)*
+- [[flexible-logger/src/profiles/no_lock.go.md|NewNoLockLogger]] (function: calls)
 - [[flexible-logger/src/profiles/no_lock.go.md|no_lock.go]] (same_package)
 - [[flexible-logger/src/profiles/notif_logger.go.md|NewNotifLogger]] (function: calls) — *NewNotifLogger creates an asynchronous logger wired with LocalNotifier.*
 - [[flexible-logger/src/profiles/notif_logger.go.md|NotifLoggerWrapper.SetLocalNotifQueue]] (method: calls)

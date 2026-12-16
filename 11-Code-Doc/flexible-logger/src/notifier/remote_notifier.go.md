@@ -32,7 +32,7 @@ tags:
 - [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier.Notify]] (method: belongs_to)
 - [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier.serialize]] (method: belongs_to)
 - [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier.worker]] (method: belongs_to)
-- [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier]] (struct: belongs_to)
-- [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier]] (struct: defines_method)
+- [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier]] (struct: belongs_to) — *RemoteNotifier sends notifications to a remote NotifServer.*
+- [[flexible-logger/src/notifier/remote_notifier.go.md|RemoteNotifier]] (struct: defines_method) — *RemoteNotifier sends notifications to a remote NotifServer.*
 - [[flexible-logger/src/profiles/common.go.md|common.go]] (calls)
 <!-- SYNC:END -->

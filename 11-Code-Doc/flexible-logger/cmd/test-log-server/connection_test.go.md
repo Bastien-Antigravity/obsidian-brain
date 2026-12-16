@@ -17,7 +17,7 @@ tags:
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/profiles/audit.go.md|audit.go]] (imports)
 - [[flexible-logger/src/profiles/high_perf.go.md|NewHighPerfLogger]] (function: calls) — *- Notif (Async)*
-- [[flexible-logger/src/profiles/no_lock.go.md|NewNoLockLogger]] (function: calls) — *- Notif (Async)*
+- [[flexible-logger/src/profiles/no_lock.go.md|NewNoLockLogger]] (function: calls)
 - [[flexible-logger/src/test_utils/mock_server.go.md|StartMockServer]] (function: calls) — *It returns the assigned address (host:port) and a cleanup function to stop the server.*
 - [[flexible-logger/src/test_utils/mock_server.go.md|mock_server.go]] (imports)
 

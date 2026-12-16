@@ -13,16 +13,16 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: defines_method) — *Release decrements the reference count and returns the entry to the pool if 0.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: defines_method) — *Reset clears the LogEntry for reuse.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: defines_method) — *Must be called when passing the entry to an additional async consumer.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: defines_method)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: defines_method)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[flexible-logger/src/engine/log_engine.go.md|log_engine.go]] (calls)
 - [[flexible-logger/src/engine/log_engine_test.go.md|log_engine_test.go]] (calls)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: belongs_to) — *Release decrements the reference count and returns the entry to the pool if 0.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: belongs_to) — *Reset clears the LogEntry for reuse.*
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: belongs_to) — *Must be called when passing the entry to an additional async consumer.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Release]] (method: belongs_to)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: belongs_to)
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Retain]] (method: belongs_to)
 - [[flexible-logger/src/models/entry.go.md|LogEntry]] (struct: belongs_to) — *It is designed to be pooled to reduce allocations.*
 - [[flexible-logger/src/models/entry.go.md|LogEntry]] (struct: defines_method) — *It is designed to be pooled to reduce allocations.*
 - [[flexible-logger/src/models/entry_test.go.md|entry_test.go]] (calls)

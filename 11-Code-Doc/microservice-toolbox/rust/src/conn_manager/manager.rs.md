@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/manager.rs`.
 
 > **Essential Process**:
-> Manages polyglot inter-service network connections with lifecycle hooks and circuit breakers.
+> Manages polyglot inter-service network connections backed by SafeSocket (with X.509 TLS/mTLS parity via AppConfig), exponential backoff, and custom dialers.
 
 ## 🏗️ Architectural Context
 
@@ -28,7 +28,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/m
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.reconnect]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.set_stream]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.write]] (method: calls)
-- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: calls) — *background reconnections if a network failure is detected during use.*
+- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection]] (struct: calls) — *automated recovery, full-duplex read/write separation, and WireTap telemetry.*
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (same_package)
 - [[microservice-toolbox/rust/src/conn_manager/errors.rs.md|Error]] (enum: calls)
@@ -43,11 +43,11 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/m
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.establish_connection_raw]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.get_next_delay]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new]] (method: defines_method)
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_critical]] (method: defines_method) — *Infinite retries, aggressive backoff.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_performance]] (method: defines_method) — *Short timeouts, low delay, background reconnection.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_standard]] (method: defines_method) — *Limited retries, moderate backoff.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_all]] (method: defines_method) — *across the polyglot ecosystem.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_config]] (method: defines_method) — *NewWithConfig creates a manager configured with AppConfig capability resolution.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_critical]] (method: defines_method)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_performance]] (method: defines_method)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_standard]] (method: defines_method)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_all]] (method: defines_method)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_config]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|DefaultLogger.info]] (method: calls)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|Logger]] (trait: calls) — *Logger trait defines the standard interface for structured logging across the toolbox.*
@@ -59,7 +59,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/m
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (same_package)
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|ConnectionMode]] (enum: belongs_to) — *ConnectionMode defines how the manager handles the initial connection.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|ConnectionMode]] (enum: belongs_to) — *OnErrorHandler is a callback triggered on every connection attempt failure.*
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.connect]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.connect_blocking]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.connect_capability]] (method: belongs_to)
@@ -69,16 +69,16 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/m
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.establish_connection_raw]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.get_next_delay]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_critical]] (method: belongs_to) — *Infinite retries, aggressive backoff.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_performance]] (method: belongs_to) — *Short timeouts, low delay, background reconnection.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_standard]] (method: belongs_to) — *Limited retries, moderate backoff.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_all]] (method: belongs_to) — *across the polyglot ecosystem.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_config]] (method: belongs_to) — *NewWithConfig creates a manager configured with AppConfig capability resolution.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: belongs_to) — *- Context-Aware Recovery: Unified error reporting via on_error.*
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: defines_method) — *- Context-Aware Recovery: Unified error reporting via on_error.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_critical]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_performance]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_standard]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_all]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.new_with_config]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: belongs_to) — *NetworkManager handles reliable connection establishment with retries.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: defines_method) — *NetworkManager handles reliable connection establishment with retries.*
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|OptionalHandler]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|new_network_manager]] (function: belongs_to)
-- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|new_network_manager_with_all]] (function: belongs_to) — *NOTE: Matches NetworkManager::new_with_all argument count for polyglot parity.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|new_network_manager_with_all]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|new_network_manager_with_config]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|test_connect_capability_resolution]] (function: belongs_to)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|test_connect_non_blocking_returns_immediately]] (function: belongs_to)

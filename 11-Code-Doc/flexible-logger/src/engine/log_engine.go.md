@@ -49,7 +49,7 @@ Automatically generated mirror for `flexible-logger/src/engine/log_engine.go`.
 - [[flexible-logger/src/error_handler/fallback_logger.go.md|ReportInternalError]] (function: calls) — *It formats the error as a LogEntry to maintain consistency.*
 - [[flexible-logger/src/error_handler/fallback_logger.go.md|fallback_logger.go]] (imports)
 - [[flexible-logger/src/interfaces/sink.go.md|sink.go]] (imports)
-- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: calls) — *Reset clears the LogEntry for reuse.*
+- [[flexible-logger/src/models/entry.go.md|LogEntry.Reset]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level.String]] (method: calls)
 - [[flexible-logger/src/models/level.go.md|Level]] (struct: calls) — *Level defines log levels*
 - [[flexible-logger/src/models/notif_message.go.md|notif_message.go]] (imports)
