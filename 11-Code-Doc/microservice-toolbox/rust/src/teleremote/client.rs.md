@@ -25,7 +25,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/teleremote/cli
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/go/pkg/teleremote/grpc_client/teleremote.pb.go.md|ComponentMessage]] (struct: calls) — *A message sent from the external component/service to the Bot*
 - [[microservice-toolbox/go/pkg/teleremote/grpc_client/teleremote.pb.go.md|Registration]] (struct: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: calls) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: calls)
