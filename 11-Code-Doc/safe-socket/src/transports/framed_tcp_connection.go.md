@@ -19,10 +19,10 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: defines_method) — *Check Buffer Size BEFORE consuming header*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: defines_method)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: defines_method)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: defines_method) — *Caller must hold s.readMu. On partial-header timeout, buffered prefix bytes stay*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.ReadMessage]] (method: defines_method)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: defines_method)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: defines_method) — *can never desynchronize the stream.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.RemoteAddr]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetIdleTimeout]] (method: defines_method)
@@ -31,7 +31,7 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadBuffer]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: defines_method)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: defines_method) — *SetWriteBuffer sets the size of the operating system's transmit buffer.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshReadDeadline]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshWriteDeadline]] (method: defines_method)
@@ -45,10 +45,10 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (calls)
 - [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (same_package)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: belongs_to) — *Check Buffer Size BEFORE consuming header*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: belongs_to)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: belongs_to)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: belongs_to) — *Caller must hold s.readMu. On partial-header timeout, buffered prefix bytes stay*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.ReadMessage]] (method: belongs_to)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: belongs_to)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: belongs_to) — *can never desynchronize the stream.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.RemoteAddr]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetIdleTimeout]] (method: belongs_to)
@@ -57,7 +57,7 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadBuffer]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteBuffer]] (method: belongs_to)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: belongs_to) — *SetWriteBuffer sets the size of the operating system's transmit buffer.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.SetWriteDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshReadDeadline]] (method: belongs_to)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.refreshWriteDeadline]] (method: belongs_to)

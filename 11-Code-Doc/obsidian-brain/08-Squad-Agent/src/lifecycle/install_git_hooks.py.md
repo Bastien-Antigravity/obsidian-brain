@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py`.
 
 > **Essential Process**:
-> Installs pre-commit, pre-push, post-commit, and post-merge git hooks inside the vault's resolved Git hooks directory (supporting standard repositories and Git submodules).
+> Installs fleet-wide pre-commit, pre-push (with Raw-Push Guard), and vault post-commit/post-merge Git hooks across obsidian-brain and all repositories listed in inventory.json.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -28,7 +28,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_hooks]] (function: belongs_to) — *Writes and enables pre-commit, pre-push, post-commit, and post-merge Git hooks.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_hooks]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|main]] (function: belongs_to)
 <!-- SYNC:END -->
 

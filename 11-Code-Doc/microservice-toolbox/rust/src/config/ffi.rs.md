@@ -19,7 +19,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/ffi.rs`
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (same_package)
 
 ### 🔌 Consumers (Inbound)

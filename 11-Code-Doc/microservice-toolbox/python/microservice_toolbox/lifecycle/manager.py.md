@@ -26,7 +26,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/__init__.py.md|__init__.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|LifecycleManager]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|__init__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|execute_cleanups]] (function: belongs_to) — *Executes registered cleanups in reverse order (LIFO) with per-hook timeout parity.*
+- [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|execute_cleanups]] (function: belongs_to) — *Executes registered cleanups in reverse order (LIFO) with cooperative cancel tokens.*
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|new_manager]] (function: belongs_to) — *Creates a new lifecycle manager with default logging and bounded hook timeout.*
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|new_manager_with_logger]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/lifecycle/manager.py.md|register]] (function: belongs_to) — *Adds a cleanup function to the shutdown list safely under lock.*

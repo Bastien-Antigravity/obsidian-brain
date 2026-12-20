@@ -21,7 +21,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/m
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/go/pkg/conn_manager/manager.go.md|OnErrorHandler]] (struct: calls) — *msg: a descriptive message providing additional context.*
 - [[microservice-toolbox/python/microservice_toolbox/logger/models.py.md|from_str]] (function: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: calls) — *Loads and merges configuration data based on the provided profile.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.current_endpoint]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.get_endpoint]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.new_with_endpoint]] (method: calls)

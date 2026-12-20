@@ -28,7 +28,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_local]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_value]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (imports)
 - [[microservice-toolbox/rust/src/config/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicChannelEntry.new]] (method: defines_method)
@@ -47,7 +47,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/wiretap/mod.rs
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|AtomicEdgeEntry]] (struct: defines_method)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|ChannelMetric]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|EdgeReport]] (struct: belongs_to)
-- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestPayload]] (struct: belongs_to) — *Replaces the authoritative snapshot for a single reporting process instance.*
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestPayload]] (struct: belongs_to) — *Keys by unique instance_id (falling back to service_id / reporter) and enforces MAX_REPORTERS.*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|IngestResponse]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|MAX_PAYLOAD_SUMMARY_BYTES]] (constant: belongs_to)
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|REDACTED_ENC_TOKEN]] (constant: belongs_to)

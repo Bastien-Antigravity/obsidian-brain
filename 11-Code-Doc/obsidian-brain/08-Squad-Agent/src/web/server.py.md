@@ -32,7 +32,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/web/server
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|_STATIC_DIR]] (constant: belongs_to) — *Mount static files (MFE script)*
+- [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|_STATIC_DIR]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|init_routes]] (function: belongs_to) — *Dynamically initializes and registers squad REST routes.*
 - [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|register_mfe_with_web_interface]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/web/server.py.md|start_async_server]] (function: belongs_to) — *Launches the uvicorn web server and starts the auto-registration daemon thread.*

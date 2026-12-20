@@ -29,7 +29,7 @@ Automatically generated mirror for `safe-socket/safesock/python/safesocket/conne
 - [[safe-socket/safesock/python/safesocket/bridge.py.md|bridge.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/bridge.py.md|bridge.py]] (same_package)
 - [[safe-socket/safesock/python/safesocket/bridge.py.md|get_last_error]] (function: calls) — *Retrieves the thread-local error message from libsafesocket.*
-- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: calls) — *Base exception for SafeSocket operations.*
+- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: calls)
 - [[safe-socket/safesock/python/safesocket/errors.py.md|errors.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/errors.py.md|errors.py]] (same_package)
 

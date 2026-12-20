@@ -54,9 +54,9 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/bas
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_SANDBOX_SHELL_META_CHARS]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_SCRUBBED_SUBPROCESS_SECRETS]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_audit_written_file]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_audit_written_file]] (function: belongs_to) — *Runs ComplianceAuditor on newly written/edited source and manifest files and formats feedback.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_compile_active_instruction]] (function: belongs_to) — *Compiles system instruction with dynamic task_context details when active.*
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_execute_sandboxed_command]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_execute_sandboxed_command]] (function: belongs_to) — *Executes strictly allowlisted test/check binaries with shell=False inside the worktree jail.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_fetch_history]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_fold_generic_code]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_fold_python_code]] (function: belongs_to)
@@ -66,7 +66,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/bas
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_init_genai_client]] (function: belongs_to) — *Initialises or updates the Google GenAI Client with active credentials.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_is_valid_domain_workspace]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_load_system_prompt]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_parse_extra_workspaces_env]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_parse_extra_workspaces_env]] (function: belongs_to) — *Task-isolated active cross-brain context dictionary (race-free across concurrent async turns).*
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_publish_agent_response]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_read_optional_text]] (function: belongs_to) — *Directly reads an optional text file without a TOCTOU pre-check.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_refresh_llm_config]] (function: belongs_to) — *Dynamically re-reads LLM configuration from config capability or environment for live hot-reload.*

@@ -34,7 +34,7 @@ Automatically generated mirror for `safe-socket/safesock/python/safesocket/safes
 - [[safe-socket/safesock/python/safesocket/connection.py.md|SafeSocketConnection]] (class: calls) — *Represents an active connection returned by accept().*
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (same_package)
-- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: calls) — *Base exception for SafeSocket operations.*
+- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: calls)
 - [[safe-socket/safesock/python/safesocket/errors.py.md|errors.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/errors.py.md|errors.py]] (same_package)
 - [[safe-socket/safesock/python/safesocket/models.py.md|SocketConfig]] (class: calls)

@@ -47,7 +47,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_apply_cli_overrides]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_apply_file_override]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_bridge_cb]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_check_and_add]] (function: belongs_to) — *Registers a callback for live configuration updates (Dynamic Fleet Config).*
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_check_and_add]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_get_addr]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_is_wildcard]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|_load_from_file]] (function: belongs_to) — *Full merge of all file data into self.data*

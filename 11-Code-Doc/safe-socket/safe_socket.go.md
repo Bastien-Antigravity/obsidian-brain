@@ -51,12 +51,12 @@ Automatically generated mirror for `safe-socket/safe_socket.go`.
 - [[safe-socket/safe_socket.go.md|ResolveHybridTimeouts]] (function: belongs_to) — *ResolveHybridTimeouts returns the canonical (Deadline, HeartbeatInterval) pair for a transport & mode.*
 - [[safe-socket/safe_socket.go.md|SetTelemetryEnabled]] (function: belongs_to) — *SetTelemetryEnabled atomically enables or disables real-time connection tracking across safe-socket.*
 - [[safe-socket/safe_socket.go.md|SetTelemetryHook]] (function: belongs_to) — *SetTelemetryHook atomically registers or clears the non-blocking telemetry callback.*
-- [[safe-socket/safe_socket.go.md|TelemetryEventAccept]] (constant: belongs_to) — *3. Try peeling Heartbeat wrapper*
-- [[safe-socket/safe_socket.go.md|TelemetryEventConnect]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TelemetryEventAccept]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TelemetryEventConnect]] (constant: belongs_to) — *1. Try HandshakeConnection (TCP/SHM Handshake)*
 - [[safe-socket/safe_socket.go.md|TelemetryEventDisconnect]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventRead]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TelemetryEventWrite]] (constant: belongs_to)
-- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to)
+- [[safe-socket/safe_socket.go.md|TransportFramedTCP]] (constant: belongs_to) — *Telemetry Switch & Hook Exports (Lock-Free Atomic)*
 - [[safe-socket/safe_socket.go.md|TransportSHM]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|TransportUDP]] (constant: belongs_to)
 - [[safe-socket/safe_socket.go.md|WrapConnectionWithTelemetry]] (function: belongs_to) — *or wraps it with TelemetryConnection if telemetry is enabled.*

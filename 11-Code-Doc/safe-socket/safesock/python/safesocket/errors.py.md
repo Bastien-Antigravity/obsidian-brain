@@ -27,7 +27,7 @@ Automatically generated mirror for `safe-socket/safesock/python/safesocket/error
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (calls)
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (same_package)
-- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: belongs_to) — *Base exception for SafeSocket operations.*
+- [[safe-socket/safesock/python/safesocket/errors.py.md|SafeSocketError]] (class: belongs_to)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (calls)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (imports)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (same_package)

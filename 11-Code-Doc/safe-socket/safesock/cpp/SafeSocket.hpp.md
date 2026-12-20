@@ -38,7 +38,7 @@ Automatically generated mirror for `safe-socket/safesock/cpp/SafeSocket.hpp`.
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.receive]] (method: defines_method)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.send]] (method: defines_method)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_deadline]] (method: defines_method)
-- [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_idle_timeout]] (method: defines_method)
+- [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_idle_timeout]] (method: defines_method) — *Disable copy*
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.SafeSocketConnection]] (method: defines_method)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.close]] (method: defines_method)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.getLastError]] (method: defines_method)
@@ -60,7 +60,7 @@ Automatically generated mirror for `safe-socket/safesock/cpp/SafeSocket.hpp`.
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.receive]] (method: belongs_to)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.send]] (method: belongs_to)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_deadline]] (method: belongs_to)
-- [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_idle_timeout]] (method: belongs_to)
+- [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocket.set_idle_timeout]] (method: belongs_to) — *Disable copy*
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.SafeSocketConnection]] (method: belongs_to)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.close]] (method: belongs_to)
 - [[safe-socket/safesock/cpp/SafeSocket.hpp.md|SafeSocketConnection.getLastError]] (method: belongs_to)

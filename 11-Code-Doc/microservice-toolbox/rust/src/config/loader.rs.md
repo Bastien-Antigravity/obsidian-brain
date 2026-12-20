@@ -23,7 +23,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/python/microservice_toolbox/logger/models.py.md|from_str]] (function: calls)
 - [[microservice-toolbox/python/microservice_toolbox/serializers/serializer.py.md|T]] (constant: calls)
 - [[microservice-toolbox/rust/src/config/args.rs.md|ToolboxArgs.parse_cli_args]] (method: calls)
-- [[microservice-toolbox/rust/src/config/args.rs.md|ToolboxArgs]] (struct: calls) — *internal network-aware resolution in dynamic container environments.*
+- [[microservice-toolbox/rust/src/config/args.rs.md|ToolboxArgs]] (struct: calls)
 - [[microservice-toolbox/rust/src/config/args.rs.md|args.rs]] (imports)
 - [[microservice-toolbox/rust/src/config/args.rs.md|args.rs]] (same_package)
 - [[microservice-toolbox/rust/src/config/ffi.rs.md|DistConfLib]] (struct: calls)
@@ -33,15 +33,15 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/ffi.rs.md|to_rust_string]] (function: calls) — ** After calling this function, `c_ptr` must not be used again.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_cli_overrides]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_file_override]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.common]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: defines_method) — *Parity with Go's UnmarshalLocal.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.default]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.extract_local_tls_config]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: defines_method) — *Loads and merges configuration data based on the provided profile.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_addr]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_bridge_error]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: defines_method)
@@ -70,8 +70,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync_from_bridge]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: defines_method) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: defines_method)
 - [[microservice-toolbox/rust/src/config/merger.rs.md|merger.rs]] (imports)
 - [[microservice-toolbox/rust/src/config/mod.rs.md|mod.rs]] (imports)
@@ -94,15 +94,15 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/ffi.rs.md|ffi.rs]] (same_package)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_cli_overrides]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.apply_file_override]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.bridge_handle]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.common]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.decrypt_secret_by_handle]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: belongs_to) — *Parity with Go's UnmarshalLocal.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.deep_merge]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.default]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.drop]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.extract_local_tls_config]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: belongs_to) — *Loads and merges configuration data based on the provided profile.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_addr]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_bridge_error]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_capability]] (method: belongs_to)
@@ -131,10 +131,10 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.sync_from_bridge]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.unmarshal_local]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: belongs_to)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.validate_unique_ports]] (method: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: defines_method)
-- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: belongs_to) — *Semantic helper to match Go LoadConfigWithLogger().*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.is_empty]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig.should_verify_client]] (method: belongs_to)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: belongs_to) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*
 - [[microservice-toolbox/rust/src/config/loader.rs.md|LocalTLSConfig]] (struct: defines_method) — *Precedence: `local.<service_key>.tls` (exact, then '-'/'_' normalized) -> `local.tls`.*

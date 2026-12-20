@@ -18,7 +18,7 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py`.
 
 > **Essential Process**:
-> TaskDecomposer — Deterministic Complexity Gate and Micro-Task Splitter for the AI Squad. Evaluates incoming user prompts across blast radius (file count), architectural layer span, polyglot scope, and action density to prevent context drift on fast models (e.g., gemini-3.8-flash).
+> TaskDecomposer — Graph-Backed Proportional Complexity Gate and Verification Planner for the AI Squad. Evaluates incoming user prompts across file scope, Tier 0-2 shared library blast radius, code-graph inbound consumer counts, architectural layer span, and polyglot scope, recommending the appropriate operational mode and explicit Zone-1 verification contract.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -32,8 +32,8 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/task_d
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|TaskDecomposer]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|decompose_request]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|evaluate_complexity]] (function: belongs_to) — *Computes a deterministic complexity breakdown for a user request.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: belongs_to) — *Formats the decomposition result as an actionable markdown directive for the LLM context.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|evaluate_complexity]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: belongs_to)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

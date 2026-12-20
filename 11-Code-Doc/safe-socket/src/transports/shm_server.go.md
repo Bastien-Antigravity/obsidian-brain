@@ -20,7 +20,7 @@ Automatically generated mirror for `safe-socket/src/transports/shm_server.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: calls)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: calls) — *Caller must hold s.readMu. On partial-header timeout, buffered prefix bytes stay*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
 - [[safe-socket/src/transports/shm_connection.go.md|NewShmTransport]] (function: calls)
 - [[safe-socket/src/transports/shm_connection.go.md|ShmTransport.newSessionHandle]] (method: calls)

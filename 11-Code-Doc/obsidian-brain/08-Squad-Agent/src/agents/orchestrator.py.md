@@ -29,7 +29,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/orc
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|oracle.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|TaskDecomposer]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: calls) — *Formats the decomposition result as an actionable markdown directive for the LLM context.*
+- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|task_decomposer.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
