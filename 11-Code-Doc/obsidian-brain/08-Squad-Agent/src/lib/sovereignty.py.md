@@ -32,8 +32,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/sovere
 - [[obsidian-brain/08-Squad-Agent/src/auditing/brain_health_audit.py.md|brain_health_audit.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/close_mission.py.md|close_mission.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/close_mission.py.md|close_mission.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|Sovereignty]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|_index_workspace]] (function: belongs_to)

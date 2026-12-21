@@ -68,8 +68,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/orches
 - [[obsidian-brain/08-Squad-Agent/src/fleet/convert_agents.py.md|convert_agents.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|fix_feats.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fix_feats.py.md|fix_feats.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|fleet_init_update.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_init_update.py.md|fleet_init_update.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_refresh.py.md|fleet_refresh.py]] (calls)
