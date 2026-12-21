@@ -20,18 +20,20 @@ tags:
 - [[universal-logger/src/bootstrap/unilog.go.md|InitWithOptions]] (function: calls) — *It supports dependency injection (ExistingConfig) and specialized metadata.*
 - [[universal-logger/src/bootstrap/unilog.go.md|Init]] (function: calls) — *existingConfig: OPTIONAL. If provided, the logger will use this configuration instance instead of creating a new one.*
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (same_package)
-- [[universal-logger/src/bootstrap/unilog_test.go.md|setupIsolatedBootstrapConfig]] (function: calls)
-- [[universal-logger/src/bootstrap/unilog_test.go.md|unilog_test.go]] (same_package)
-- [[universal-logger/src/utils/notif_message.go.md|notif_message.go]] (imports)
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Error]] (method: calls) — *Error logs a message at Error level.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Info]] (method: calls) — *Info logs a message at Info level.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Log]] (method: calls) — *Log logs a message at a specific level.*
+- [[universal-logger/src/logger/logger_handler.go.md|UniLog.Warning]] (method: calls) — *Warning logs a message at Warning level.*
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer.GetLastMessage]] (method: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer.Stop]] (method: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer.acceptLoop]] (method: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer.handleConnection]] (method: belongs_to)
-- [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer]] (struct: belongs_to) — *MockServer simulates a remote service using the safe-socket library.*
-- [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer]] (struct: defines_method) — *MockServer simulates a remote service using the safe-socket library.*
+- [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer]] (struct: belongs_to)
+- [[universal-logger/src/bootstrap/resilience_test.go.md|MockServer]] (struct: defines_method)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|NewMockServerOnPort]] (function: belongs_to) — *NewMockServerOnPort creates a MockServer bound to a specific port.*
 - [[universal-logger/src/bootstrap/resilience_test.go.md|NewMockServer]] (function: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|TestFullEcosystemResilience]] (function: belongs_to)
+- [[universal-logger/src/bootstrap/resilience_test.go.md|TestLibUnilogHeaderParity]] (function: belongs_to) — *the hardened lifecycle, allocator, config, and callback exports.*
 <!-- SYNC:END -->

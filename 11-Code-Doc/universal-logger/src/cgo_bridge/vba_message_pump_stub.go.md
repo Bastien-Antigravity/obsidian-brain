@@ -13,11 +13,10 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.isStopping]] (method: calls)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (calls)
-- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (same_package)
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|UniLog_RegisterVBAWindow]] (function: belongs_to) — *export UniLog_RegisterVBAWindow*
-- [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|dispatchConfigurationUpdate]] (function: belongs_to) — *update on non-Windows platforms (Standard FFI Callback only).*
+- [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|dispatchConfigurationUpdate]] (function: belongs_to) — *to registered single-arg and handle-aware FFI callbacks.*
 <!-- SYNC:END -->

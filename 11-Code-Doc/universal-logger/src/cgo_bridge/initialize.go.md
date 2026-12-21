@@ -14,19 +14,45 @@ tags:
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/src/bootstrap/unilog.go.md|Init]] (function: calls) — *existingConfig: OPTIONAL. If provided, the logger will use this configuration instance instead of creating a new one.*
-- [[universal-logger/src/bootstrap/unilog_test.go.md|unilog_test.go]] (imports)
+- [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.closeAndWait]] (method: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.isStopping]] (method: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.release]] (method: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.release]] (method: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.retain]] (method: defines_method)
+- [[universal-logger/src/config/config_handler.go.md|DistConfig.Close]] (method: calls) — *Close detaches any multiplexed subscriber hub and closes the underlying configuration instance.*
 - [[universal-logger/src/config/config_handler.go.md|config_handler.go]] (imports)
-- [[universal-logger/src/interfaces/models.go.md|models.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|distconf_bridge.go]] (calls)
-- [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|distconf_bridge.go]] (same_package)
+- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (calls)
+- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (same_package)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.closeAndWait]] (method: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.isStopping]] (method: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.release]] (method: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: defines_method)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: belongs_to) — *export UniLog_Close*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_FreeString]] (function: belongs_to) — *export UniLog_FreeString*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: belongs_to) — *export UniLog_Init*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|acquireSession]] (function: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|closeSession]] (function: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.release]] (method: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.retain]] (method: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|init]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|main]] (function: belongs_to)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|sanitizeFFIString]] (function: belongs_to) — *sanitizeFFIString cleans C strings coming across the frontier*
-- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
-- [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|newConfigLease]] (function: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|newFacadeSession]] (function: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|registerFacadeSession]] (function: belongs_to)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|sanitizeFFIString]] (function: belongs_to) — *sanitizeFFIString cleans C strings coming across the frontier.*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|sessionClosingBit]] (constant: belongs_to)
+- [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (calls)
+- [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (same_package)
+- [[universal-logger/src/cgo_bridge/notif_callback.go.md|notif_callback.go]] (calls)
+- [[universal-logger/src/cgo_bridge/notif_callback.go.md|notif_callback.go]] (same_package)
+- [[universal-logger/src/cgo_bridge/vba_message_pump.go.md|vba_message_pump.go]] (calls)
+- [[universal-logger/src/cgo_bridge/vba_message_pump.go.md|vba_message_pump.go]] (same_package)
+- [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (calls)
+- [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (same_package)
 <!-- SYNC:END -->
