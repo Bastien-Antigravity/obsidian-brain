@@ -47,8 +47,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/worksp
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|unregister_workspace]] (function: belongs_to) — *Unregisters a domain workspace. Refuses to unregister primary 'obsidian-brain'.*
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|rest_handler.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|rest_handler.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|tools.py]] (calls)

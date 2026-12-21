@@ -27,7 +27,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/wa
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/rest/rest_handler.py.md|rest_handler.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|UnifiedWatcher]] (class: belongs_to) — *Observer-based file watcher that monitors all registered workspaces.*
 - [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|_accepts_brain_id]] (function: belongs_to) — *Checks whether a callback explicitly declares a 'brain_id' keyword parameter.*

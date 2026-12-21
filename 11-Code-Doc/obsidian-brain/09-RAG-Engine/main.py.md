@@ -12,13 +12,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/main.py`.
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/09-RAG-Engine/src/bootstrap/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|RAGControllerImpl]] (class: calls) — *Standardized controller implementation for RAG operations.*
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|build_index]] (function: calls) — *Triggers index rebuild (automatically toggles Watcher -> Indexing -> Watcher).*
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|controller.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|index_directory]] (function: calls) — *Indexes directory/microservice repository.*
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|index_file]] (function: calls) — *Indexes a single file.*
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|reset_index]] (function: calls) — *Resets all database layers.*
-- [[obsidian-brain/09-RAG-Engine/src/core/controller.py.md|sync_docs]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|runners.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|start_visualizer]] (function: calls) — *Helper to start visualizer.*
 - [[obsidian-brain/09-RAG-Engine/src/core/server.py.md|server.py]] (imports)
