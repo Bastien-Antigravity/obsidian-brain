@@ -13,10 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|IS_MAC]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|get_native_config]] (function: calls)
-- [[docker-deployment/scripts/operations.py.md|check_debloat_prerequisites]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|MODES_DIR]] (constant: belongs_to)
@@ -36,5 +33,4 @@ tags:
 - [[docker-deployment/modes/local/ide/setup_ide.py.md|setup_antigravity_ide]] (function: belongs_to)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (calls)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (imports)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 <!-- SYNC:END -->

@@ -47,8 +47,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/memory
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|clear]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|delete_by_brain]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|retrieve]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|sovereignty.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|sovereignty.py]] (same_package)
 <!-- SYNC:END -->

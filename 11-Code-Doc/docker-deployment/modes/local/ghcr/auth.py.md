@@ -13,10 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|IS_MAC]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|encrypt_secret_rsa]] (function: calls) — *Encrypt a secret string using the external RSA public key.*
-- [[docker-deployment/scripts/common.py.md|ensure_docker_daemon]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/ghcr/auth.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*
@@ -29,5 +26,4 @@ tags:
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|publisher.py]] (calls)
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|publisher.py]] (imports)
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|publisher.py]] (same_package)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 <!-- SYNC:END -->

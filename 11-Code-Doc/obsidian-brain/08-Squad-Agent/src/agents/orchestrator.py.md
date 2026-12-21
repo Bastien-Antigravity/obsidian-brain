@@ -23,7 +23,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/orc
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|publish]] (function: calls) — *Records outgoing agent payloads published during evaluation.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|TaskDecomposer]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|task_decomposer.py]] (imports)

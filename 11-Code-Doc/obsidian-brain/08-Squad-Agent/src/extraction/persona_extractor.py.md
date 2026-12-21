@@ -24,9 +24,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/extraction
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_logger]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/extraction/persona_extractor.py.md|GoExtractor]] (class: belongs_to)

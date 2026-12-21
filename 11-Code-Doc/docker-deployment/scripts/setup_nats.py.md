@@ -24,9 +24,6 @@ Automatically generated mirror for `docker-deployment/scripts/setup_nats.py`.
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/infra.py.md|infra.py]] (calls)
-- [[docker-deployment/scripts/operations.py.md|operations.py]] (calls)
-- [[docker-deployment/scripts/operations.py.md|operations.py]] (imports)
-- [[docker-deployment/scripts/operations.py.md|operations.py]] (same_package)
 - [[docker-deployment/scripts/setup_nats.py.md|NATS_VERSION]] (constant: belongs_to)
 - [[docker-deployment/scripts/setup_nats.py.md|detect_platform_target]] (function: belongs_to)
 - [[docker-deployment/scripts/setup_nats.py.md|download_and_install_nats]] (function: belongs_to)

@@ -21,8 +21,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/missi
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|setup_terminal]] (function: calls) — *Standardizes stdout terminal output encoding to UTF-8 on Windows and POSIX systems.*
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/core/mission_help.py.md|MissionHelper]] (class: belongs_to)

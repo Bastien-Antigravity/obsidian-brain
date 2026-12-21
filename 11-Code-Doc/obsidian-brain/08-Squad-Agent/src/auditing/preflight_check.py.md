@@ -32,9 +32,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/p
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_version.py.md|fleet_version.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_version.py.md|inspect_repo_version]] (function: calls) — *Inspects VERSION.txt and AI-Project-DNA.md within a repository directory.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_version.py.md|resolve_target_repos]] (function: calls) — *Resolves target repositories to operate on.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|setup_terminal]] (function: calls) — *Standardizes stdout terminal output encoding to UTF-8 on Windows and POSIX systems.*
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/preflight_check.py.md|SUBMODULE_MAP]] (constant: belongs_to)

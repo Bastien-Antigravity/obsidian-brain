@@ -20,10 +20,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/crypto
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|CryptoAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|TLSAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/infra.py.md|infra.py]] (calls)

@@ -31,8 +31,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/deb
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|generate_safe_by_design_markdown]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|run_debloat_audit]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/agents/debloatsentinel.py.md|DebloatSentinelAgent]] (class: belongs_to)

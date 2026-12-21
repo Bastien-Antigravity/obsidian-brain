@@ -20,7 +20,7 @@ Automatically generated mirror for `docker-deployment/modes/local/branch.py`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/branch.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*
@@ -32,7 +32,6 @@ Automatically generated mirror for `docker-deployment/modes/local/branch.py`.
 - [[docker-deployment/modes/local/run.py.md|run.py]] (calls)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (imports)
 - [[docker-deployment/modes/local/run.py.md|run.py]] (same_package)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

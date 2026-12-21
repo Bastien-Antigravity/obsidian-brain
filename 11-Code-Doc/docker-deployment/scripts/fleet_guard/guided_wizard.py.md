@@ -20,8 +20,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/guided
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|common.py]] (imports)
-- [[docker-deployment/scripts/common.py.md|flush_stdin]] (function: calls) — *Flush pending input characters from console and sys.stdin buffer.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|audit_tls_certs]] (function: calls)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (same_package)
@@ -34,7 +32,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/guided
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|heal_all_ecosystem_links]] (function: calls) — *Repair all standalone.yaml and inventory.json links across the workspace.*
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|Colors]] (class: belongs_to)

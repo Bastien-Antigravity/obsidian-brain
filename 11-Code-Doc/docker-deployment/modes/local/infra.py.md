@@ -13,20 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|EXE_EXT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|IS_LINUX]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|IS_MAC]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|audit_timescale_container_volume]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|ensure_docker_daemon]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|flush_stdin]] (function: calls) — *Flush pending input characters from console and sys.stdin buffer.*
-- [[docker-deployment/scripts/common.py.md|get_docker_compose_cmd]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_native_config]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_service_ip]] (function: calls) — *Dynamically resolve host/IP for a service respecting env and native.yaml.*
-- [[docker-deployment/scripts/common.py.md|get_service_port]] (function: calls) — *Dynamically get listening port for a service, respecting env overrides and native.yaml.*
-- [[docker-deployment/scripts/common.py.md|is_port_listening]] (function: calls) — *Check if a TCP port is actively listening and accepting connections.*
-- [[docker-deployment/scripts/common.py.md|wait_for_port]] (function: calls) — *Poll a TCP port until it begins accepting connections or timeout expires.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|IS_WINDOWS]] (constant: calls)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|decrypt_rsa]] (function: calls) — *Decrypt an ENC(...) ciphertext string using the RSA private key.*

@@ -20,9 +20,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/git_ve
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|RepoAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet_guard/__init__.py.md|__init__.py]] (imports)

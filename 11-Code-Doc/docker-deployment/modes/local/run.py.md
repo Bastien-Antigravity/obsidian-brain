@@ -25,17 +25,6 @@ tags:
 - [[docker-deployment/modes/local/infra.py.md|ensure_infrastructure_local]] (function: calls)
 - [[docker-deployment/modes/local/infra.py.md|infra.py]] (imports)
 - [[docker-deployment/modes/local/infra.py.md|infra.py]] (same_package)
-- [[docker-deployment/scripts/common.py.md|EXE_EXT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|ensure_keys_exist]] (function: calls) — *Ensure RSA 2048-bit keys exist, respecting BASTIEN_PRIVATE_KEY_PATH, /etc/bastien/, or ~/.bastien/keys/.*
-- [[docker-deployment/scripts/common.py.md|flush_stdin]] (function: calls) — *Flush pending input characters from console and sys.stdin buffer.*
-- [[docker-deployment/scripts/common.py.md|get_native_config]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_service_ip]] (function: calls) — *Dynamically resolve host/IP for a service respecting env and native.yaml.*
-- [[docker-deployment/scripts/common.py.md|get_service_port]] (function: calls) — *Dynamically get listening port for a service, respecting env overrides and native.yaml.*
-- [[docker-deployment/scripts/operations.py.md|ensure_fleet_cloned]] (function: calls) — *Check and clone missing ecosystem repositories into WORKSPACE_ROOT.*
-- [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
-- [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with graceful SIGTERM drain before SIGKILL escalation.*
-- [[docker-deployment/scripts/operations.py.md|verify_native_artifacts]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/__init__.py.md|__init__.py]] (imports)
@@ -43,6 +32,5 @@ tags:
 - [[docker-deployment/modes/local/run.py.md|MODES_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/local/run.py.md|SCRIPTS_DIR]] (constant: belongs_to)
 - [[docker-deployment/modes/local/run.py.md|run_mode_local]] (function: belongs_to)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 - [[docker-deployment/scripts/mode_local.py.md|mode_local.py]] (calls)
 <!-- SYNC:END -->

@@ -24,10 +24,9 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/__init
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/git_verifier.py.md|git_verifier.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (imports)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

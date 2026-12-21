@@ -26,11 +26,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/switc
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|MODES]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|_atomic_write_text]] (function: belongs_to) — *Writes UTF-8 content to a sibling .tmp file, fsyncs, and atomically replaces target.*
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|apply_mode_protocol]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|get_mode_choice_interactive]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|main]] (function: belongs_to) — *Entry point for standalone execution.*
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

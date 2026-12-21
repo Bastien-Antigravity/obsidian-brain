@@ -23,10 +23,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/cohere
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|decrypt_rsa]] (function: calls) — *Decrypt an ENC(...) ciphertext string using the RSA private key.*
-- [[docker-deployment/scripts/fleet_guard/models.py.md|CoherenceAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|PortAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet_guard/__init__.py.md|__init__.py]] (imports)

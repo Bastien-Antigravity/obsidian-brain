@@ -26,30 +26,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/e
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|SquadAgentEvaluator]] (class: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_ISOLATED_DUMMY_CONFIG_YAML]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_SAFE_PASSTHROUGH_ENV_KEYS]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_build_isolated_sandbox_env]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_build_scorecard]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_capture_git_fingerprint]] (function: belongs_to) — *Captures HEAD SHA, porcelain status, refs, and worktree list to prove zero host mutation.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_collect_worktree_diff]] (function: belongs_to) — *Collects changed/untracked relative paths and unified diff without mutating Git's index.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_evaluate_in_worktree]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_evaluate_readonly]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_resolve_git_root]] (function: belongs_to) — *Resolves the enclosing Git repository root for target_path, failing fast if not a Git repo.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_run_git]] (function: belongs_to) — *Executes a deterministic git subprocess with shell=False and returns (rc, stdout, stderr).*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_run_worktree_verification_tests]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|close]] (function: belongs_to) — *Clears registered in-memory callbacks.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|compute_eval_exit_code]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|connect]] (function: belongs_to) — *No-op connection hook for in-memory evaluation bus.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|evaluate]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|format_eval_markdown]] (function: belongs_to) — *Formats an evaluation scorecard dictionary into a human-readable Markdown report.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|instantiate_agent]] (function: belongs_to) — *Resolves and instantiates a daemon subclass or specialist BaseAgent persona.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|main]] (function: belongs_to) — *CLI entrypoint for `python3 08-Squad-Agent/main.py eval-agent`.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|publish]] (function: belongs_to) — *Records outgoing agent payloads published during evaluation.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|resolve_target_repo]] (function: belongs_to) — *Resolves and validates that the target repository resides inside workspace_root.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|subscribe]] (function: belongs_to)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

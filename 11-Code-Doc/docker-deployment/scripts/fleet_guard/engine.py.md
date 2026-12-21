@@ -23,11 +23,7 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/engine
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|PreflightEngine]] (class: belongs_to)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|__init__]] (function: belongs_to)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|display_report]] (function: belongs_to) — *Render a clean, structured visual report in the terminal.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: belongs_to)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: belongs_to) — *Convenience functional entry point for mode runners.*
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

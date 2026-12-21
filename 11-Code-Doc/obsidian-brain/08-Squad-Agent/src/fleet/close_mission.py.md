@@ -18,17 +18,11 @@ tags:
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/close_mission.py`.
 
 > **Essential Process**:
-> Mission Sign-off Ritual and Governance Gate for Bastien-Antigravity. Finalizes active AI sessions by verifying Git branch status, dirty working trees, uncommitted files, and knowledge base documentation sovereignty before conclusion.
+> Mission Sign-off Ritual and Governance Gate for Bastien-Antigravity. Finalizes active AI sessions by verifying Git branch status, dirty working trees, uncommitted files, and knowledge base documentation sovereignty before delegating all commit/push synchronization strictly to FleetCommander (zero raw git push).
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_active_mode]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_fleet_repositories]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_logger]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|setup_terminal]] (function: calls) — *Standardizes stdout terminal output encoding to UTF-8 on Windows and POSIX systems.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|Sovereignty]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|audit_file]] (function: calls) — *Runs the full suite against a single file.*
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|auto_fix_file]] (function: calls) — *Fixes taxonomy issues, enforces YAML frontmatter schema, and automatically converts absolute links to relative ones.*

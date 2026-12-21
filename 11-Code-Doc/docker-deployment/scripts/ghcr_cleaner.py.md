@@ -23,12 +23,9 @@ Automatically generated mirror for `docker-deployment/scripts/ghcr_cleaner.py`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/common.py.md|common.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (imports)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (same_package)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|CONTAINER_PACKAGES]] (constant: belongs_to)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|DEPLOY_DIR]] (constant: belongs_to)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|MODES_DIR]] (constant: belongs_to)

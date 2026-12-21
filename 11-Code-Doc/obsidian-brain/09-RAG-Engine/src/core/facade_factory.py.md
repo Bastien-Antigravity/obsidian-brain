@@ -17,8 +17,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/facade
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|PostgresGraphDB]] (class: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|postgres_db.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/multi_tenant/graph_proxy.py.md|MultiTenantGraphDBProxy]] (class: calls) — *Routes relational graph schema mappings to schema-specific PostgresGraphDB instances.*
 
 ### 🔌 Consumers (Inbound)

@@ -28,8 +28,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/bas
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|retrieve]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/agents/architect.py.md|architect.py]] (calls)

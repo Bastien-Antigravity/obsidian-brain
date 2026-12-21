@@ -18,9 +18,6 @@ tags:
 - [[docker-deployment/modes/local/ghcr/auth.py.md|auth.py]] (imports)
 - [[docker-deployment/modes/local/ghcr/auth.py.md|auth.py]] (same_package)
 - [[docker-deployment/modes/local/ghcr/auth.py.md|setup_ghcr_credentials]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
-- [[docker-deployment/scripts/common.py.md|ensure_docker_daemon]] (function: calls)
-- [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|LOCAL_MODE_DIR]] (constant: belongs_to)
@@ -28,5 +25,4 @@ tags:
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|SCRIPTS_DIR]] (constant: belongs_to) — *Locate root directory*
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|SERVICES_DOCKER]] (constant: belongs_to)
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|publish_images_ghcr]] (function: belongs_to)
-- [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 <!-- SYNC:END -->
