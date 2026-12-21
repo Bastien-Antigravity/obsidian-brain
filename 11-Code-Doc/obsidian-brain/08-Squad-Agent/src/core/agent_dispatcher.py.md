@@ -32,8 +32,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/agent
 - [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|OBSIDIAN_DIR]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|ROLE_MAP]] (constant: belongs_to) — *Role to Prompt Filename Mapping (21 Ecosystem Squad Personas)*
 - [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|ROLE_PROMPT_SOURCES]] (constant: belongs_to) — *Source of Truth Precedence*

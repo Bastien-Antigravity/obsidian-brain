@@ -27,7 +27,5 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/interfaces/
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/alignment.py.md|register_link]] (function: belongs_to) — *Registers a bidirectional link between a code chunk and a documentation note.*
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/alignment.py.md|register_links_batch]] (function: belongs_to) — *Registers multiple links in a single database batch transaction. Each tuple is (code_id, doc_id, code_hash).*
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/alignment.py.md|reset_registry]] (function: belongs_to) — *Clears the alignment registry.*
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|postgres_alignment.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/postgres_alignment.py.md|postgres_alignment.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (imports)
 <!-- SYNC:END -->

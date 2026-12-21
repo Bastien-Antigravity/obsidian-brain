@@ -24,6 +24,7 @@ tags:
 - [[universal-logger/src/config/config_handler.go.md|config_handler.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/scripts/parity-audit.py.md|parity-audit.py]] (calls)
 - [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (calls)
 - [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (same_package)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.closeAndWait]] (method: belongs_to)
@@ -47,6 +48,8 @@ tags:
 - [[universal-logger/src/cgo_bridge/initialize.go.md|registerFacadeSession]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|sanitizeFFIString]] (function: belongs_to) — *sanitizeFFIString cleans C strings coming across the frontier.*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|sessionClosingBit]] (constant: belongs_to)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (calls)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (same_package)
 - [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (calls)
 - [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (same_package)
 - [[universal-logger/src/cgo_bridge/notif_callback.go.md|notif_callback.go]] (calls)
@@ -55,4 +58,7 @@ tags:
 - [[universal-logger/src/cgo_bridge/vba_message_pump.go.md|vba_message_pump.go]] (same_package)
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (calls)
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (same_package)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
+- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
+- [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)
 <!-- SYNC:END -->

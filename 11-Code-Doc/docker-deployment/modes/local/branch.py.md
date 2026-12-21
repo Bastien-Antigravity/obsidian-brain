@@ -21,7 +21,6 @@ Automatically generated mirror for `docker-deployment/modes/local/branch.py`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/branch.py.md|MODES_DIR]] (constant: belongs_to) — *Locate root directory*

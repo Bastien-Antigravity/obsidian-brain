@@ -21,8 +21,13 @@ tags:
 - [[universal-logger/src/config/config_handler.go.md|configUpdateHub.dispatch]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/src/bootstrap/integration_test.go.md|integration_test.go]] (calls)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
+- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (calls)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (calls)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (imports)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (calls)
 - [[universal-logger/src/config/config_handler.go.md|DistConfig.Close]] (method: belongs_to) — *Close detaches any multiplexed subscriber hub and closes the underlying configuration instance.*
 - [[universal-logger/src/config/config_handler.go.md|DistConfig.GetConfig]] (method: belongs_to) — *Get returns a configuration value for a given section and key.*
 - [[universal-logger/src/config/config_handler.go.md|DistConfig.OnConfigUpdate]] (method: belongs_to) — *OnConfigUpdate registers a callback for configuration updates.*

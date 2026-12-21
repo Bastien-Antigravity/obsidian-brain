@@ -13,8 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (same_package)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|sanitizeFFIString]] (function: calls) — *sanitizeFFIString cleans C strings coming across the frontier*
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|DistConf_ApplyFileOverride]] (function: belongs_to) — *export DistConf_ApplyFileOverride*
@@ -37,5 +36,4 @@ tags:
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|DistConf_Sync]] (function: belongs_to) — *export DistConf_Sync*
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|mapErrorCode]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/distconf_bridge.go.md|setLastError]] (function: belongs_to)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
 <!-- SYNC:END -->

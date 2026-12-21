@@ -23,20 +23,18 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/param_
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|decrypt_rsa]] (function: calls) — *Decrypt an ENC(...) ciphertext string using the RSA private key.*
-- [[docker-deployment/scripts/fleet_guard/models.py.md|ParamAudit]] (class: calls)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (same_package)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/scripts/fleet_guard/__init__.py.md|__init__.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|PARAM_SPECS]] (constant: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_ENC_EXACT_RE]] (constant: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_ENV_TEMPLATE_RE]] (constant: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_SENSITIVE_KEY_RE]] (constant: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_atomic_write_text]] (function: belongs_to) — *Atomically writes UTF-8 text to target_path via sibling .tmp + os.replace.*
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_encrypt_json_node]] (function: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|_is_enc_token]] (function: belongs_to) — *Returns True when value is already wrapped in an exact ENC(...) ciphertext envelope.*
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|audit_parameters]] (function: belongs_to)
+- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|auto_migrate_external_secret_stores]] (function: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|extract_yaml_value]] (function: belongs_to) — *Extracts a scalar value at a dotted nested key path respecting YAML section & indentation boundaries.*
 <!-- SYNC:END -->
 

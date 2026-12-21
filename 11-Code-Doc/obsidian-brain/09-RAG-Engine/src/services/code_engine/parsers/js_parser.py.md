@@ -10,7 +10,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/co
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|resolve_symbol_reference]] (function: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|BaseParser]] (class: calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|UTF8Content]] (class: calls) — *Wrapper around UTF-8 bytes so Tree-sitter byte-offset slicing returns decoded str.*
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|base_parser.py]] (imports)
@@ -20,8 +19,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/co
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/html_parser.py.md|html_parser.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/html_parser.py.md|html_parser.py]] (imports)

@@ -30,7 +30,6 @@ tags:
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|IS_WINDOWS]] (constant: calls)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|decrypt_rsa]] (function: calls) — *Decrypt an ENC(...) ciphertext string using the RSA private key.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 - [[docker-deployment/scripts/setup_nats.py.md|ensure_nats_available]] (function: calls)
 
 ### 🔌 Consumers (Inbound)

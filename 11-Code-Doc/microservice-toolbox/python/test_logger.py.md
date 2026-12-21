@@ -18,7 +18,6 @@ tags:
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect_with_retry]] (function: calls)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|manager.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|new_network_manager_with_logger]] (function: calls)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: calls)
 
 ### 🔌 Consumers (Inbound)
 - None detected

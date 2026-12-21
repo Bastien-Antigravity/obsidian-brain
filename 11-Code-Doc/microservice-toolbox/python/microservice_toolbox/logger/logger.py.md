@@ -23,9 +23,6 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (same_package)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|FallbackTestLogger]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|Logger]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|__init__]] (function: belongs_to)

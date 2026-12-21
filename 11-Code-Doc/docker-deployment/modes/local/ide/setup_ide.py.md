@@ -16,7 +16,6 @@ tags:
 - [[docker-deployment/scripts/common.py.md|IS_MAC]] (constant: calls)
 - [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
 - [[docker-deployment/scripts/common.py.md|get_native_config]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 - [[docker-deployment/scripts/operations.py.md|check_debloat_prerequisites]] (function: calls)
 
 ### 🔌 Consumers (Inbound)

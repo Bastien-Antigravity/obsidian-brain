@@ -20,8 +20,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/crypto
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|CryptoAudit]] (class: calls)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|TLSAudit]] (class: calls)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
@@ -49,15 +47,9 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/crypto
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|is_git_tracked_or_unsafe]] (function: belongs_to) — *Ensure cryptographic keys are strictly outside workspace and outside any Git repository.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|resolve_keys_paths]] (function: belongs_to) — *Resolve active private and public key paths respecting precedence.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|resolve_tls_dir]] (function: belongs_to) — *Resolve active Fleet TLS certificate directory strictly outside Git.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (calls)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

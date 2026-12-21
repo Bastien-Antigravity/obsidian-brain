@@ -25,6 +25,7 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Warning]] (method: calls) — *Warning logs a message at Warning level.*
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/scripts/parity-audit.py.md|parity-audit.py]] (calls)
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_AddMetadata]] (function: belongs_to) — *export UniLog_AddMetadata*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_FlushEx]] (function: belongs_to) — *export UniLog_FlushEx*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_Flush]] (function: belongs_to) — *export UniLog_Flush*
@@ -32,4 +33,7 @@ tags:
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_LogWithMetadata]] (function: belongs_to) — *export UniLog_LogWithMetadata*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetLevel]] (function: belongs_to) — *export UniLog_SetLevel*
 - [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetMetadata]] (function: belongs_to) — *export UniLog_SetMetadata*
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
+- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
+- [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)
 <!-- SYNC:END -->

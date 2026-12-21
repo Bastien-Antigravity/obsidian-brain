@@ -15,7 +15,6 @@ tags:
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/helpers.py.md|helpers.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/process_lock.py.md|process_lock.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (imports)
 

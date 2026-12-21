@@ -17,7 +17,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/models/bui
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/agents/developer.py.md|developer.py]] (calls)

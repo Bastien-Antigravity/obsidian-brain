@@ -33,8 +33,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/config
 - [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_watch_settings]] (function: belongs_to) — *Resolves filesystem watcher configuration.*
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|llm_enricher.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/enricher/llm_enricher.py.md|llm_enricher.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/llm/openai_client.py.md|openai_client.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/llm/openai_client.py.md|openai_client.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/query_engine/hybrid.py.md|hybrid.py]] (calls)

@@ -21,7 +21,6 @@ tags:
 - [[docker-deployment/scripts/common.py.md|WORKSPACE_ROOT]] (constant: calls)
 - [[docker-deployment/scripts/common.py.md|ensure_docker_daemon]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/ghcr/publisher.py.md|LOCAL_MODE_DIR]] (constant: belongs_to)

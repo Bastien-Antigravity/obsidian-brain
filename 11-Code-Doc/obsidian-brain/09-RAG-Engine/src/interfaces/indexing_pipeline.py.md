@@ -20,6 +20,4 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/interfaces/
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/indexing_pipeline.py.md|build_full_index]] (function: belongs_to) — *Scans the entire workspace and performs a comprehensive re-index.*
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/indexing_pipeline.py.md|delete_file]] (function: belongs_to) — *Removes all chunks and records associated with a deleted file.*
 - [[obsidian-brain/09-RAG-Engine/src/interfaces/indexing_pipeline.py.md|process_file]] (function: belongs_to) — *Processes and indexes a single file based on its path.*
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (imports)
 <!-- SYNC:END -->

@@ -19,9 +19,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (same_package)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|resolve_library_path]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/utils/__init__.py.md|__init__.py]] (imports)

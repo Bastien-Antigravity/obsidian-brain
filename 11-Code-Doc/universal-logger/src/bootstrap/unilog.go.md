@@ -24,8 +24,16 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|logger_handler.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/src/bootstrap/integration_test.go.md|integration_test.go]] (calls)
+- [[universal-logger/src/bootstrap/integration_test.go.md|integration_test.go]] (same_package)
+- [[universal-logger/src/bootstrap/resilience_test.go.md|resilience_test.go]] (calls)
+- [[universal-logger/src/bootstrap/resilience_test.go.md|resilience_test.go]] (same_package)
 - [[universal-logger/src/bootstrap/unilog.go.md|BootstrapOptions]] (struct: belongs_to) — *BootstrapOptions defines the configuration parameters for initializes the subsystems.*
 - [[universal-logger/src/bootstrap/unilog.go.md|InitService]] (function: belongs_to) — *selecting the appropriate config and logger profiles automatically.*
 - [[universal-logger/src/bootstrap/unilog.go.md|InitWithOptions]] (function: belongs_to) — *It supports dependency injection (ExistingConfig) and specialized metadata.*
 - [[universal-logger/src/bootstrap/unilog.go.md|Init]] (function: belongs_to) — *existingConfig: OPTIONAL. If provided, the logger will use this configuration instance instead of creating a new one.*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (calls)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (imports)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (calls)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (imports)
 <!-- SYNC:END -->

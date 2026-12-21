@@ -19,7 +19,7 @@ Automatically generated mirror for `sandbox-testing/02-Scenarios/python/rag_seed
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[sandbox-testing/03-Orchestration/scenario_orchestrator.py.md|execute]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[sandbox-testing/02-Scenarios/python/rag_seed_schema_test.py.md|RAG_ENGINE_DIR]] (constant: belongs_to)

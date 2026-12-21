@@ -23,13 +23,20 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|_HOOK_MARKER]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|_LEGACY_BASTIEN_SIGNATURES]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|_LOCAL_HOOK_CHAIN_SNIPPET]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|_RESOLVE_SQUAD_SNIPPET]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|_add]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|build_hooks_map]] (function: belongs_to) — *Constructs POSIX hook script contents for either obsidian-brain or a microservice repository.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|discover_fleet_repositories]] (function: belongs_to) — *Loads existing Git repository roots from inventory.json alongside obsidian-brain.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_fleet_hooks]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_hooks]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|main]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|resolve_git_hooks_dir]] (function: belongs_to) — *Resolves the Git hooks directory using git rev-parse (handles submodules and worktrees).*
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

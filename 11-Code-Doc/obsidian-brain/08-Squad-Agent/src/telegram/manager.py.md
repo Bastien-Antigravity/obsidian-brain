@@ -28,8 +28,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/telegram/m
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|list_commands]] (function: calls) — *Returns a list of available subcommands and their descriptions.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|run_subcommand_async]] (function: calls) — *Triggers a subcommand in a non-blocking background task.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|set_autorepair_enabled]] (function: calls) — *Enables or disables AutoRepair real-time triage dynamically on the fly.*
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|MODES]] (constant: calls)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|switch_mode.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|controller.py]] (calls)

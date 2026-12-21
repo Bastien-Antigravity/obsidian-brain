@@ -17,18 +17,9 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_is_core_workspace]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_register_in_go_work]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_resolve_brain_name]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|create_file]] (function: calls) — *Creates a file with parent directory creation, respecting dry-run mode.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|generate_openmfe_component_js]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|resolve_workspace_root]] (function: calls) — *Lazily resolves the 08-Squad-Agent UniLog singleton from src.bootstrap.*
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/go_generator.py.md|generate_go_scaffold]] (function: belongs_to)
 <!-- SYNC:END -->
 

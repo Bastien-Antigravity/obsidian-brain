@@ -22,10 +22,7 @@ Automatically generated mirror for `universal-logger/unilog/python/unilog/lib_lo
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[universal-logger/unilog/python/test_leak_comparison.py.md|test_leak_comparison.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (same_package)
-- [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_TYPE]] (constant: belongs_to)
+- [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_EX_TYPE]] (constant: belongs_to)
+- [[universal-logger/unilog/python/unilog/lib_loader.py.md|CALLBACK_TYPE]] (constant: belongs_to) — *Shared Bridge Callbacks matching libunilog.h typedefs*
 - [[universal-logger/unilog/python/unilog/lib_loader.py.md|_load_lib]] (function: belongs_to)
 <!-- SYNC:END -->

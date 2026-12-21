@@ -16,8 +16,6 @@ tags:
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|initialize.go]] (imports)
 - [[universal-logger/src/interfaces/models.go.md|LevelCritical]] (constant: belongs_to)
 - [[universal-logger/src/interfaces/models.go.md|LevelDebug]] (constant: belongs_to)
 - [[universal-logger/src/interfaces/models.go.md|LevelError]] (constant: belongs_to)
@@ -30,7 +28,6 @@ tags:
 - [[universal-logger/src/interfaces/models.go.md|LevelStream]] (constant: belongs_to)
 - [[universal-logger/src/interfaces/models.go.md|LevelTrade]] (constant: belongs_to)
 - [[universal-logger/src/interfaces/models.go.md|LevelWarning]] (constant: belongs_to)
-- [[universal-logger/src/logger/logger_handler.go.md|logger_handler.go]] (imports)
 - [[universal-logger/src/logger/logger_handler_test.go.md|logger_handler_test.go]] (imports)
 - [[universal-logger/src/utils/levels.go.md|levels.go]] (imports)
 - [[universal-logger/src/utils/logger_utils.go.md|logger_utils.go]] (imports)

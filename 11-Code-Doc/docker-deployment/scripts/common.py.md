@@ -13,7 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/docker/run.py.md|run.py]] (calls)
@@ -61,8 +61,6 @@ tags:
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (calls)
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (imports)
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (calls)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (imports)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|ghcr_cleaner.py]] (imports)

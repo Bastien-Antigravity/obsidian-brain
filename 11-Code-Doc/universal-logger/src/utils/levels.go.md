@@ -17,7 +17,6 @@ tags:
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/cmd/universal-logger/main.go.md|main.go]] (calls)
-- [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
 - [[universal-logger/src/utils/levels.go.md|GetLogLevel]] (function: belongs_to) — *GetLogLevel converts string to Level.*
 - [[universal-logger/src/utils/levels.go.md|LevelCritical]] (constant: belongs_to)
 - [[universal-logger/src/utils/levels.go.md|LevelDebug]] (constant: belongs_to)

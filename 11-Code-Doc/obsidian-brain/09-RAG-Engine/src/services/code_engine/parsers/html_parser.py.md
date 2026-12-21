@@ -21,8 +21,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/co
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/html_parser.py.md|HtmlParser]] (class: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/html_parser.py.md|__getstate__]] (function: belongs_to)

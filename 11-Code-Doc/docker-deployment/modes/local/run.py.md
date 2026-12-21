@@ -32,7 +32,6 @@ tags:
 - [[docker-deployment/scripts/common.py.md|get_native_config]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_service_ip]] (function: calls) — *Dynamically resolve host/IP for a service respecting env and native.yaml.*
 - [[docker-deployment/scripts/common.py.md|get_service_port]] (function: calls) — *Dynamically get listening port for a service, respecting env overrides and native.yaml.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: calls) — *Convenience functional entry point for mode runners.*
 - [[docker-deployment/scripts/operations.py.md|ensure_fleet_cloned]] (function: calls) — *Check and clone missing ecosystem repositories into WORKSPACE_ROOT.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_native]] (function: calls) — *Stop all native processes cleanly with graceful SIGTERM drain before SIGKILL escalation.*

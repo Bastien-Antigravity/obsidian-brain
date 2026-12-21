@@ -30,8 +30,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|register_sandbox_service]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|resolve_workspace_root]] (function: calls) — *Lazily resolves the 08-Squad-Agent UniLog singleton from src.bootstrap.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/cpp_generator.py.md|generate_cpp_scaffold]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/go_generator.py.md|generate_go_scaffold]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/python_generator.py.md|generate_python_scaffold]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/rust_generator.py.md|generate_rust_scaffold]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/models/build_spec.py.md|allocate_domain_port]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/models/build_spec.py.md|build_spec.py]] (imports)

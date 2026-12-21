@@ -24,8 +24,6 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libnotif]] (function: calls)
 - [[microservice-toolbox/rust/src/business/models.rs.md|decode]] (function: calls)
 - [[microservice-toolbox/rust/src/business/models.rs.md|encode]] (function: calls)
 

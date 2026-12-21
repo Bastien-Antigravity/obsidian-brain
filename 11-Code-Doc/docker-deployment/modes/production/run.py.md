@@ -27,8 +27,6 @@ Automatically generated mirror for `docker-deployment/modes/production/run.py`.
 - [[docker-deployment/scripts/common.py.md|ensure_placeholders]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_docker_compose_cmd]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: calls) — *Convenience functional entry point for mode runners.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_all]] (function: calls) — *Terminate all services across Docker and Native.*
 

@@ -42,8 +42,14 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.updateMetaSnapshotLocked]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/src/bootstrap/integration_test.go.md|integration_test.go]] (calls)
+- [[universal-logger/src/bootstrap/resilience_test.go.md|resilience_test.go]] (calls)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (calls)
 - [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
+- [[universal-logger/src/cgo_bridge/config.go.md|config.go]] (calls)
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (calls)
+- [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (calls)
+- [[universal-logger/src/cgo_bridge/notif_callback.go.md|notif_callback.go]] (calls)
 - [[universal-logger/src/logger/logger_handler.go.md|NewUniLog]] (function: belongs_to) — *NewUniLog initializes a new logger service from an existing logger instance.*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddCloseHook]] (method: belongs_to) — *AddCloseHook registers a teardown callback invoked once during Close().*
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.AddMetadata]] (method: belongs_to) — *AddMetadata adds a single key-value pair to the logger's metadata.*

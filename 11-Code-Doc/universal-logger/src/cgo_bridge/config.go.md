@@ -23,6 +23,7 @@ tags:
 - [[universal-logger/src/logger/logger_handler.go.md|UniLog.Warning]] (method: calls) — *Warning logs a message at Warning level.*
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/scripts/parity-audit.py.md|parity-audit.py]] (calls)
 - [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_GetInto]] (function: belongs_to) — *export UniLog_Config_GetInto*
 - [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_Get]] (function: belongs_to) — *export UniLog_Config_Get*
 - [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_Get_Safe]] (function: belongs_to) — *export UniLog_Config_Get_Safe*
@@ -34,4 +35,7 @@ tags:
 - [[universal-logger/src/cgo_bridge/config.go.md|internalConfigUpdatePump]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/vba_message_pump.go.md|vba_message_pump.go]] (calls)
 - [[universal-logger/src/cgo_bridge/vba_message_pump.go.md|vba_message_pump.go]] (same_package)
+- [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
+- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
+- [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)
 <!-- SYNC:END -->

@@ -28,10 +28,8 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/bootst
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/core/mission_help.py.md|mission_help.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|switch_mode.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/extraction/persona_extractor.py.md|persona_extractor.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/sovereignty.py.md|sovereignty.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/install_git_hooks.py.md|install_git_hooks.py]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

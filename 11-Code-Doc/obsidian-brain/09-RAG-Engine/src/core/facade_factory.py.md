@@ -17,10 +17,14 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/facade
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|PostgresGraphDB]] (class: calls)
+- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|postgres_db.py]] (imports)
+- [[obsidian-brain/09-RAG-Engine/src/services/multi_tenant/graph_proxy.py.md|MultiTenantGraphDBProxy]] (class: calls) — *Routes relational graph schema mappings to schema-specific PostgresGraphDB instances.*
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[obsidian-brain/09-RAG-Engine/src/core/facade_factory.py.md|get_rag_facade]] (function: belongs_to) — *Factory to construct and return a singleton RAGFacade instance.*
+- [[obsidian-brain/09-RAG-Engine/src/core/facade_factory.py.md|patched_get_language]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/core/facade_factory.py.md|patched_get_parser]] (function: belongs_to)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

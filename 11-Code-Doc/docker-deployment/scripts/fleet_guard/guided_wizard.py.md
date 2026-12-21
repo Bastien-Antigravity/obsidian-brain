@@ -31,17 +31,12 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/guided
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|is_git_tracked_or_unsafe]] (function: calls) — *Ensure cryptographic keys are strictly outside workspace and outside any Git repository.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|resolve_keys_paths]] (function: calls) — *Resolve active private and public key paths respecting precedence.*
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|resolve_tls_dir]] (function: calls) — *Resolve active Fleet TLS certificate directory strictly outside Git.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|heal_all_ecosystem_links]] (function: calls) — *Repair all standalone.yaml and inventory.json links across the workspace.*
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/link_healer.py.md|link_healer.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|models.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|Colors]] (class: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|IS_WINDOWS]] (constant: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|_make_ssl_context]] (function: belongs_to) — *Create a resilient SSL context using certifi if present, falling back to default.*

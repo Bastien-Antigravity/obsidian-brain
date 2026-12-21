@@ -25,7 +25,6 @@ Automatically generated mirror for `sandbox-testing/02-Scenarios/python/rag_db_s
 ### 📦 Dependencies (Outbound)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|decrypt_secret]] (function: calls)
 - [[sandbox-testing/02-Scenarios/python/squad_agent_scenario_test.py.md|squad_agent_scenario_test.py]] (same_package)
-- [[sandbox-testing/03-Orchestration/scenario_orchestrator.py.md|execute]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[sandbox-testing/02-Scenarios/python/rag_db_secrets_encryption_test.py.md|RAG_ENGINE_DIR]] (constant: belongs_to)

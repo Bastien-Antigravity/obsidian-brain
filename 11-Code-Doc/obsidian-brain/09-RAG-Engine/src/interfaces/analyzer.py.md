@@ -22,6 +22,4 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/interfaces/
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/markdown_analyzer.py.md|markdown_analyzer.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/text_analyzer.py.md|text_analyzer.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/analyzer/text_analyzer.py.md|text_analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/indexing_pipeline/standard.py.md|standard.py]] (imports)
 <!-- SYNC:END -->

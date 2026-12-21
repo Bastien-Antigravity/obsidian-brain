@@ -20,7 +20,6 @@ Automatically generated mirror for `universal-logger/unilog/python/debug_callbac
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[universal-logger/unilog/python/unilog/__init__.py.md|__init__.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|close]] (function: calls) — *Manually release the logger session and associated resources.*
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/unilog/python/debug_callback.py.md|my_cb]] (function: belongs_to)

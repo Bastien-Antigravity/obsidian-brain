@@ -23,35 +23,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/e
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|BaseAgent]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_BLOCKED_IN_WORKTREE_TOOLS]] (constant: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_MUTATING_TOOL_NAMES]] (constant: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|_get_effective_tools]] (function: calls) — *Returns active LLM tools filtered by read_only or worktree_sandbox_mode policy.*
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|base_agent.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|enable_readonly_mode]] (function: calls) — *Enforces strict read-only tool permissions on this agent instance.*
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|enable_worktree_sandbox_mode]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|slugify_role_name]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|start]] (function: calls) — *Registers the agent message consumer loop.*
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|stop]] (function: calls) — *Clean shut down.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|debloat_audit.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|debloat_audit.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|run_debloat_audit]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|ComplianceAuditor]] (class: calls) — *Mechanical compliance scanner for code files.*
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_file]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|ROLE_MAP]] (constant: calls) — *Role to Prompt Filename Mapping (21 Ecosystem Squad Personas)*
-- [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|agent_dispatcher.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/core/agent_dispatcher.py.md|get_role_prompt_path]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/interfaces/interfaces.py.md|SquadEventBus]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_config]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|get_logger]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
+- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|SquadAgentEvaluator]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_ISOLATED_DUMMY_CONFIG_YAML]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_SAFE_PASSTHROUGH_ENV_KEYS]] (constant: belongs_to)
@@ -66,6 +41,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/e
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_run_git]] (function: belongs_to) — *Executes a deterministic git subprocess with shell=False and returns (rc, stdout, stderr).*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|_run_worktree_verification_tests]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|close]] (function: belongs_to) — *Clears registered in-memory callbacks.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|compute_eval_exit_code]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|connect]] (function: belongs_to) — *No-op connection hook for in-memory evaluation bus.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|evaluate]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|format_eval_markdown]] (function: belongs_to) — *Formats an evaluation scorecard dictionary into a human-readable Markdown report.*

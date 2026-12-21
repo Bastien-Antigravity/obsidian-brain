@@ -23,28 +23,18 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/rust/src/business/models.rs.md|decode]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|client.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|client.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/__init__.py.md|__init__.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (same_package)
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (same_package)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|CALLBACK_TYPE]] (constant: belongs_to) — *Generic callback alias for backward compatibility*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|CONFIG_CALLBACK_TYPE]] (constant: belongs_to) — *typedef void (*config_update_cb)(GoUintptr handle, const char* json_data);*
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|LOGGER_CALLBACK_EX_TYPE]] (constant: belongs_to) — *typedef void (*UniLogConfigCallbackEx)(uintptr_t handle, const char* json_data);*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|LOGGER_CALLBACK_TYPE]] (constant: belongs_to) — *typedef void (*logger_callback_cb)(const char* json_data);*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|_bind_distconf_signatures]] (function: belongs_to) — *Binds standard DistConf function signatures to a ctypesCDLL handle safely.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|_try_autobuild_library]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|ffi_ptr_to_str]] (function: belongs_to) — *Converts a heap-allocated C string pointer (c_void_p) to str and frees it via DistConf_FreeString.*
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|ffi_ptr_to_str]] (function: belongs_to) — *Converts a heap-allocated C string pointer (c_void_p) to str and frees it via library allocator.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|get_platform_extension]] (function: belongs_to) — *Returns the OS-specific dynamic library file extension.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libdistconf]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libnotif]] (function: belongs_to)

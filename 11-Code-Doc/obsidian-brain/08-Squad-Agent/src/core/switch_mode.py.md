@@ -23,23 +23,14 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/switc
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|orchestration_lib.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|resolve_vault_and_workspace]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/orchestration_lib.py.md|setup_terminal]] (function: calls) — *Standardizes stdout terminal output encoding to UTF-8 on Windows and POSIX systems.*
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|controller.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|controller.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|controller.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|MODES]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|_update_file_field]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|_atomic_write_text]] (function: belongs_to) — *Writes UTF-8 content to a sibling .tmp file, fsyncs, and atomically replaces target.*
 - [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|apply_mode_protocol]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|get_mode_choice_interactive]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|main]] (function: belongs_to) — *Entry point for standalone execution.*
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|manager.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|manager.py]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

@@ -30,9 +30,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/models
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (calls)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (same_package)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/git_verifier.py.md|git_verifier.py]] (calls)
 - [[docker-deployment/scripts/fleet_guard/git_verifier.py.md|git_verifier.py]] (imports)
 - [[docker-deployment/scripts/fleet_guard/git_verifier.py.md|git_verifier.py]] (same_package)
@@ -52,9 +49,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/models
 - [[docker-deployment/scripts/fleet_guard/models.py.md|PreflightOptions]] (class: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|RepoAudit]] (class: belongs_to)
 - [[docker-deployment/scripts/fleet_guard/models.py.md|TLSAudit]] (class: belongs_to)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/param_inspector.py.md|param_inspector.py]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

@@ -25,8 +25,6 @@ tags:
 - [[docker-deployment/scripts/common.py.md|common.py]] (imports)
 - [[docker-deployment/scripts/common.py.md|common.py]] (same_package)
 - [[docker-deployment/scripts/fleet_guard/__init__.py.md|__init__.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: calls) — *Convenience functional entry point for mode runners.*
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|ghcr_cleaner.py]] (imports)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|ghcr_cleaner.py]] (same_package)
 - [[docker-deployment/scripts/ghcr_cleaner.py.md|run_cleaner]] (function: calls) — *Audit and optionally purge untagged / orphaned container versions.*

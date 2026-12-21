@@ -21,8 +21,6 @@ tags:
 - [[docker-deployment/scripts/common.py.md|ensure_placeholders]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_docker_compose_cmd]] (function: calls)
 - [[docker-deployment/scripts/common.py.md|get_docker_env]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run]] (function: calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|run_preflight]] (function: calls) — *Convenience functional entry point for mode runners.*
 - [[docker-deployment/scripts/operations.py.md|run_status]] (function: calls) — *Inspect and report ecosystem status.*
 - [[docker-deployment/scripts/operations.py.md|stop_docker]] (function: calls) — *Stop all Docker containers (compose fleet across modes, local databases, and standalone infra) [DD-01].*
 

@@ -36,4 +36,5 @@ tags:
 - [[universal-logger/src/bootstrap/resilience_test.go.md|NewMockServer]] (function: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|TestFullEcosystemResilience]] (function: belongs_to)
 - [[universal-logger/src/bootstrap/resilience_test.go.md|TestLibUnilogHeaderParity]] (function: belongs_to) — *the hardened lifecycle, allocator, config, and callback exports.*
+- [[universal-logger/src/cgo_bridge/lifecycle_test.go.md|lifecycle_test.go]] (imports)
 <!-- SYNC:END -->

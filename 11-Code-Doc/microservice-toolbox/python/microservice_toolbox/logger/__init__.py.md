@@ -13,7 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|facade.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|logger.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/logger/models.py.md|models.py]] (imports)
 

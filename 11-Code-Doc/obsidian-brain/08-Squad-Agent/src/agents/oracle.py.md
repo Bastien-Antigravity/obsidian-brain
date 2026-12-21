@@ -40,7 +40,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/ora
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|execute_tool]] (function: belongs_to) — *Dynamic tool execution handler for Oracle strategic capabilities.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|query_strategic_decisions]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|record_strategic_milestone]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
 <!-- SYNC:END -->

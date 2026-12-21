@@ -22,8 +22,6 @@ Automatically generated mirror for `universal-logger/unilog/python/test_async_lo
 - [[universal-logger/unilog/python/setup.py.md|run]] (function: calls)
 - [[universal-logger/unilog/python/setup.py.md|setup.py]] (same_package)
 - [[universal-logger/unilog/python/unilog/__init__.py.md|__init__.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|async_debug]] (function: calls)
-- [[universal-logger/unilog/python/unilog/facade.py.md|async_info]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/unilog/python/test_async_logging.py.md|TestAsyncLogging]] (class: belongs_to)

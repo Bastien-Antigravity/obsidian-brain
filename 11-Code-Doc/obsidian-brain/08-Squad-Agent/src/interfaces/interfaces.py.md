@@ -27,7 +27,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/interfaces
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/memory_store.py.md|memory_store.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/interfaces/interfaces.py.md|DualSquadEventBus]] (class: belongs_to)

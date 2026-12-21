@@ -39,9 +39,6 @@ Automatically generated mirror for `docker-deployment/scripts/fleet_guard/cohere
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|audit_port_bindings]] (function: belongs_to) — *Audit port availability for the active mode.*
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|audit_yaml_port_uniqueness]] (function: belongs_to) — *Audit active mode YAML configs to ensure intra-service ports are mutually distinct.*
 - [[docker-deployment/scripts/fleet_guard/coherence_auditor.py.md|is_port_free_to_bind]] (function: belongs_to) — *Check if a TCP port is free to bind on the specified IP address.*
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (calls)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/engine.py.md|engine.py]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

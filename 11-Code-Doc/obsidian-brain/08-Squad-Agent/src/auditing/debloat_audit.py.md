@@ -53,12 +53,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/d
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|visit_If]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|visit_ImportFrom]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/debloat_audit.py.md|visit_Import]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

@@ -28,8 +28,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/improv
 - [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lib/improved_transformer.py.md|CodeTransformer]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/improved_transformer.py.md|UsageCollector]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lib/improved_transformer.py.md|__init__]] (function: belongs_to)

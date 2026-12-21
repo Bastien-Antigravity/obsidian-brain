@@ -19,7 +19,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/utils/logger.r
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: calls)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|DefaultLogger.add_metadata]] (method: defines_method)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|DefaultLogger.critical]] (method: defines_method)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|DefaultLogger.debug]] (method: defines_method)

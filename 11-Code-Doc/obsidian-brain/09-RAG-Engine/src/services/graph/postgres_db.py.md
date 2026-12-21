@@ -10,15 +10,11 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/gr
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/graph_db.py.md|GraphDB]] (class: calls)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/graph_db.py.md|graph_db.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_pg_pool]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_schema_name]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|pg_pool.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
+- [[obsidian-brain/09-RAG-Engine/src/core/facade_factory.py.md|facade_factory.py]] (calls)
+- [[obsidian-brain/09-RAG-Engine/src/core/facade_factory.py.md|facade_factory.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/code_engine/engine.py.md|engine.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|PostgresGraphDB]] (class: belongs_to)
@@ -33,7 +29,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/gr
 - [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|find_path]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|insert_edge]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|insert_node]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|remove_edges_by_source_or_type]] (function: belongs_to) — *Removes local KMS edges by source and optional type.*
-- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|remove_node]] (function: belongs_to) — *Removes a local KMS node and all edges connected to it.*
+- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|remove_edges_by_source_or_type]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|remove_node]] (function: belongs_to) — *Removes a local KMS node and all edges connected to it (optionally scoped by brain_id).*
 - [[obsidian-brain/09-RAG-Engine/src/services/graph/postgres_db.py.md|traverse_neighborhood]] (function: belongs_to)
 <!-- SYNC:END -->

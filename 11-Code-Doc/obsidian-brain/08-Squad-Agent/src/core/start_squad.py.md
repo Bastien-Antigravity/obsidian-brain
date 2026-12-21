@@ -47,8 +47,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/start
 - [[obsidian-brain/08-Squad-Agent/src/agents/fleetcommander.py.md|fleetcommander.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|OracleAgent]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/agents/oracle.py.md|oracle.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|OrchestratorAgent]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/agents/patternsentinel.py.md|PatternSentinelAgent]] (class: calls)
 - [[obsidian-brain/08-Squad-Agent/src/agents/patternsentinel.py.md|patternsentinel.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/agents/prototyper.py.md|PrototyperAgent]] (class: calls)
@@ -74,7 +72,6 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/start
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|register_background_task]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|start_and_supervise_agents]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/core/mission_help.py.md|mission_help.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/core/switch_mode.py.md|switch_mode.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/convert_agents.py.md|convert_agents.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/grpc_control/service.py.md|service.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/grpc_control/service.py.md|start_grpc_server]] (function: calls) — *Initializes and starts the asynchronous Squad Control gRPC server.*

@@ -23,9 +23,6 @@ Automatically generated mirror for `universal-logger/unilog/python/unilog/models
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/unilog/python/unilog/__init__.py.md|__init__.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (imports)
-- [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (same_package)
 - [[universal-logger/unilog/python/unilog/models.py.md|LogLevel]] (class: belongs_to)
 - [[universal-logger/unilog/python/unilog/models.py.md|from_str]] (function: belongs_to) — *Helper to convert string-based levels from config to enum*
 <!-- SYNC:END -->

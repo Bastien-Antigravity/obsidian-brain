@@ -17,12 +17,6 @@ tags:
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/cmd/universal-logger/main.go.md|main.go]] (imports)
-- [[universal-logger/src/bootstrap/integration_test.go.md|integration_test.go]] (imports)
-- [[universal-logger/src/bootstrap/resilience_test.go.md|resilience_test.go]] (imports)
-- [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
-- [[universal-logger/src/cgo_bridge/logger.go.md|logger.go]] (imports)
-- [[universal-logger/src/cgo_bridge/notif_callback.go.md|notif_callback.go]] (imports)
-- [[universal-logger/src/logger/logger_handler.go.md|logger_handler.go]] (imports)
 - [[universal-logger/src/logger/logger_handler_test.go.md|logger_handler_test.go]] (imports)
 - [[universal-logger/src/utils/logger_utils_test.go.md|logger_utils_test.go]] (imports)
 <!-- SYNC:END -->
