@@ -23,16 +23,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/agents/arc
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|BaseAgent]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|base_agent.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|base_agent.py]] (same_package)
-- [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/agents/architect.py.md|ArchitectAgent]] (class: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/agents/architect.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

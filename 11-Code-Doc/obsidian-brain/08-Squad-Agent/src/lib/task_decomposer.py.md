@@ -26,16 +26,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/task_d
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/agents/orchestrator.py.md|orchestrator.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|DOC_OR_CONFIG_EXTS]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|TIER_0_TO_2_SHARED_REPOS]] (constant: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|TaskDecomposer]] (class: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|_build_verification_contract]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|decompose_request]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|evaluate_complexity]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lib/task_decomposer.py.md|format_execution_plan]] (function: belongs_to)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

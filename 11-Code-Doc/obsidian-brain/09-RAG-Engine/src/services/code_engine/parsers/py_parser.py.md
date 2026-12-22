@@ -10,23 +10,8 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/co
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|BaseParser]] (class: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|base_parser.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/base_parser.py.md|base_parser.py]] (same_package)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|set]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/analyzer/code_analyzer.py.md|code_analyzer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|DefinitionVisitor]] (class: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|PythonParser]] (class: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|__init__]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|_resolve_python_import]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|parse_definitions]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|parse_references]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|visit_Assign]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|visit_AsyncFunctionDef]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|visit_ClassDef]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/code_engine/parsers/py_parser.py.md|visit_FunctionDef]] (function: belongs_to)
+- None detected
 <!-- SYNC:END -->
