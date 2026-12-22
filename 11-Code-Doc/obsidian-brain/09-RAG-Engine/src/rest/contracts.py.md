@@ -17,22 +17,10 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/rest/contra
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|_tools_list_result]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/main.py.md|main.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/main.py.md|main.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|_RAG_PROTO_PATH]] (constant: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|_RAG_ROOT]] (constant: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|_RAG_SQL_DDL]] (constant: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|_resolve_addrs]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|build_rag_engine_contracts]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|build_rag_mcp_contracts]] (function: belongs_to)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|fastmcp.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|server.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|server.py]] (imports)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

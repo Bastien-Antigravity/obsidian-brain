@@ -22,11 +22,5 @@ Automatically generated mirror for `watchdog-agent/src/core/controller.go`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[watchdog-agent/src/core/controller.go.md|ServiceStatus]] (struct: belongs_to)
-- [[watchdog-agent/src/core/controller.go.md|WatchdogController]] (interface: belongs_to) — *Re-export core contracts and models for convenience of external callers.*
-- [[watchdog-agent/src/core/controller.go.md|WatchdogStatusInfo]] (struct: belongs_to)
-- [[watchdog-agent/src/rest/rest_handler.go.md|rest_handler.go]] (imports)
-- [[watchdog-agent/src/rest/rest_handler_test.go.md|rest_handler_test.go]] (imports)
-- [[watchdog-agent/src/server/controller.go.md|controller.go]] (imports)
-- [[watchdog-agent/src/telegram/manager.go.md|manager.go]] (imports)
+- None detected
 <!-- SYNC:END -->
