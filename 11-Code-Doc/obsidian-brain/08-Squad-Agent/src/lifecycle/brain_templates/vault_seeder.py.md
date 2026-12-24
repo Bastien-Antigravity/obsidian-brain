@@ -20,7 +20,11 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|WORKSPACE_GITIGNORE]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|bake_satellite_squad_skills]] (function: belongs_to) — *Runs convert-agents inside the newly scaffolded satellite brain to bake IDE skills.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|seed_satellite_brain_files]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|seed_workspace_files]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|scaffold_new_brain.py]] (calls)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

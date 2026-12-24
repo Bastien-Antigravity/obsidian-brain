@@ -19,12 +19,10 @@ Automatically generated mirror for `universal-logger/scripts/parity-audit.py`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_GetInto]] (function: calls) — *export UniLog_Config_GetInto*
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_SetEx]] (function: calls) — *export UniLog_Config_SetEx*
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_OnConfigUpdateEx]] (function: calls) — *export UniLog_OnConfigUpdateEx*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: calls) — *export UniLog_Close*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_GetABIVersion]] (function: calls) — *export UniLog_GetABIVersion*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: calls) — *export UniLog_Init*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_FlushEx]] (function: calls) — *export UniLog_FlushEx*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|main]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/scripts/parity-audit.py.md|CANONICAL_HEADER]] (constant: belongs_to)

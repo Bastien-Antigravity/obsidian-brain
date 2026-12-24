@@ -20,29 +20,20 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/main.py.md|COMMANDS_MAP]] (constant: calls)
-- [[obsidian-brain/08-Squad-Agent/main.py.md|main.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|approve_incident]] (function: calls) — *Applies a verified patch (when applicable) and restarts the affected service via Watchdog REST.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|get_autorepair_status]] (function: calls) — *Returns current runtime toggle, capabilities, open incident count, and circuit breaker snapshot.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|get_incident]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|list_incidents]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|reject_incident]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|resolve_incident]] (function: calls) — *Marks an active incident manually resolved without applying automated restarts.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|set_enabled]] (function: calls) — *Enables or disables autonomous AutoRepair incident triage dynamically on the fly.*
 - [[obsidian-brain/08-Squad-Agent/src/agents/autorepair.py.md|unfreeze_service]] (function: calls) — *Resets 3-strike circuit breaker freeze for a service and closes stale FROZEN signature locks.*
-- [[obsidian-brain/08-Squad-Agent/src/bootstrap/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/interfaces/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/interfaces/command.py.md|Command]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|DualLayerMemoryStore]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|PostgresMemoryStore]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|RAGMemoryStore]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|ShortTermMemory]] (class: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|retrieve]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|ensure_fleet_error_schema]] (function: calls) — *Ensures Option B schema 'watchdog_agent' and triage tables exist without requiring superuser DDL if pre-created.*
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|get_pg_pool]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|list_fleet_incidents]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|pg_pool.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|resolve_schema_name]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/maintenance/knowledge_compressor.py.md|run]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|rebuild_menu]] (function: calls) — *Pulls status, modes, and commands to rebuild the Telegram menu.*
+- [[obsidian-brain/08-Squad-Agent/src/agents/workspace_discovery.py.md|discover_registered_domain_workspaces]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/agents/workspace_discovery.py.md|is_bastien_compliant_workspace]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/agents/workspace_discovery.py.md|workspace_discovery.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[obsidian-brain/08-Squad-Agent/src/agents/base_agent.py.md|base_agent.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|discord_client.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/clients/discord_client.py.md|discord_client.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|CommandController]] (class: belongs_to)
@@ -65,7 +56,8 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|get_incident]] (function: belongs_to) — *Retrieves a single fleet incident record by ID.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|get_mode_details]] (function: belongs_to) — *Returns name and description for a mode.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|get_status]] (function: belongs_to) — *Checks Squad daemon layer health including gRPC and agent readiness states.*
-- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|list_commands]] (function: belongs_to) — *Returns a list of available subcommands and their descriptions.*
+- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|list_brains]] (function: belongs_to) — *Lists the primary brain and all discovered domain brains or external repositories.*
+- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|list_commands]] (function: belongs_to) — *Returns a list of available subcommands, descriptions, and REST allowlist flags.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|list_incidents]] (function: belongs_to) — *Lists recent fleet incidents tracked by AutoRepairCoordinator or TimescaleDB.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|main]] (function: belongs_to) — *Entry point for mock verification command run.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|process_message]] (function: belongs_to)
@@ -73,6 +65,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|refresh_telegram_menu]] (function: belongs_to) — *Triggers a live Telegram inline menu rebuild when fleet incidents change.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|register_background_task]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|reject_incident]] (function: belongs_to) — *Marks an AutoRepair incident proposal as rejected.*
+- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|reload_domain_brains]] (function: belongs_to) — *Dynamically discovers and starts any newly added domain agents without restarting the daemon.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|resolve_incident]] (function: belongs_to) — *Marks an AutoRepair incident manually resolved without restarting services.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|run_subcommand]] (function: belongs_to) — *Runs a direct sub-command script dynamically routing via controller.*
 - [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|run_subcommand_async]] (function: belongs_to) — *Triggers a subcommand in a non-blocking background task.*
@@ -84,6 +77,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/core/contr
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/core/start_squad.py.md|start_squad.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/grpc_control/service.py.md|service.py]] (calls)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|scaffold_new_brain.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/rest/rest_handler.py.md|rest_handler.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/telegram/manager.py.md|manager.py]] (calls)
 <!-- SYNC:END -->

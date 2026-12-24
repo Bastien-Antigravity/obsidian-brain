@@ -19,26 +19,14 @@ Automatically generated mirror for `universal-logger/unilog/rust/src/lib.rs`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_Get]] (function: calls) — *export UniLog_Config_Get*
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_Config_SetEx]] (function: calls) — *export UniLog_Config_SetEx*
-- [[universal-logger/src/cgo_bridge/config.go.md|UniLog_OnConfigUpdateEx]] (function: calls) — *export UniLog_OnConfigUpdateEx*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: calls) — *export UniLog_Close*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_FreeString]] (function: calls) — *export UniLog_FreeString*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_GetABIVersion]] (function: calls) — *export UniLog_GetABIVersion*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: calls) — *export UniLog_Init*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_AddMetadata]] (function: calls) — *export UniLog_AddMetadata*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_FlushEx]] (function: calls) — *export UniLog_FlushEx*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_GetLevel]] (function: calls) — *export UniLog_GetLevel*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_LogWithMetadata]] (function: calls) — *export UniLog_LogWithMetadata*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetLevel]] (function: calls) — *export UniLog_SetLevel*
-- [[universal-logger/src/cgo_bridge/logger.go.md|UniLog_SetMetadata]] (function: calls) — *export UniLog_SetMetadata*
-- [[universal-logger/src/cgo_bridge/notif_callback.go.md|UniLog_RegisterNotifCallbackEx]] (function: calls) — *export UniLog_RegisterNotifCallbackEx*
+- [[universal-logger/unilog/rust/src/ffi.rs.md|UNILOG_ABI_VERSION]] (constant: calls)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|UNILOG_OK]] (constant: calls)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|ffi.rs]] (imports)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|ffi.rs]] (same_package)
-- [[universal-logger/unilog/rust/src/level.rs.md|LogLevel.from_raw]] (method: calls) — *Converts a raw GoInt (i64) severity returned by libunilog into a canonical LogLevel.*
-- [[universal-logger/unilog/rust/src/level.rs.md|LogLevel]] (struct: calls)
-- [[universal-logger/unilog/rust/src/level.rs.md|level.rs]] (imports)
-- [[universal-logger/unilog/rust/src/level.rs.md|level.rs]] (same_package)
 - [[universal-logger/unilog/rust/src/lib.rs.md|UniLog.add_metadata]] (method: defines_method) — *Adds a single metadata field to all future logs.*
 - [[universal-logger/unilog/rust/src/lib.rs.md|UniLog.critical]] (method: defines_method)
 - [[universal-logger/unilog/rust/src/lib.rs.md|UniLog.debug]] (method: defines_method)

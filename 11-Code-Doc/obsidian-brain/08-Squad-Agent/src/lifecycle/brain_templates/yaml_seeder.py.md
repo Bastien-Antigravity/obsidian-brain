@@ -20,7 +20,16 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_build_full_capabilities_yaml]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_scan_root_for_crates]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_seed_workspace_cargo_config]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_seed_workspace_go_work]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|create_file]] (function: belongs_to) — *Creates a file with parent directory creation, respecting dry-run mode.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|create_symlink]] (function: belongs_to) — *Creates a symbolic link, respecting dry-run mode.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|generate_sandbox_standalone_yaml]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|seed_domain_repo_control]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|seed_sandbox_repo_control]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (calls)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

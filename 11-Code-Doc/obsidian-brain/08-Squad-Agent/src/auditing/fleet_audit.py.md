@@ -17,13 +17,21 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/f
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|eval_agent.py]] (same_package)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/eval_agent.py.md|main]] (function: calls) — *CLI entrypoint for `python3 08-Squad-Agent/main.py eval-agent`.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|ComplianceAuditor]] (class: calls) — *Mechanical compliance scanner for code files.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|audit_path]] (function: calls) — *Audits a path (file or recursive directory).*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (same_package)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|ci_preflight.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|run_repo_ci_preflight]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|_print_gate_errors]] (function: belongs_to) — *Prints detailed error diagnostics for any failing audit gate.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|_run_compliance_gate]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|_run_debloat_gate]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|_run_secret_leak_gate]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|_run_unit_tests_gate]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|main]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|run_fleet_audit]] (function: belongs_to)
 <!-- SYNC:END -->

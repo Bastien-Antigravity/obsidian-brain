@@ -17,9 +17,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/cpp_generator.py.md|cpp_generator.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/rust_generator.py.md|rust_generator.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (imports)

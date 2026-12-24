@@ -17,10 +17,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/c
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|infra_rules.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

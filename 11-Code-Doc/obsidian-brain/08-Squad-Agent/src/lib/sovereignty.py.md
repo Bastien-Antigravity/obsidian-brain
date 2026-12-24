@@ -23,9 +23,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lib/sovere
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lib/bootstrap.py.md|bootstrap.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|add]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/memory.py.md|memory.py]] (same_package)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/brain_health_audit.py.md|brain_health_audit.py]] (calls)

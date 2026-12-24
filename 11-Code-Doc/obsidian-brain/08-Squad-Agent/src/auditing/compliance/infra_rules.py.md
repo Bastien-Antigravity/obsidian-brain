@@ -12,7 +12,7 @@ last_sync: 2026-12-07T01:55:38.709882
 Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py`.
 
 > **Essential Process**:
-> Infrastructure and test-isolation compliance rules auditing Dockerfiles, GitHub Actions workflows, Zone 1 unit test isolation, and prohibited literal /.dockerenv checks.
+> Infrastructure and test-isolation compliance rules auditing Dockerfiles, GitHub Actions workflows, Zone 1 unit test isolation, prohibited literal /.dockerenv checks, and microservice-toolbox bypass governance.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -20,7 +20,19 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/c
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/__init__.py.md|__init__.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|_NATS_RAW_RE]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|_SIGNAL_RAW_RE]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|_SPEC_WIRE_RAW_RE]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|_TOOLBOX_BYPASS_EXEMPT_PARTS]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|_python_docstring_lines]] (function: belongs_to) — *Returns 1-based line numbers belonging exclusively to Python docstrings.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_dependabot_impl]] (function: belongs_to) — *Audits .github/dependabot.yml files for governance headers and coordinated gomod ignore rules.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_dockerenv_prohibited_impl]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_dockerfile_impl]] (function: belongs_to) — *Audits a Dockerfile for baseline runtime pinning, OCI labels, and lockfile-reproducible builds.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_github_workflow_impl]] (function: belongs_to) — *Audits .github/workflows/*.yml files for governance headers and centralized workflow delegation.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_toolbox_bypass_impl]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_unit_test_isolation_impl]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|validate_compliance.py]] (calls)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

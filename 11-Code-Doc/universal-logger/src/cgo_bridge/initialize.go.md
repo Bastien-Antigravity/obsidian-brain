@@ -13,15 +13,11 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[universal-logger/src/bootstrap/unilog.go.md|Init]] (function: calls) — *existingConfig: OPTIONAL. If provided, the logger will use this configuration instance instead of creating a new one.*
-- [[universal-logger/src/bootstrap/unilog.go.md|unilog.go]] (imports)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.closeAndWait]] (method: defines_method)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.isStopping]] (method: defines_method)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.release]] (method: defines_method)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.release]] (method: defines_method)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.retain]] (method: defines_method)
-- [[universal-logger/src/config/config_handler.go.md|DistConfig.Close]] (method: calls) — *Close detaches any multiplexed subscriber hub and closes the underlying configuration instance.*
-- [[universal-logger/src/config/config_handler.go.md|config_handler.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[universal-logger/scripts/parity-audit.py.md|parity-audit.py]] (calls)
@@ -30,17 +26,19 @@ tags:
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.closeAndWait]] (method: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.isStopping]] (method: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession.release]] (method: belongs_to)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: belongs_to)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: belongs_to) — *FacadeSession holds the state and lifecycle guards for a single library instantiation.*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|FacadeSession]] (struct: defines_method) — *FacadeSession holds the state and lifecycle guards for a single library instantiation.*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Close]] (function: belongs_to) — *export UniLog_Close*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_FreeString]] (function: belongs_to) — *export UniLog_FreeString*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_GetABIVersion]] (function: belongs_to) — *export UniLog_GetABIVersion*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|UniLog_Init]] (function: belongs_to) — *export UniLog_Init*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|UnilogABIVersion]] (constant: belongs_to) — *rule, or canonical status/level constant changes.*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|acquireSession]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|closeSession]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.release]] (method: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|configLease.retain]] (method: belongs_to)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: belongs_to)
-- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: defines_method)
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: belongs_to) — *child sessions keep the configuration alive even if the original owner closes first.*
+- [[universal-logger/src/cgo_bridge/initialize.go.md|configLease]] (struct: defines_method) — *child sessions keep the configuration alive even if the original owner closes first.*
 - [[universal-logger/src/cgo_bridge/initialize.go.md|init]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|main]] (function: belongs_to)
 - [[universal-logger/src/cgo_bridge/initialize.go.md|newConfigLease]] (function: belongs_to)
@@ -59,6 +57,7 @@ tags:
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (calls)
 - [[universal-logger/src/cgo_bridge/vba_message_pump_stub.go.md|vba_message_pump_stub.go]] (same_package)
 - [[universal-logger/unilog/cpp/UniversalLogger.hpp.md|UniversalLogger.hpp]] (calls)
+- [[universal-logger/unilog/python/test_unilog.py.md|test_unilog.py]] (calls)
 - [[universal-logger/unilog/python/unilog/facade.py.md|facade.py]] (calls)
 - [[universal-logger/unilog/rust/src/lib.rs.md|lib.rs]] (calls)
 <!-- SYNC:END -->

@@ -20,6 +20,7 @@ Automatically generated mirror for `universal-logger/unilog/rust/src/ffi.rs`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
+- [[universal-logger/unilog/rust/src/ffi.rs.md|UNILOG_ABI_VERSION]] (constant: belongs_to)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|UNILOG_OK]] (constant: belongs_to)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|c_callback_bridge_ex]] (function: belongs_to)
 - [[universal-logger/unilog/rust/src/ffi.rs.md|c_notif_callback_bridge_ex]] (function: belongs_to)

@@ -23,35 +23,23 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/bootstrap/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/convert_agents.py.md|compile_skills]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/convert_agents.py.md|convert_agents.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|get_pg_pool]] (function: calls)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|pg_pool.py]] (imports)
-- [[obsidian-brain/08-Squad-Agent/src/lib/pg_pool.py.md|resolve_schema_name]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|execute]] (function: calls) — *Implements Command interface to run a quick mock verification check.*
+- [[obsidian-brain/08-Squad-Agent/src/core/controller.py.md|main]] (function: calls) — *Entry point for mock verification command run.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|bake_satellite_squad_skills]] (function: calls) — *Runs convert-agents inside the newly scaffolded satellite brain to bake IDE skills.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|seed_satellite_brain_files]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|seed_workspace_files]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_build_full_capabilities_yaml]] (function: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (calls)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_register_workspace_with_rag]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_resolve_rag_base_url]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_resolve_rag_purge_url]] (function: belongs_to) — *Resolves the 09-RAG-Engine REST purge URL.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_scan_root_for_crates]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_seed_workspace_cargo_config]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|_seed_workspace_go_work]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_file]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|create_symlink]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|destroy_sandbox_brain]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|generate_sandbox_standalone_yaml]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|get_allocated_ecosystem_ports]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|is_port_in_use]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|launch_satellite_docker]] (function: belongs_to) — *Launches the newly scaffolded satellite brain squad-agent in Docker.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|main]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|resolve_active_fleet_host]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|resolve_available_ports]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|scaffold_brain]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|scaffold_workspace]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|seed_domain_repo_control]] (function: belongs_to)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_new_brain.py.md|seed_sandbox_repo_control]] (function: belongs_to)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details
