@@ -19,13 +19,11 @@ Automatically generated mirror for `watchdog-agent/src/config/heal.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[watchdog-agent/src/supervisor/supervisor.go.md|LogInfo]] (function: calls)
-- [[watchdog-agent/src/supervisor/types.go.md|types.go]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[watchdog-agent/main.go.md|main.go]] (calls)
-- [[watchdog-agent/main.go.md|main.go]] (imports)
 - [[watchdog-agent/src/config/heal.go.md|HealSymlinks]] (function: belongs_to) — *HealSymlinks heals ecosystem configuration symlinks pointing to the central native.yaml.*
-- [[watchdog-agent/src/config/heal.go.md|SymlinkTarget]] (struct: belongs_to)
+- [[watchdog-agent/src/config/heal.go.md|SymlinkTarget]] (struct: belongs_to) — *SymlinkTarget pairs a workspace-relative link location with its expected relative target.*
+- [[watchdog-agent/src/config/heal.go.md|healLog]] (function: belongs_to)
 - [[watchdog-agent/src/config/heal.go.md|safeLinkOrCopy]] (function: belongs_to)
 <!-- SYNC:END -->

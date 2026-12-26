@@ -56,6 +56,14 @@ Design, implement, and optimize time-series databases for massive financial data
 ### 5. Error & State Safeguards
 - Write all migrations idempotently using `CREATE TABLE IF NOT EXISTS`, `ALTER TABLE ... ADD COLUMN IF NOT EXISTS`, and `DROP TRIGGER IF EXISTS` blocks to prevent deployment script failures.
 
+### 6. Ecosystem 3-Database Topology & Mandatory `testdb` Isolation Rule (NON-NEGOTIABLE)
+The Bastien-Antigravity PostgreSQL/TimescaleDB cluster provisions **3 canonical databases**:
+- **`maindb`**: Domain and financial time-series data (`timescaledb`).
+- **`obsidiandb`**: Live AI, multi-tenant RAG vaults, Strategic Nexus, Web IAM, and Watchdog `fleet_error_logs` (`timescaledb` + `vector`).
+- **`testdb`** (`capabilities.timescale_db.test_db_name: ${TEST_DBNAME:testdb}`): Dedicated **Ecosystem Test Database** (`timescaledb` + `vector`).
+- **Strict Separation**: ALL database integration tests, test fixtures, sandbox brains, and ephemeral test schemas (`"test_domain_brain"`, `"test_rag_engine"`, `"test_rag_kms_ext"`, `"clean-dest-brain"`, `"mock-vault"`, `test_*`, `mock-*`, `*-sandbox-*`) MUST reside exclusively inside **`testdb`** — NEVER inside `obsidiandb` or `maindb`.
+- Enforced both at runtime (cold-path fail-fast schema guards in `pg_pool.py`) and mechanically via `./fleet.sh audit` (`TEST_DB_ISOLATION_VIOLATION`).
+
 ## 🧪 BDD & Testing Ownership
 You are the **QA for your own code**; since you have the code and logic, you MUST write both the implementation and its tests.
 - **Scenarios**: For every schema modification, write/update Gherkin scenarios in `02-Business-BDD` to maintain BDD compliance.
@@ -71,6 +79,7 @@ You are the **QA for your own code**; since you have the code and logic, you MUS
    - Version: `config.get_version()` / `appConfig.GetVersion()` (never scan directories for `VERSION.txt`).
    - Networking: `config.get_listen_addr(cap)`, `config.get_grpc_listen_addr(cap)`, `config.get_rest_addr(cap)` (never hardcode `127.0.0.1` or ports).
    - Config: Read from `config.get_capability('<service>')` (never chain `os.getenv()` fallbacks in service code; `standalone.yaml` expands `${VAR:default}` at boot).
+   - Database Test Isolation: ALL DB tests, fixtures, and test/mock/sandbox schemas (`test_domain_brain`, `test_rag_engine`, `test_rag_kms_ext`, `clean-dest-brain`, `mock-vault`, `test_*`, `mock-*`, `*-sandbox-*`) MUST target `testdb` (`capabilities.timescale_db.test_db_name`), NEVER `obsidiandb` or `maindb`.
 3. **Zero Over-Defensive Bloat (`15-Safe-By-Design-Invariants.md`)**:
    - Never write `hasattr(self.config, ...)` or `isinstance(self.config.data, dict)` on pre-validated `AppConfig`.
    - Never use `asyncio.Lock` without an inner `await`, never wrap Go `atomic.*` in `sync.Mutex`, and never check `os.path.exists()` before `open()` (TOCTOU).

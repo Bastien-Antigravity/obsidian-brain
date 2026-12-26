@@ -52,6 +52,7 @@ Development (BDD) to write strict test specifications *before* the Developer wri
 11. **Test-First Integrity Directives**:
     - **Never Request Source Code Changes to Pass Tests**: Tests must accurately reflect production requirements. If a test fails due to incorrect mock configuration, missing protocol handshakes (`tcp-hello`), or timing assumptions, update the test fixture—NEVER request or modify production code to satisfy a test.
     - **Rely on Framework Guarantees**: Acknowledge that microservice communication contracts, handshake protocols, protobuf schemas, and configuration structures are safe-by-design. Tests should validate realistic edge cases without demanding defensive boilerplate in production code.
+    - **Mandatory `testdb` Database Isolation**: ALL PostgreSQL/TimescaleDB integration tests and test schemas (`test_domain_brain`, `test_rag_engine`, `test_rag_kms_ext`, `clean-dest-brain`, `mock-vault`, `test_*`, `mock-*`, `*-sandbox-*`) MUST target the dedicated ecosystem **`testdb`** database (`capabilities.timescale_db.test_db_name`). Block any test that creates schemas, tables, or workspace registrations inside live `obsidiandb` or `maindb` (`TEST_DB_ISOLATION_VIOLATION`).
 
 ## 🤝 Collaboration Protocol
 - **Input**: Receives `Architecture-Blueprint.md` from the **Architect**.
@@ -74,6 +75,7 @@ Development (BDD) to write strict test specifications *before* the Developer wri
    - Version: `config.get_version()` / `appConfig.GetVersion()` (never scan directories for `VERSION.txt`).
    - Networking: `config.get_listen_addr(cap)`, `config.get_grpc_listen_addr(cap)`, `config.get_rest_addr(cap)` (never hardcode `127.0.0.1` or ports).
    - Config: Read from `config.get_capability('<service>')` (never chain `os.getenv()` fallbacks in service code; `standalone.yaml` expands `${VAR:default}` at boot).
+   - Database Test Isolation: ALL DB tests, fixtures, and test/mock/sandbox schemas (`test_domain_brain`, `test_rag_engine`, `test_rag_kms_ext`, `clean-dest-brain`, `mock-vault`, `test_*`, `mock-*`, `*-sandbox-*`) MUST target `testdb` (`capabilities.timescale_db.test_db_name`), NEVER `obsidiandb` or `maindb`.
 3. **Zero Over-Defensive Bloat (`15-Safe-By-Design-Invariants.md`)**:
    - Never write `hasattr(self.config, ...)` or `isinstance(self.config.data, dict)` on pre-validated `AppConfig`.
    - Never use `asyncio.Lock` without an inner `await`, never wrap Go `atomic.*` in `sync.Mutex`, and never check `os.path.exists()` before `open()` (TOCTOU).

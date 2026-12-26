@@ -17,21 +17,18 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/worksp
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|flush]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|write]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|is_test_or_ephemeral_schema]] (function: calls) — *Returns True when schema_name belongs to a test, mock, or ephemeral sandbox fixture.*
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|pg_pool.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (same_package)
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|WorkspaceRegistry]] (class: belongs_to) — *Thread-safe registry mapping brain_id partitions to filesystem workspace and vault roots.*
+- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_EPHEMERAL_PATH_MARKERS]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_discover_from_extra_dir]] (function: belongs_to) — *Scans EXTRA_WORKSPACES_DIR immediate subdirectories for domain vaults.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_discover_from_extra_env]] (function: belongs_to) — *Parses EXTRA_WORKSPACES comma- or colon-separated entries ('brain_id=/path' or '/path').*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_discover_workspaces]] (function: belongs_to) — *Discovers domain workspaces from env vars and persisted YAML configuration.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_infer_vault_path]] (function: belongs_to) — *Resolves the Obsidian vault root inside a domain workspace directory.*
+- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_is_ephemeral_test_workspace]] (function: belongs_to) — *Returns True if brain_id or workspace_path represents an ephemeral/test scaffold workspace.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_load_persisted_config]] (function: belongs_to) — *Loads persisted domain workspace entries from workspaces.yaml if present.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_persist_config]] (function: belongs_to) — *Persists extra workspace registrations to workspaces.yaml when writable.*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|_set_workspace_internal]] (function: belongs_to)
@@ -45,14 +42,6 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/core/worksp
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|resolve_vault_root]] (function: belongs_to) — *Resolves the Obsidian vault root directory for the given brain_id (defaults to primary).*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|resolve_workspace_root]] (function: belongs_to) — *Resolves the workspace root directory for the given brain_id (defaults to primary).*
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|unregister_workspace]] (function: belongs_to) — *Unregisters a domain workspace. Refuses to unregister primary 'obsidian-brain'.*
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/facade/rag_facade.py.md|rag_facade.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|tools.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/tools.py.md|tools.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|file_watcher.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/watcher/file_watcher.py.md|file_watcher.py]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

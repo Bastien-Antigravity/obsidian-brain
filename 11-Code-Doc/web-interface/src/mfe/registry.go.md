@@ -19,106 +19,42 @@ Automatically generated mirror for `web-interface/src/mfe/registry.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/logclient/log_service.pb.go.md|ContractsResponse.GetVersion]] (method: calls)
-- [[web-interface/src/mfe/registry.go.md|CanvasSpec.UnmarshalJSON]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|HealthSpec.UnmarshalJSON]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.EnsureFoundationalServices]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.HandleGetContracts]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.Register]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.SetAppConfig]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.Unregister]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.enrichRuntimeMeta]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.enrichServiceDefaults]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.ensureFoundationalServicesLocked]] (method: defines_method)
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: defines_method) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
+- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: defines_method) — *Sorted deterministically by Layer, Priority, Category, NavTitle, Name, and RegisteredAt.*
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: defines_method) — *RegisterExtended registers a microservice with full extended metadata fields.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Register]] (method: defines_method) — *Register adds or updates a microfrontend service in the registry with automatic deduplication.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAccessHooks]] (method: defines_method) — *SetAccessHooks wires optional zero-leakage per-request service visibility filtering and ETag scoping.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: defines_method) — *(such as local.web_interface.public_url) so MFE script URLs served from that host are permitted.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAppConfig]] (method: defines_method) — *SetAppConfig stores the active AppConfig reference for dynamic capability and mode enrichment.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetOnRegisteredHook]] (method: defines_method) — *SetOnRegisteredHook registers a callback invoked whenever a service spec is registered.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetStrictMFEAllowlist]] (method: defines_method) — *SetStrictMFEAllowlist toggles strict SSRF allowlist enforcement for absolute MFE script URLs.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Unregister]] (method: defines_method) — *Unregister removes a service from the registry by name or tag, persisting changes immediately.*
+- [[web-interface/src/mfe/registry.go.md|Registry.getAccessHooks]] (method: defines_method)
 - [[web-interface/src/mfe/registry.go.md|Registry.getAllowedPublicHosts]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.handleList]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.handleRegister]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.load]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.saveLocked]] (method: defines_method)
-- [[web-interface/src/mfe/registry.go.md|Registry.save]] (method: defines_method)
+- [[web-interface/src/mfe/registry.go.md|Registry.isStrictAllowlist]] (method: defines_method)
 - [[web-interface/src/mfe/registry.go.md|Registry.setAllowedPublicHostLocked]] (method: defines_method)
-- [[web-interface/src/mfe/registry_test.go.md|mockLogger.Close]] (method: calls)
-- [[web-interface/src/mfe/registry_test.go.md|mockLogger.Error]] (method: calls)
-- [[web-interface/src/mfe/registry_test.go.md|mockLogger.Info]] (method: calls)
-- [[web-interface/src/mfe/registry_test.go.md|mockLogger.Warning]] (method: calls)
-- [[web-interface/src/mfe/registry_test.go.md|registry_test.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/cmd/web-interface/fleet_health_scenario_test.go.md|fleet_health_scenario_test.go]] (calls)
-- [[web-interface/cmd/web-interface/fleet_health_scenario_test.go.md|fleet_health_scenario_test.go]] (imports)
-- [[web-interface/cmd/web-interface/home_dynamic_test.go.md|home_dynamic_test.go]] (calls)
-- [[web-interface/cmd/web-interface/home_dynamic_test.go.md|home_dynamic_test.go]] (imports)
-- [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)
-- [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
-- [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (calls)
-- [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (imports)
-- [[web-interface/src/mfe/registry.go.md|Alias]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|CanvasSpec.UnmarshalJSON]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|CanvasSpec]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|CanvasSpec]] (struct: defines_method)
-- [[web-interface/src/mfe/registry.go.md|CustomTab]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Dependency]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|HealthSpec.UnmarshalJSON]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|HealthSpec]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|HealthSpec]] (struct: defines_method)
+- [[web-interface/src/mfe/handlers.go.md|handlers.go]] (calls)
+- [[web-interface/src/mfe/handlers.go.md|handlers.go]] (same_package)
 - [[web-interface/src/mfe/registry.go.md|NewRegistry]] (function: belongs_to) — *NewRegistry instantiates a new Registry, loading existing services from disk.*
-- [[web-interface/src/mfe/registry.go.md|Registry.EnsureFoundationalServices]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.HandleGetContracts]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.RegisterHandlers]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.Register]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.SetAppConfig]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.Unregister]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.enrichRuntimeMeta]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.enrichServiceDefaults]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.ensureFoundationalServicesLocked]] (method: belongs_to)
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: belongs_to) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
+- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: belongs_to) — *Sorted deterministically by Layer, Priority, Category, NavTitle, Name, and RegisteredAt.*
+- [[web-interface/src/mfe/registry.go.md|Registry.RegisterExtended]] (method: belongs_to) — *RegisterExtended registers a microservice with full extended metadata fields.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Register]] (method: belongs_to) — *Register adds or updates a microfrontend service in the registry with automatic deduplication.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAccessHooks]] (method: belongs_to) — *SetAccessHooks wires optional zero-leakage per-request service visibility filtering and ETag scoping.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAllowedPublicHost]] (method: belongs_to) — *(such as local.web_interface.public_url) so MFE script URLs served from that host are permitted.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetAppConfig]] (method: belongs_to) — *SetAppConfig stores the active AppConfig reference for dynamic capability and mode enrichment.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetOnRegisteredHook]] (method: belongs_to) — *SetOnRegisteredHook registers a callback invoked whenever a service spec is registered.*
+- [[web-interface/src/mfe/registry.go.md|Registry.SetStrictMFEAllowlist]] (method: belongs_to) — *SetStrictMFEAllowlist toggles strict SSRF allowlist enforcement for absolute MFE script URLs.*
+- [[web-interface/src/mfe/registry.go.md|Registry.Unregister]] (method: belongs_to) — *Unregister removes a service from the registry by name or tag, persisting changes immediately.*
+- [[web-interface/src/mfe/registry.go.md|Registry.getAccessHooks]] (method: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|Registry.getAllowedPublicHosts]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.handleList]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.handleRegister]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.load]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.saveLocked]] (method: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|Registry.save]] (method: belongs_to)
+- [[web-interface/src/mfe/registry.go.md|Registry.isStrictAllowlist]] (method: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|Registry.setAllowedPublicHostLocked]] (method: belongs_to)
 - [[web-interface/src/mfe/registry.go.md|Registry]] (struct: belongs_to) — *Registry manages the registration and listing of microfrontend services.*
 - [[web-interface/src/mfe/registry.go.md|Registry]] (struct: defines_method) — *Registry manages the registration and listing of microfrontend services.*
-- [[web-interface/src/mfe/registry.go.md|Service]] (struct: belongs_to) — *Register adds or updates a microfrontend service in the registry with automatic deduplication.*
-- [[web-interface/src/mfe/registry.go.md|computeSpecHash]] (function: belongs_to)
+- [[web-interface/src/mfe/registry.go.md|ResolveRegistryPath]] (function: belongs_to) — *local.web_interface.mfe_registry_path, falling back to mfe_services.json when unset.*
 - [[web-interface/src/mfe/registry.go.md|extractAllowedHost]] (function: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|isValidDNSLabel]] (function: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|isValidScriptURL]] (function: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|parsePriority]] (function: belongs_to)
-- [[web-interface/src/mfe/registry.go.md|registerReq]] (struct: belongs_to)
-- [[web-interface/src/mfe/registry_test.go.md|registry_test.go]] (calls)
-- [[web-interface/src/mfe/registry_test.go.md|registry_test.go]] (same_package)
-- [[web-interface/src/middleware/middleware.go.md|middleware.go]] (calls)
-- [[web-interface/src/postgres_browser/contracts.go.md|contracts.go]] (calls)
-- [[web-interface/src/postgres_browser/explorer.go.md|explorer.go]] (calls)
-- [[web-interface/src/postgres_browser/timescale_stats.go.md|timescale_stats.go]] (calls)
 - [[web-interface/src/renderer/renderer.go.md|renderer.go]] (calls)
-- [[web-interface/src/router/architecture_hygiene_test.go.md|architecture_hygiene_test.go]] (calls)
-- [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (calls)
-- [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (calls)
-- [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (imports)
-- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (calls)
-- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (imports)
-- [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (calls)
-- [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (calls)
-- [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (imports)
-- [[web-interface/src/router/mesh_topology_test.go.md|mesh_topology_test.go]] (calls)
-- [[web-interface/src/router/mesh_topology_test.go.md|mesh_topology_test.go]] (imports)
-- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (calls)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (calls)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (imports)
-- [[web-interface/src/router/spec_exchange_test.go.md|spec_exchange_test.go]] (calls)
-- [[web-interface/src/router/spec_exchange_test.go.md|spec_exchange_test.go]] (imports)
-- [[web-interface/src/router/static.go.md|static.go]] (calls)
-- [[web-interface/src/telegram/manager.go.md|manager.go]] (calls)
 <!-- SYNC:END -->

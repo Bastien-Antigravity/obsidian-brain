@@ -21,20 +21,31 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout.go`.
 
 ### 🔌 Consumers (Inbound)
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (calls)
+- [[safe-socket/safe_socket.go.md|safe_socket.go]] (imports)
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (calls)
-- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
+- [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (imports)
+- [[safe-socket/src/models/hybrid_timeout.go.md|DefaultNetworkConnectTimeout]] (constant: belongs_to) — *DefaultNetworkConnectTimeout is the fallback TCP/TLS dial timeout when profile timeout is 0.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|DefaultServerShutdownTimeout]] (constant: belongs_to) — *DefaultServerShutdownTimeout bounds graceful connection draining on SocketServer.Close.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DefaultUDPIdleTimeout]] (constant: belongs_to) — *DefaultUDPIdleTimeout bounds single-datagram UDP socket reads/writes.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPClientHeartbeat]] (constant: belongs_to) — *DockerTCPClientHeartbeat satisfies the 2.5x safety ratio for DockerTCPClientIdleTimeout.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPClientIdleTimeout]] (constant: belongs_to) — *DockerTCPClientIdleTimeout drives a 12s (30s / 2.5) client heartbeat to prevent conntrack eviction.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPKeepAlivePeriod]] (constant: belongs_to) — *DockerTCPKeepAlivePeriod sets the OS TCP keepalive interval inside Docker/multi-host bridges.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DockerTCPServerIdleTimeout]] (constant: belongs_to) — *DockerTCPServerIdleTimeout reaps crashed container peers rapidly across Docker bridges/overlays.*
-- [[safe-socket/src/models/hybrid_timeout.go.md|IsDockerRuntime]] (function: belongs_to) — *IsDockerRuntime detects containerized execution from DOCKER_ENV or CONTAINER environment markers.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|IsDockerRuntime]] (function: belongs_to) — *IsDockerRuntime detects containerized execution strictly from DOCKER_ENV=true.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPClientHeartbeat]] (constant: belongs_to) — *LocalTCPClientHeartbeat satisfies the 2.5x safety ratio for LocalTCPClientIdleTimeout.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPClientIdleTimeout]] (constant: belongs_to) — *LocalTCPClientIdleTimeout drives a 24s (60s / 2.5) client heartbeat on native loopback hosts.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPKeepAlivePeriod]] (constant: belongs_to) — *LocalTCPKeepAlivePeriod sets the OS TCP keepalive interval on native local hosts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|LocalTCPServerIdleTimeout]] (constant: belongs_to) — *LocalTCPServerIdleTimeout bounds zombie sockets on native loopback hosts.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|MinHeartbeatThresholdLocal]] (constant: belongs_to) — *MinHeartbeatThresholdLocal disables automatic heartbeats below 150ms on local loopback links.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|MinHeartbeatThresholdNetwork]] (constant: belongs_to) — *MinHeartbeatThresholdNetwork disables automatic heartbeats below 300ms on network links.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|MinHeartbeatThresholdSHM]] (constant: belongs_to) — *MinHeartbeatThresholdSHM disables automatic heartbeats below 50ms on shared memory links.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: belongs_to) — *NewHybridSocketConfig constructs a SocketConfig pre-populated with hybrid transport/mode timeouts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolveHybridTimeouts]] (function: belongs_to) — *profile/transport name, socket role ("client" or "server"), and deployment mode (isDocker).*
-- [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (calls)
-- [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (same_package)
+- [[safe-socket/src/models/hybrid_timeout.go.md|ResolveIsDocker]] (function: belongs_to) — *otherwise falling back to IsDockerRuntime().*
+- [[safe-socket/src/models/hybrid_timeout.go.md|ResolveRuntimeConfig]] (function: belongs_to) — *factory, SocketClient, and SocketServer.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|ResolvedSocketConfig]] (struct: belongs_to) — *configuration derived from SocketProfile, SocketConfig, and deployment environment.*
+- [[safe-socket/src/models/hybrid_timeout.go.md|isShmTransportName]] (function: belongs_to)
+- [[safe-socket/src/protocols/hello_protocol.go.md|hello_protocol.go]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

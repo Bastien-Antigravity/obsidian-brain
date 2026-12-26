@@ -23,16 +23,16 @@ Automatically generated mirror for `web-interface/src/postgres_browser/handler.g
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.getDatabase]] (method: calls)
-- [[web-interface/src/postgres_browser/connection.go.md|connection.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|connection_test.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Error]] (method: calls)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Info]] (method: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)
-- [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
+- [[web-interface/src/postgres_browser/explorer.go.md|explorer.go]] (calls)
+- [[web-interface/src/postgres_browser/explorer.go.md|explorer.go]] (same_package)
 - [[web-interface/src/postgres_browser/handler.go.md|RegisterPostgresBrowserRoutes]] (function: belongs_to) — *RegisterPostgresBrowserRoutes maps browser HTTP endpoints and returns the wrapped handler.*
+- [[web-interface/src/postgres_browser/handler.go.md|isCallerIAMAdmin]] (function: belongs_to)
+- [[web-interface/src/postgres_browser/handler.go.md|isSensitiveIAMColumn]] (function: belongs_to)
+- [[web-interface/src/postgres_browser/query_runner.go.md|query_runner.go]] (calls)
+- [[web-interface/src/postgres_browser/query_runner.go.md|query_runner.go]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

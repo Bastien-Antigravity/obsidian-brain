@@ -26,7 +26,19 @@ Automatically generated mirror for `sandbox-testing/02-Scenarios/python/scaffold
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|DOCKER_DEPLOY_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|REPO_CONTROL_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|SANDBOX_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|SQUAD_AGENT_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|TEST_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|TestScaffoldingScenario]] (class: belongs_to) — *Sandbox Scenario Test for Microservice Scaffolding & Ecosystem Coherence.*
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|WORKSPACE_ROOT]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|_CI_CFG_FILE]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|_CI_TMP_DIR]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|_NATIVE_YAML]] (constant: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|setUp]] (function: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|tearDown]] (function: belongs_to)
+- [[sandbox-testing/02-Scenarios/python/scaffolding_scenario_test.py.md|test_scaffolding_scenario_full_lifecycle]] (function: belongs_to)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

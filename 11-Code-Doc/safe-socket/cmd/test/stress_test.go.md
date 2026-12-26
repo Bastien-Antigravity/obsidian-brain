@@ -21,10 +21,8 @@ Automatically generated mirror for `safe-socket/cmd/test/stress_test.go`.
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (same_package)
 - [[safe-socket/cmd/test/factory_test.go.md|freeTCPAddr]] (function: calls)
-- [[safe-socket/cmd/test/identity_test.go.md|MockTransport.Close]] (method: calls)
-- [[safe-socket/cmd/test/identity_test.go.md|MockTransport.ReadMessage]] (method: calls)
-- [[safe-socket/cmd/test/identity_test.go.md|MockTransport.Write]] (method: calls)
-- [[safe-socket/cmd/test/identity_test.go.md|identity_test.go]] (same_package)
+- [[safe-socket/src/factory/socket_factory.go.md|Create]] (function: calls) — *An interfaces.Socket which can be used to Send/Receive (Client) or Accept (Server).*
+- [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (imports)
 - [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (imports)
 
 ### 🔌 Consumers (Inbound)

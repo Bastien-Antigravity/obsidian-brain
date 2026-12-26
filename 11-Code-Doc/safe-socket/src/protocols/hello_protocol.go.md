@@ -19,38 +19,25 @@ Automatically generated mirror for `safe-socket/src/protocols/hello_protocol.go`
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/interfaces/transport.go.md|transport.go]] (imports)
-- [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (imports)
-- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: defines_method) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
+- [[safe-socket/src/interfaces/logger.go.md|logger.go]] (imports)
+- [[safe-socket/src/models/hybrid_timeout.go.md|hybrid_timeout.go]] (imports)
+- [[safe-socket/src/models/logger.go.md|logger.go]] (imports)
+- [[safe-socket/src/models/socket_config.go.md|socket_config.go]] (imports)
+- [[safe-socket/src/profiles/base_profile.go.md|BaseProfile.GetName]] (method: calls) — *GetName returns the unique identity name for this profile.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.DecapsulateSender]] (method: defines_method) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: defines_method) — *Decapsulate unwraps a PacketEnvelope and returns the payload alongside a minimal HelloMsg.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Encapsulate]] (method: defines_method) — *Encapsulate wraps the user payload into a PacketEnvelope.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Initiate]] (method: defines_method) — *Initiate executes the handshake sequence or protocol logic (Client).*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.WaitInitiation]] (method: defines_method) — *WaitInitiation waits for a HelloMsg from the client and unmarshals it.*
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.SetFromAddress]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.SetFromHost]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.SetFromName]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.SetFromPublicIP]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.SetToAddress]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|HelloMsg.String]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|NewRootHelloMsg]] (function: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|NewRootPacketEnvelope]] (function: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|PacketEnvelope.Payload]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|PacketEnvelope.SenderID]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|PacketEnvelope.SetPayload]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|PacketEnvelope.SetSenderID]] (method: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|ReadRootHelloMsg]] (function: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|ReadRootPacketEnvelope]] (function: calls)
-- [[safe-socket/src/schemas/messages.capnp.go.md|messages.capnp.go]] (imports)
+- [[safe-socket/src/utils/machine_detector.go.md|GetMachineDetector]] (function: calls) — *GetMachineDetector returns the singleton MachineDetector instance.*
+- [[safe-socket/src/utils/machine_detector.go.md|MachineDetector.Hostname]] (method: calls) — *on every handshake, refreshing automatically alongside NIC interfaces.*
+- [[safe-socket/src/utils/machine_detector.go.md|machine_detector.go]] (imports)
+- [[safe-socket/src/utils/tls_resolver.go.md|tls_resolver.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (calls)
-- [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (imports)
-- [[safe-socket/src/facade/enveloped_connection.go.md|enveloped_connection.go]] (calls)
-- [[safe-socket/src/facade/enveloped_connection.go.md|enveloped_connection.go]] (imports)
-- [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (calls)
-- [[safe-socket/src/facade/socket_client.go.md|socket_client.go]] (imports)
-- [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (calls)
-- [[safe-socket/src/facade/socket_server.go.md|socket_server.go]] (imports)
-- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: belongs_to) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|BuildHelloMsgFromSender]] (function: belongs_to) — *BuildHelloMsgFromSender constructs a minimal Cap'n Proto HelloMsg populated with senderID.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.DecapsulateSender]] (method: belongs_to) — *without allocating a synthetic Cap'n Proto HelloMsg segment on the hot path.*
+- [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Decapsulate]] (method: belongs_to) — *Decapsulate unwraps a PacketEnvelope and returns the payload alongside a minimal HelloMsg.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Encapsulate]] (method: belongs_to) — *Encapsulate wraps the user payload into a PacketEnvelope.*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.Initiate]] (method: belongs_to) — *Initiate executes the handshake sequence or protocol logic (Client).*
 - [[safe-socket/src/protocols/hello_protocol.go.md|HelloProtocol.WaitInitiation]] (method: belongs_to) — *WaitInitiation waits for a HelloMsg from the client and unmarshals it.*

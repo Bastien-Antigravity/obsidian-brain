@@ -19,101 +19,32 @@ Automatically generated mirror for `web-interface/src/router/dynamic.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/graph/vault_parser.go.md|GetVaultGraphForBrain]] (function: calls) — *GetVaultGraphForBrain returns the parsed knowledge graph for the specified brain ID.*
-- [[web-interface/src/graph/vault_parser.go.md|GetVaultGraph]] (function: calls) — *GetVaultGraph returns the parsed knowledge graph, serving from cache if valid.*
-- [[web-interface/src/graph/vault_parser.go.md|ListAvailableVaults]] (function: calls) — *and optional workspaces.yaml.*
-- [[web-interface/src/graph/vault_parser.go.md|LoadPersistedWorkspaces]] (function: calls) — *or <primaryVault>/09-RAG-Engine/workspaces.yaml using yaml.v3.*
-- [[web-interface/src/graph/vault_parser.go.md|ResolveVaultPath]] (function: calls) — *ResolveVaultPath discovers the active obsidian-brain vault directory on the host filesystem.*
-- [[web-interface/src/graph/vault_parser.go.md|SplitExtraWorkspaces]] (function: calls) — *'brain_id=' prefixes and returning cleaned filesystem paths.*
-- [[web-interface/src/graph/vault_parser_test.go.md|vault_parser_test.go]] (imports)
-- [[web-interface/src/logclient/log_service.pb.go.md|ContractsResponse.GetVersion]] (method: calls)
-- [[web-interface/src/logclient/log_service_grpc.pb.go.md|logBridgeClient.GetTailLogs]] (method: calls)
-- [[web-interface/src/logclient/log_service_grpc.pb.go.md|log_service_grpc.pb.go]] (imports)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
-- [[web-interface/src/mfe/registry.go.md|Registry.List]] (method: calls)
+- [[web-interface/src/mfe/handlers.go.md|handlers.go]] (imports)
 - [[web-interface/src/mfe/registry.go.md|registry.go]] (imports)
-- [[web-interface/src/renderer/renderer.go.md|RenderPageWithMetadata]] (function: calls) — *RenderPageWithMetadata renders a page with category, title, subtitle, icon, and navigation categories.*
-- [[web-interface/src/renderer/renderer.go.md|RenderPage]] (function: calls) — *RenderPage parses templates and executes them using context-resolved configuration parameters.*
-- [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-- [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (same_package)
-- [[web-interface/src/router/autodiscovery.go.md|slugify]] (function: calls)
-- [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (same_package)
-- [[web-interface/src/router/contracts_bridges.go.md|handleGetNatsContracts]] (function: calls)
-- [[web-interface/src/router/contracts_bridges.go.md|handleGetTeleRemoteContracts]] (function: calls)
-- [[web-interface/src/router/log_bridge.go.md|getLogBridgeClient]] (function: calls) — *getLogBridgeClient resolves or reuses the singleton gRPC connection to log-server.*
-- [[web-interface/src/router/log_bridge.go.md|handleGetLogContracts]] (function: calls) — *falling back only to log-server's own published ServiceSpec in the MFE registry if gRPC is unavailable.*
-- [[web-interface/src/router/log_bridge.go.md|handleGetTailLogs]] (function: calls) — *handleGetTailLogs queries recent buffered logs from log-server ring buffer via gRPC*
-- [[web-interface/src/router/log_bridge.go.md|handleStreamLogsSSE]] (function: calls) — *handleStreamLogsSSE streams incoming fleet logs in real-time over HTTP Server-Sent Events (SSE).*
-- [[web-interface/src/router/log_bridge.go.md|log_bridge.go]] (same_package)
-- [[web-interface/src/router/mesh_topology.go.md|BuildMeshTopology]] (function: calls) — *BuildMeshTopology generates the authoritative, dynamic interservice topology graph.*
-- [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (same_package)
-- [[web-interface/src/router/mesh_topology.go.md|normalizeTopologyNodeID]] (function: calls)
-- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (same_package)
-- [[web-interface/src/router/mfe_proxy.go.md|registerReverseProxyRoutes]] (function: calls) — *microservices through web-interface without cross-origin CORS preflights or exposed ports.*
-- [[web-interface/src/router/router.go.md|requireAuth]] (function: calls) — *If the user_id session property is missing (0), the request is redirected to the /login endpoint.*
-- [[web-interface/src/router/router.go.md|router.go]] (same_package)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
-- [[web-interface/src/router/router_test.go.md|testLogger.Close]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Critical]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Debug]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Error]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Info]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Warning]] (method: calls)
+- [[web-interface/src/router/auth_routes.go.md|auth_routes.go]] (same_package)
+- [[web-interface/src/router/auth_routes.go.md|registerAuthAndToolboxRoutes]] (function: calls)
+- [[web-interface/src/router/iam_routes.go.md|iam_routes.go]] (same_package)
+- [[web-interface/src/router/iam_routes.go.md|registerIAMRoutes]] (function: calls)
+- [[web-interface/src/router/mcp_brain_routes.go.md|mcp_brain_routes.go]] (same_package)
+- [[web-interface/src/router/mcp_brain_routes.go.md|registerMCPAndBrainRoutesWithSession]] (function: calls)
+- [[web-interface/src/router/system_routes.go.md|registerSystemAndTelemetryRoutes]] (function: calls)
+- [[web-interface/src/router/system_routes.go.md|system_routes.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- [[web-interface/cmd/web-interface/fleet_health_scenario_test.go.md|fleet_health_scenario_test.go]] (calls)
-- [[web-interface/cmd/web-interface/home_dynamic_test.go.md|home_dynamic_test.go]] (calls)
-- [[web-interface/cmd/web-interface/main.go.md|main.go]] (calls)
-- [[web-interface/cmd/web-interface/main_test.go.md|main_test.go]] (calls)
-- [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (calls)
-- [[web-interface/src/router/contracts_bridges.go.md|contracts_bridges.go]] (same_package)
-- [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (calls)
-- [[web-interface/src/router/contracts_bridges_test.go.md|contracts_bridges_test.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|BuildServiceAIContext]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|BuildServiceRegistry]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|FleetHealthResponse]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|MCPCallRecord]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|RecordServiceHeartbeat]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|ServiceAIContextResponse]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|ServiceHealthStatus]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|ServiceProtocolSpec]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|ServiceRegistryEntry]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|ServiceRegistryResponse]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|checkFleetServicesHealth]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|clientInfo]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|computeConfigEndpointFingerprint]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|computeFleetServicesHealth]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|dockerProbeCandidates]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|extractMandatoryPrompt]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|extractSectionFromMarkdown]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|findRepoPath]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|findWorkspaceRoot]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|fleetHealthCacheTTL]] (constant: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|formatCapabilityTitle]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|getSubCapabilityAddr]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|hasFreshHeartbeat]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|menuItem]] (struct: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|normalizeCapKey]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|probeServiceTCP]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|recordMCPCall]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|resolveAuthoritativeEndpoint]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|resolveFastMCPBaseURL]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|resolveMCPURL]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|resolveMFEHeaderMetadata]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|searchExtraWorkspacesRepo]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|searchWorkspaceRootRepo]] (function: belongs_to)
-- [[web-interface/src/router/dynamic.go.md|targetSvc]] (struct: belongs_to)
-- [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (calls)
-- [[web-interface/src/router/mesh_topology.go.md|mesh_topology.go]] (same_package)
-- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (calls)
-- [[web-interface/src/router/mfe_proxy.go.md|mfe_proxy.go]] (same_package)
-- [[web-interface/src/router/router.go.md|router.go]] (calls)
-- [[web-interface/src/router/router.go.md|router.go]] (same_package)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (calls)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
-- [[web-interface/src/router/spec_exchange_test.go.md|spec_exchange_test.go]] (calls)
-- [[web-interface/src/router/spec_exchange_test.go.md|spec_exchange_test.go]] (same_package)
+- [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
+- [[web-interface/src/router/auth_routes.go.md|auth_routes.go]] (calls)
+- [[web-interface/src/router/auth_routes.go.md|auth_routes.go]] (same_package)
+- [[web-interface/src/router/dynamic.go.md|GetIAMManager]] (function: belongs_to) — *GetIAMManager returns the active IAM Manager instance, if set.*
+- [[web-interface/src/router/dynamic.go.md|GetMFERegistry]] (function: belongs_to) — *GetMFERegistry returns the active MFE registry instance, if set.*
+- [[web-interface/src/router/dynamic.go.md|RegisterDynamicRoutes]] (function: belongs_to) — *RegisterDynamicRoutes binds all API, Stock query, and OpenMFE dynamic routes.*
+- [[web-interface/src/router/dynamic.go.md|SetIAMManager]] (function: belongs_to) — *SetIAMManager associates the active IAM Manager instance with the router.*
+- [[web-interface/src/router/dynamic.go.md|SetMFERegistry]] (function: belongs_to) — *SetMFERegistry associates the active MFE registry instance with the router.*
+- [[web-interface/src/router/iam_routes.go.md|iam_routes.go]] (calls)
+- [[web-interface/src/router/iam_routes.go.md|iam_routes.go]] (same_package)
+- [[web-interface/src/router/mcp_brain_routes.go.md|mcp_brain_routes.go]] (calls)
+- [[web-interface/src/router/mcp_brain_routes.go.md|mcp_brain_routes.go]] (same_package)
+- [[web-interface/src/router/system_routes.go.md|system_routes.go]] (calls)
+- [[web-interface/src/router/system_routes.go.md|system_routes.go]] (same_package)
+- [[web-interface/src/server/gateway.go.md|gateway.go]] (calls)
+- [[web-interface/src/server/gateway.go.md|gateway.go]] (imports)
 <!-- SYNC:END -->

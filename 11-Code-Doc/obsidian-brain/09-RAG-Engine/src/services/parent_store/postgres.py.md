@@ -10,12 +10,14 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/pa
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|HAS_POSTGRES]] (constant: calls)
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|assert_schema_allowed_in_database]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_pg_pool]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_schema_name]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|pg_pool.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/multi_tenant/parent_proxy.py.md|parent_proxy.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/parent_store/__init__.py.md|__init__.py]] (imports)
+- [[obsidian-brain/09-RAG-Engine/src/services/lexical_store/postgres.py.md|postgres.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|HAS_POSTGRES]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|PostgresParentStore]] (class: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|__init__]] (function: belongs_to)

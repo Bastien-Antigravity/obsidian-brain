@@ -13,10 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|IS_WINDOWS]] (constant: calls)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|crypto_validator.py]] (imports)
-- [[docker-deployment/scripts/fleet_guard/crypto_validator.py.md|decrypt_rsa]] (function: calls) — *Decrypt an ENC(...) ciphertext string using the RSA private key.*
-- [[docker-deployment/scripts/setup_nats.py.md|ensure_nats_available]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/local/__init__.py.md|__init__.py]] (imports)

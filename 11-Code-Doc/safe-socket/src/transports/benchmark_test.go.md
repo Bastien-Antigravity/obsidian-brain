@@ -21,21 +21,25 @@ Automatically generated mirror for `safe-socket/src/transports/benchmark_test.go
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[safe-socket/src/transports/auto_tls_listener.go.md|AutoTLSListener.Accept]] (method: calls) — *and upgrades remote or TLS peers to mTLS while permitting local plaintext peers.*
+- [[safe-socket/src/transports/auto_tls_listener.go.md|AutoTLSListener.Addr]] (method: calls) — *Addr returns the listener's bound network address.*
+- [[safe-socket/src/transports/auto_tls_listener.go.md|ListenAutoTLS]] (function: calls) — *ListenAutoTLS binds a dual-mode SafeSocket TCP listener with cold-path TLS validation.*
+- [[safe-socket/src/transports/auto_tls_listener.go.md|auto_tls_listener.go]] (same_package)
+- [[safe-socket/src/transports/framed_tcp_client.go.md|Connect]] (function: calls) — *Connect dialer helper for FramedTCPSocket.*
+- [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: calls)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: calls) — *can never desynchronize the stream.*
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls)
-- [[safe-socket/src/transports/framed_tcp_connection.go.md|NewFramedTCPSocket]] (function: calls)
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Read]] (method: calls) — *skips 0-length heartbeat frames, and closes the stream fail-closed on incomplete body reads.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Write]] (method: calls) — *can never desynchronize the stream.*
+- [[safe-socket/src/transports/framed_tcp_connection.go.md|NewFramedTCPSocket]] (function: calls) — *NewFramedTCPSocket wraps conn with a fresh bufio.Reader and applies idle timeout.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|framed_tcp_connection.go]] (same_package)
-- [[safe-socket/src/transports/shm_client.go.md|ConnectShm]] (function: calls)
-- [[safe-socket/src/transports/shm_client.go.md|shm_client.go]] (same_package)
-- [[safe-socket/src/transports/shm_server.go.md|ListenShm]] (function: calls) — *ListenShm creates (or opens) the SHM file with default 0600 permissions and prepares it for a client.*
-- [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (same_package)
-- [[safe-socket/src/transports/udp_server.go.md|UdpListener.Accept]] (method: calls)
-- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (same_package)
+- [[safe-socket/src/transports/shm_ring.go.md|ShmAddr.String]] (method: calls)
+- [[safe-socket/src/transports/shm_ring.go.md|shm_ring.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[safe-socket/src/transports/benchmark_test.go.md|BenchmarkAutoTLS_LocalPlaintextLargeFrame]] (function: belongs_to) — *AutoTLSListener local plaintext, verifying direct *net.TCPConn writev(2) zero-copy I/O.*
 - [[safe-socket/src/transports/benchmark_test.go.md|BenchmarkFramedTCP_LargeFrameThroughput]] (function: belongs_to) — *BenchmarkFramedTCP_LargeFrameThroughput measures throughput for 32KB frames.*
 - [[safe-socket/src/transports/benchmark_test.go.md|BenchmarkFramedTCP_SmallFrameZeroAlloc]] (function: belongs_to) — *on FramedTCPSocket.Write and FramedTCPSocket.Read for payloads <= 508 bytes.*
+- [[safe-socket/src/transports/benchmark_test.go.md|BenchmarkSHM_InfiniteWaitThroughput]] (function: belongs_to) — *infinite-wait mode (idleTimeout == 0), confirming zero per-frame time.Now() overhead.*
 - [[safe-socket/src/transports/benchmark_test.go.md|BenchmarkSHM_Throughput]] (function: belongs_to) — *BenchmarkSHM_Throughput measures point-to-point shared memory ring buffer throughput.*
 <!-- SYNC:END -->
 

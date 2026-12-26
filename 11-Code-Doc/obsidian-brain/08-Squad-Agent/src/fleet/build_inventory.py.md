@@ -23,10 +23,10 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/buil
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/maintenance/knowledge_compressor.py.md|run]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/fleet/build_inventory.py.md|MInventoryBuilder]] (class: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/build_inventory.py.md|InventoryBuilder]] (class: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/build_inventory.py.md|__init__]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/build_inventory.py.md|_abort_if_self_on_forbidden_branch]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/build_inventory.py.md|_build_manual_overrides]] (function: belongs_to)

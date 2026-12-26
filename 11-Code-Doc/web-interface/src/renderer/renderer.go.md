@@ -19,10 +19,11 @@ Automatically generated mirror for `web-interface/src/renderer/renderer.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/src/renderer/renderer.go.md|PageData]] (struct: belongs_to) — *PageData wraps page-specific data with global site config and auth state for templates.*
+- [[web-interface/src/renderer/renderer.go.md|PagePermissions]] (struct: belongs_to) — *PagePermissions holds per-request resolved UI visibility flags and MFA state for templates.*
 - [[web-interface/src/renderer/renderer.go.md|RenderPageWithCustomTitle]] (function: belongs_to) — *RenderPageWithCustomTitle renders a page with optional custom title, subtitle, and navigation categories.*
 - [[web-interface/src/renderer/renderer.go.md|RenderPageWithMetadata]] (function: belongs_to) — *RenderPageWithMetadata renders a page with category, title, subtitle, icon, and navigation categories.*
 - [[web-interface/src/renderer/renderer.go.md|RenderPage]] (function: belongs_to) — *RenderPage parses templates and executes them using context-resolved configuration parameters.*
@@ -31,9 +32,4 @@ Automatically generated mirror for `web-interface/src/renderer/renderer.go`.
 - [[web-interface/src/renderer/renderer.go.md|loadOrParseTemplate]] (function: belongs_to)
 - [[web-interface/src/renderer/renderer.go.md|resolveTemplateFilePathUncached]] (function: belongs_to)
 - [[web-interface/src/renderer/renderer.go.md|resolveTemplateFilePath]] (function: belongs_to)
-- [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (calls)
-- [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (same_package)
-- [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (calls)
-- [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (imports)
-- [[web-interface/src/router/ecosystem_routes_test.go.md|ecosystem_routes_test.go]] (imports)
 <!-- SYNC:END -->

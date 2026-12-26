@@ -23,11 +23,9 @@ Automatically generated mirror for `web-interface/src/postgres_browser/query_run
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.switchDatabase]] (method: calls) — *resolveTimescaleConfig dynamically extracts connection settings and returns individual parameters.*
-- [[web-interface/src/postgres_browser/connection.go.md|connection.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|connection_test.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Close]] (method: calls)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Error]] (method: calls)
+- [[web-interface/src/postgres_browser/handler.go.md|handler.go]] (same_package)
+- [[web-interface/src/postgres_browser/handler.go.md|isCallerIAMAdmin]] (function: calls)
+- [[web-interface/src/postgres_browser/handler.go.md|isSensitiveIAMColumn]] (function: calls)
 - [[web-interface/src/postgres_browser/query_runner.go.md|BrowserHandler.ExecuteQuery]] (method: defines_method) — *ExecuteQuery runs a custom read-only SQL SELECT statement.*
 
 ### 🔌 Consumers (Inbound)

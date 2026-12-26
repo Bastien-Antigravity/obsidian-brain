@@ -17,10 +17,21 @@ Automatically generated mirror for `web-interface/src/router/system_routes.go`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[web-interface/src/auth/oidc.go.md|oidc.go]] (imports)
+- [[web-interface/src/auth/rbac.go.md|EvaluateSessionResource]] (function: calls) — *EvaluateSessionResource evaluates effective IAM access for the current HTTP session.*
+- [[web-interface/src/auth/rbac.go.md|rbac.go]] (imports)
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
+- [[web-interface/src/router/dynamic.go.md|GetIAMManager]] (function: calls) — *GetIAMManager returns the active IAM Manager instance, if set.*
+- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
-- None detected
+- [[web-interface/cmd/web-interface/main.go.md|main.go]] (imports)
+- [[web-interface/src/router/system_routes.go.md|dispatchTypedLog]] (function: belongs_to)
+- [[web-interface/src/router/system_routes.go.md|filterMeshTopologyForSession]] (function: belongs_to)
+- [[web-interface/src/router/system_routes.go.md|filterServiceRegistryForSession]] (function: belongs_to)
+- [[web-interface/src/router/system_routes.go.md|parseCanonicalTelemetryLevel]] (function: belongs_to)
+- [[web-interface/src/router/system_routes.go.md|registerSystemAndTelemetryRoutes]] (function: belongs_to)
+- [[web-interface/src/server/gateway.go.md|gateway.go]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

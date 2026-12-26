@@ -16,7 +16,7 @@ last_sync: 2026-11-29T15:48:57.463615
 Automatically generated mirror for `safe-socket/safesock/python/safesocket/bridge.py`.
 
 > **Essential Process**:
-> Loads the libsafesocket shared library (.dylib, .so, .dll), binds C ABI function signatures via ctypes, and provides thread-local error extraction helpers.
+> Loads the libsafesocket shared library (.dylib, .so, .dll), binds C ABI function signatures via ctypes once at cold import time, computes capability flags, and provides thread-local error extraction helpers.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
@@ -24,13 +24,16 @@ Automatically generated mirror for `safe-socket/safesock/python/safesocket/bridg
 - [[safe-socket/cmd/libsafesocket/main.go.md|SafeSocket_GetSocketError]] (function: calls) — *export SafeSocket_GetSocketError*
 
 ### 🔌 Consumers (Inbound)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|HAS_ABI_VERSION]] (constant: belongs_to)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|HAS_CREATE_WITH_TLS]] (constant: belongs_to)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|HAS_RECEIVE_ALLOC]] (constant: belongs_to)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|HAS_SEND_EX]] (constant: belongs_to)
+- [[safe-socket/safesock/python/safesocket/bridge.py.md|HAS_SET_TELEMETRY]] (constant: belongs_to)
 - [[safe-socket/safesock/python/safesocket/bridge.py.md|get_last_error]] (function: belongs_to) — *Retrieves the thread-local error message from libsafesocket.*
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (calls)
 - [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (imports)
-- [[safe-socket/safesock/python/safesocket/connection.py.md|connection.py]] (same_package)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (calls)
 - [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (imports)
-- [[safe-socket/safesock/python/safesocket/safesocket.py.md|safesocket.py]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

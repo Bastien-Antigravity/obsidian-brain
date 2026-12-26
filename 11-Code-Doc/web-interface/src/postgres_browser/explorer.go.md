@@ -23,18 +23,15 @@ Automatically generated mirror for `web-interface/src/postgres_browser/explorer.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.getDatabase]] (method: calls)
-- [[web-interface/src/postgres_browser/connection.go.md|BrowserHandler.switchDatabase]] (method: calls) — *resolveTimescaleConfig dynamically extracts connection settings and returns individual parameters.*
-- [[web-interface/src/postgres_browser/connection.go.md|connection.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|connection_test.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Close]] (method: calls)
-- [[web-interface/src/postgres_browser/connection_test.go.md|noopLogger.Error]] (method: calls)
+- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls) — *Get looks up a registered service by name or tag (case-insensitive, flexible with hyphens/underscores/spaces).*
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetColumns]] (method: defines_method) — *GetColumns gets detailed schema parameter attributes for columns in a table.*
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetDatabases]] (method: defines_method) — *GetDatabases returns a list of database namespaces on the host.*
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetSchemas]] (method: defines_method) — *GetSchemas returns database schemas (excluding catalog/toast namespaces).*
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetTableData]] (method: defines_method) — *GetTableData scans rows within a table limit/offset scope on a targeted database.*
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetTables]] (method: defines_method) — *GetTables lists all tables within the specified database and schema scope.*
+- [[web-interface/src/postgres_browser/handler.go.md|handler.go]] (same_package)
+- [[web-interface/src/postgres_browser/handler.go.md|isCallerIAMAdmin]] (function: calls)
+- [[web-interface/src/postgres_browser/handler.go.md|isSensitiveIAMColumn]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/src/postgres_browser/explorer.go.md|BrowserHandler.GetColumns]] (method: belongs_to) — *GetColumns gets detailed schema parameter attributes for columns in a table.*

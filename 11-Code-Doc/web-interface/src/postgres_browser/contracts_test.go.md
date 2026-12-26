@@ -23,13 +23,18 @@ Automatically generated mirror for `web-interface/src/postgres_browser/contracts
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/postgres_browser/connection_test.go.md|connection_test.go]] (same_package)
-- [[web-interface/src/postgres_browser/connection_test.go.md|loadIsolatedPostgresBrowserConfig]] (function: calls)
-- [[web-interface/src/postgres_browser/contracts.go.md|BrowserHandler.GetTimescaleContracts]] (method: calls) — *GetTimescaleContracts queries live PostgreSQL/TimescaleDB catalogs and returns exhaustive exchange contracts.*
-- [[web-interface/src/postgres_browser/contracts.go.md|contracts.go]] (same_package)
-- [[web-interface/src/postgres_browser/contracts.go.md|synthesizeTimescaleEnvelope]] (function: calls)
+- [[web-interface/src/postgres_browser/config_discovery.go.md|DiscoverConfiguredDatabases]] (function: calls) — *generic infrastructure defaults so primary ecosystem databases surface first.*
+- [[web-interface/src/postgres_browser/config_discovery.go.md|config_discovery.go]] (same_package)
+- [[web-interface/src/postgres_browser/mcd.go.md|BrowserHandler.GetDatabaseMCD]] (method: calls) — *GetDatabaseMCD introspects live PostgreSQL/TimescaleDB catalogs and returns the MCD payload.*
+- [[web-interface/src/postgres_browser/mcd.go.md|buildCreationPipeline]] (function: calls)
+- [[web-interface/src/postgres_browser/mcd.go.md|classifyMCDSchema]] (function: calls)
+- [[web-interface/src/postgres_browser/mcd.go.md|mcd.go]] (same_package)
+- [[web-interface/src/postgres_browser/mcd.go.md|synthesizeDatabaseMCD]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
+- [[web-interface/src/postgres_browser/contracts_test.go.md|TestDatabaseMCDSynthesisAndOfflineFallback]] (function: belongs_to)
+- [[web-interface/src/postgres_browser/contracts_test.go.md|TestDiscoverConfiguredDatabasesAndSQLContractFallback]] (function: belongs_to)
+- [[web-interface/src/postgres_browser/contracts_test.go.md|TestDiscoverConfiguredDatabasesIncludesTestDB]] (function: belongs_to)
 - [[web-interface/src/postgres_browser/contracts_test.go.md|TestGetTimescaleContractsFailClosedWhenUnconfigured]] (function: belongs_to)
 - [[web-interface/src/postgres_browser/contracts_test.go.md|TestSynthesizeTimescaleEnvelope]] (function: belongs_to)
 <!-- SYNC:END -->
