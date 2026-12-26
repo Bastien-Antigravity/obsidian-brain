@@ -13,7 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/logclient/log_service.pb.go.md|Level.Number]] (method: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/web/static/js/database-explorer.js.md|database-explorer.js]] (calls)
@@ -30,7 +30,6 @@ tags:
 - [[web-interface/web/templates/base.html.md|#avatarSidebar (img)]] (element: belongs_to)
 - [[web-interface/web/templates/base.html.md|#avatarTop (img)]] (element: belongs_to)
 - [[web-interface/web/templates/base.html.md|#brain-switcher (select)]] (element: belongs_to)
-- [[web-interface/web/templates/base.html.md|#cat_{{.ID}} (div)]] (element: belongs_to)
 - [[web-interface/web/templates/base.html.md|#date_time (div)]] (element: belongs_to)
 - [[web-interface/web/templates/base.html.md|#fleet-status-banner (div)]] (element: belongs_to)
 - [[web-interface/web/templates/base.html.md|#fleet-status-details (span)]] (element: belongs_to)

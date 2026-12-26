@@ -10,32 +10,31 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/web/server.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/bootstrap/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|config.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_db_settings]] (function: calls) — *Resolves database connection settings with decrypted credentials, target RAG DB, and mTLS params.*
-- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/server.py.md|server.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|get_rag_facade]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|build_rag_engine_contracts]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/rest/contracts.py.md|contracts.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/mcp/fastmcp.py.md|mount_to_app]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|runners.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/core/runners.py.md|runners.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|workspace_registry.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/alignment/synchronizer.py.md|synchronizer.py]] (calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/seed/seed_service.py.md|seed_service.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|InterceptHandler]] (class: belongs_to) — *Custom logging handler that intercepts standard library logs and routes them to our UniLogger.*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|SafeQueueWriter]] (class: belongs_to) — *Thread-safe stdout redirector that prevents recursion and strips log prefixes for the UI.*
-- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_STATIC_DIR]] (constant: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_DOC_LINK_EDGE_TYPES]] (constant: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_FALLBACK_GRAPH_JSON_PATH]] (constant: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_STATIC_DIR]] (constant: belongs_to) — *Mount static files at / using absolute path*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_SYMBOL_NODE_TYPES]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|__init__]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_build_runtime_config_payload]] (function: belongs_to) — *Builds authoritative runtime configuration metadata directly from validated AppConfig.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_ensure_graph_json_exported]] (function: belongs_to) — *Auto-hydrates codebase_graph.json from PostgreSQL in fresh Docker/Production containers.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_export_graph_to_writable_path]] (function: belongs_to) — *Exports unified graph JSON to static dir, falling back to .rag_cache on read-only containers.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_get_graph_summary]] (function: belongs_to) — *Computes lightweight node/edge counts from codebase_graph.json cached by file mtime.*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_register_mfe_with_web_interface]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_resolve_existing_graph_json_path]] (function: belongs_to) — *Returns the active codebase_graph.json path (static dir or .rag_cache fallback) if present.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_resolve_workspace_source_file]] (function: belongs_to) — *Resolves a validated relative path across WORKSPACE_ROOT, extra Docker workspaces, and /app self-mount.*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_setup_uvicorn_logging]] (function: belongs_to) — *Reconfigures Uvicorn logging to use our standardized UniLogger via a Handler.*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_strip_prefix]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_toggle_remote_rag_watcher]] (function: belongs_to) — *Notifies the sibling rag-engine REST daemon (:8093) to pause/resume its watcher during dashboard re-indexing.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|_validate_relative_source_path]] (function: belongs_to) — *Validates a relative workspace path against traversal and the global exclusion firewall.*
+- [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|build_cors_origins]] (function: belongs_to) — *Builds the explicit CORS allowlist from validated AppConfig (zero wildcard origin reflection).*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|catch_all]] (function: belongs_to) — *Fallback route to serve static files.*
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|emit]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/web/server.py.md|event_generator]] (function: belongs_to)

@@ -19,8 +19,7 @@ Automatically generated mirror for `web-interface/src/renderer/renderer.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/logclient/log_service.pb.go.md|ContractsResponse.GetVersion]] (method: calls)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/src/renderer/renderer.go.md|PageData]] (struct: belongs_to) — *PageData wraps page-specific data with global site config and auth state for templates.*
@@ -35,6 +34,6 @@ Automatically generated mirror for `web-interface/src/renderer/renderer.go`.
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (calls)
 - [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (same_package)
 - [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (calls)
-- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (calls)
-- [[web-interface/src/router/static.go.md|static.go]] (calls)
+- [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (imports)
+- [[web-interface/src/router/ecosystem_routes_test.go.md|ecosystem_routes_test.go]] (imports)
 <!-- SYNC:END -->

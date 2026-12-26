@@ -19,14 +19,7 @@ Automatically generated mirror for `web-interface/src/router/static.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[web-interface/src/mfe/registry.go.md|Registry.Get]] (method: calls)
-- [[web-interface/src/renderer/renderer.go.md|RenderPage]] (function: calls) — *RenderPage parses templates and executes them using context-resolved configuration parameters.*
-- [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-- [[web-interface/src/router/autodiscovery.go.md|FindStaticPage]] (function: calls) — *FindStaticPage searches for a static page by its route path or legacy alias.*
-- [[web-interface/src/router/autodiscovery.go.md|RenderStaticPage]] (function: calls) — *RenderStaticPage renders an auto-discovered static page with its active category indicators.*
-- [[web-interface/src/router/autodiscovery.go.md|autodiscovery.go]] (same_package)
-- [[web-interface/src/router/router.go.md|requireAuth]] (function: calls) — *If the user_id session property is missing (0), the request is redirected to the /login endpoint.*
-- [[web-interface/src/router/router.go.md|router.go]] (same_package)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/src/router/router.go.md|router.go]] (calls)

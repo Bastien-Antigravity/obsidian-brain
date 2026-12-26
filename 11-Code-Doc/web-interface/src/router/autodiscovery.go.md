@@ -24,14 +24,7 @@ Automatically generated mirror for `web-interface/src/router/autodiscovery.go`.
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[web-interface/src/renderer/renderer.go.md|RenderPageWithMetadata]] (function: calls) — *RenderPageWithMetadata renders a page with category, title, subtitle, icon, and navigation categories.*
-- [[web-interface/src/renderer/renderer_test.go.md|renderer_test.go]] (imports)
-- [[web-interface/src/router/router.go.md|requireAuth]] (function: calls) — *If the user_id session property is missing (0), the request is redirected to the /login endpoint.*
-- [[web-interface/src/router/router.go.md|router.go]] (same_package)
-- [[web-interface/src/router/router_test.go.md|router_test.go]] (same_package)
-- [[web-interface/src/router/router_test.go.md|testLogger.Close]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Error]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Info]] (method: calls)
-- [[web-interface/src/router/router_test.go.md|testLogger.Warning]] (method: calls)
+- [[web-interface/src/renderer/renderer.go.md|renderer.go]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[web-interface/src/router/autodiscovery.go.md|CategoryMeta]] (struct: belongs_to) — *CategoryMeta defines optional metadata stored in a category.json file.*
@@ -51,12 +44,10 @@ Automatically generated mirror for `web-interface/src/router/autodiscovery.go`.
 - [[web-interface/src/router/autodiscovery.go.md|slugify]] (function: belongs_to)
 - [[web-interface/src/router/autodiscovery_test.go.md|autodiscovery_test.go]] (calls)
 - [[web-interface/src/router/autodiscovery_test.go.md|autodiscovery_test.go]] (same_package)
-- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (calls)
-- [[web-interface/src/router/dynamic.go.md|dynamic.go]] (same_package)
+- [[web-interface/src/router/ecosystem_routes_test.go.md|ecosystem_routes_test.go]] (calls)
+- [[web-interface/src/router/ecosystem_routes_test.go.md|ecosystem_routes_test.go]] (same_package)
 - [[web-interface/src/router/router.go.md|router.go]] (calls)
 - [[web-interface/src/router/router.go.md|router.go]] (same_package)
-- [[web-interface/src/router/static.go.md|static.go]] (calls)
-- [[web-interface/src/router/static.go.md|static.go]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

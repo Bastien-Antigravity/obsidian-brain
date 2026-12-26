@@ -23,13 +23,7 @@ Automatically generated mirror for `notif-server/notif/libnotif/libnotif.h`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[notif-server/cmd/libnotif/main.go.md|main.go]] (calls)
-- [[notif-server/notif/cpp/NotificationClient.hpp.md|NotificationClient.hpp]] (imports)
-- [[notif-server/notif/libnotif/libnotif.h.md|GO_CGO_EXPORT_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_EXPORT_PROLOGUE_H*
-- [[notif-server/notif/libnotif/libnotif.h.md|GO_CGO_PROLOGUE_H]] (macro: belongs_to) — *ifndef GO_CGO_PROLOGUE_H*
-- [[notif-server/notif/libnotif/libnotif.h.md|THREAD_LOCAL]] (macro: belongs_to) — *if defined(_MSC_VER)*
-- [[notif-server/notif/libnotif/libnotif.h.md|get_c_last_error]] (function: belongs_to)
-- [[notif-server/notif/libnotif/libnotif.h.md|set_c_last_error]] (function: belongs_to)
+- None detected
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

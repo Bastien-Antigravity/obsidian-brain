@@ -13,11 +13,7 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[docker-deployment/modes/docker/run.py.md|MODES_DIR]] (constant: calls) — *Locate root directory*
-- [[docker-deployment/modes/docker/run.py.md|SCRIPTS_DIR]] (constant: calls)
-- [[docker-deployment/modes/docker/run.py.md|run.py]] (imports)
-- [[docker-deployment/modes/docker/run.py.md|run_mode_docker]] (function: calls) — *Run containerized Docker fleet bound to isolated loopback 127.0.0.2.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|common.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/scripts/fleet.py.md|DEPLOY_DIR]] (constant: belongs_to)

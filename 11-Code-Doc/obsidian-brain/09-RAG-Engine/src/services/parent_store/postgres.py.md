@@ -10,16 +10,11 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/pa
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/parent_store.py.md|ParentStore]] (class: calls)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/parent_store.py.md|parent_store.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_pg_pool]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|get_schema_name]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/utils/pg_pool.py.md|pg_pool.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (imports)
+- [[obsidian-brain/09-RAG-Engine/src/services/multi_tenant/parent_proxy.py.md|parent_proxy.py]] (calls)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/__init__.py.md|__init__.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|HAS_POSTGRES]] (constant: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|PostgresParentStore]] (class: belongs_to)
@@ -29,6 +24,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/pa
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_execute_query]] (function: belongs_to) — *Helper to run queries with the thread-safe connection pool.*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_init_db]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_read]] (function: belongs_to)
+- [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_read_source]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_reset]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_update]] (function: belongs_to)
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|_write]] (function: belongs_to)
@@ -37,6 +33,7 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/pa
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|delete_by_source]] (function: belongs_to) — *Deletes all parent content associated with a source path in PostgreSQL.*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|get_all_file_hashes]] (function: belongs_to) — *Retrieves all stored file hashes from the database as a dictionary {source_path: file_hash}.*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|get_parent]] (function: belongs_to) — *Retrieves the raw content for a specific chunk ID from PostgreSQL.*
+- [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|get_source_content]] (function: belongs_to) — *Reconstructs indexed file content from parent chunks for diskless production containers.*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|is_file_changed]] (function: belongs_to) — *Checks if a file's hash differs from the stored version (Differential Indexing).*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|reset_store]] (function: belongs_to) — *Resets the parent store in PostgreSQL by dropping table records.*
 - [[obsidian-brain/09-RAG-Engine/src/services/parent_store/postgres.py.md|store_parent]] (function: belongs_to) — *Stores the raw content associated with a chunk ID in PostgreSQL.*
