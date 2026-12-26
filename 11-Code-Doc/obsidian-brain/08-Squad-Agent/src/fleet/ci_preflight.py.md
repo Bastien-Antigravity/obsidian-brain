@@ -24,7 +24,9 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/fleet/ci_p
 - [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|fleet_audit.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_DEFAULT_TIMEOUT_SEC]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_SKIP_DIR_NAMES]] (constant: belongs_to)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_build_clean_preflight_env]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_discover_cpp_dirs]] (function: belongs_to) — *Discovers testable C/C++ project directories matching master-ci.yml CPP discovery.*
+- [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_discover_local_ffi_dirs]] (function: belongs_to) — *Discovers directories inside repo_path (depth <= 3) containing compiled CGO shared libraries.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_discover_python_dirs]] (function: belongs_to) — *Discovers unique Python manifest directories matching master-ci.yml discovery.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_has_python_test_files]] (function: belongs_to) — *Returns True if mod_dir contains a tests/ directory or any test_*.py / *_test.py files.*
 - [[obsidian-brain/08-Squad-Agent/src/fleet/ci_preflight.py.md|_resolve_python_and_ruff]] (function: belongs_to) — *Resolves the project virtualenv Python interpreter and ruff executable when available.*
