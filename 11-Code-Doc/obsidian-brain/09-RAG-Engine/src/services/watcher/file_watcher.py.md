@@ -10,19 +10,11 @@ Automatically generated mirror for `obsidian-brain/09-RAG-Engine/src/services/wa
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|config.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/core/config.py.md|get_watch_settings]] (function: calls) — *Resolves filesystem watcher configuration.*
+- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|canonicalize_fs_path]] (function: calls) — *Resolves symlinks and normalizes directory entry casing on case-insensitive filesystems (cold path).*
 - [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|constants.py]] (imports)
 - [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|has_meaningful_codedoc_notes]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|get_workspace_registry]] (function: calls) — *Returns the process-wide WorkspaceRegistry singleton.*
-- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|list_workspaces]] (function: calls) — *Returns all registered workspaces serialized as string path dictionaries.*
-- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|resolve_brain_for_path]] (function: calls) — *Resolves the owning brain_id for an absolute filesystem path via deepest prefix match.*
-- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|resolve_workspace_root]] (function: calls) — *Resolves the workspace root directory for the given brain_id (defaults to primary).*
-- [[obsidian-brain/09-RAG-Engine/src/core/workspace_registry.py.md|workspace_registry.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/watcher.py.md|Watcher]] (class: calls)
-- [[obsidian-brain/09-RAG-Engine/src/interfaces/watcher.py.md|watcher.py]] (imports)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|get]] (function: calls)
-- [[obsidian-brain/09-RAG-Engine/src/services/config/db_config.py.md|set]] (function: calls)
+- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|is_go_source_pkg_segment]] (function: calls) — *Permits idiomatic Go library source trees ('.../go/pkg/...') while blocking GOPATH 'pkg/mod' caches.*
+- [[obsidian-brain/09-RAG-Engine/src/core/constants.py.md|resolve_relative_to_root]] (function: calls) — *Returns target relative to root with O(1) fast path and inode-verified case-insensitive fallback.*
 
 ### 🔌 Consumers (Inbound)
 - [[obsidian-brain/09-RAG-Engine/src/facade/__init__.py.md|__init__.py]] (calls)
