@@ -20,10 +20,11 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout.go`.
 - None detected
 
 ### 🔌 Consumers (Inbound)
+- [[distributed-config/src/network/client.go.md|client.go]] (calls)
+- [[distributed-config/src/network/client.go.md|client.go]] (imports)
 - [[safe-socket/safe_socket.go.md|safe_socket.go]] (calls)
-- [[safe-socket/safe_socket.go.md|safe_socket.go]] (imports)
 - [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (calls)
-- [[safe-socket/src/factory/socket_factory.go.md|socket_factory.go]] (imports)
+- [[safe-socket/src/factory/socket_factory_test.go.md|socket_factory_test.go]] (calls)
 - [[safe-socket/src/models/hybrid_timeout.go.md|DefaultNetworkConnectTimeout]] (constant: belongs_to) — *DefaultNetworkConnectTimeout is the fallback TCP/TLS dial timeout when profile timeout is 0.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DefaultServerShutdownTimeout]] (constant: belongs_to) — *DefaultServerShutdownTimeout bounds graceful connection draining on SocketServer.Close.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|DefaultUDPIdleTimeout]] (constant: belongs_to) — *DefaultUDPIdleTimeout bounds single-datagram UDP socket reads/writes.*
@@ -45,7 +46,8 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout.go`.
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolveRuntimeConfig]] (function: belongs_to) — *factory, SocketClient, and SocketServer.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolvedSocketConfig]] (struct: belongs_to) — *configuration derived from SocketProfile, SocketConfig, and deployment environment.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|isShmTransportName]] (function: belongs_to)
-- [[safe-socket/src/protocols/hello_protocol.go.md|hello_protocol.go]] (imports)
+- [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (calls)
+- [[safe-socket/src/models/hybrid_timeout_test.go.md|hybrid_timeout_test.go]] (same_package)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

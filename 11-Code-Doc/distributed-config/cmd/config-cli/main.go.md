@@ -19,8 +19,8 @@ Automatically generated mirror for `distributed-config/cmd/config-cli/main.go`.
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[distributed-config/distributed_config.go.md|New]] (function: calls) — *NewE initializes a new configuration instance based on profile and returns cold-path errors explicitly.*
-- [[distributed-config/distributed_config.go.md|distributed_config.go]] (imports)
+- [[distributed-config/src/core/config.go.md|Config.GetRuntimeSnapshot]] (method: calls) — *GetRuntimeSnapshot returns a consistent detached snapshot of live sections, server epoch, and revision.*
+- [[distributed-config/src/core/config.go.md|WriteOutcome.String]] (method: calls) — *String returns the canonical string representation of WriteOutcome.*
 
 ### 🔌 Consumers (Inbound)
 - [[distributed-config/cmd/config-cli/main.go.md|main]] (function: belongs_to)

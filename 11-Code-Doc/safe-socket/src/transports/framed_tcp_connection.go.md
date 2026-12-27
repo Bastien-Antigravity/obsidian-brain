@@ -19,7 +19,6 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[safe-socket/src/models/logger.go.md|NoOpLogger.Error]] (method: calls)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: defines_method)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.ImplementsSerializedFrameWrite]] (method: defines_method) — *length-prefixed frames under writeMu, avoiding redundant outer write mutexes.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.LocalAddr]] (method: defines_method) — *LocalAddr returns the local network address.*
@@ -45,8 +44,15 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|WriteDeliveryUnknownError.Unwrap]] (method: defines_method) — *Unwrap exposes the underlying transport error for errors.Is / errors.As matching.*
 
 ### 🔌 Consumers (Inbound)
-- [[safe-socket/src/transports/auto_tls_listener.go.md|auto_tls_listener.go]] (calls)
-- [[safe-socket/src/transports/auto_tls_listener.go.md|auto_tls_listener.go]] (same_package)
+- [[safe-socket/src/facade/heartbeat_restart_test.go.md|heartbeat_restart_test.go]] (calls)
+- [[safe-socket/src/facade/reliable_connection.go.md|reliable_connection.go]] (calls)
+- [[safe-socket/src/facade/reliable_connection.go.md|reliable_connection.go]] (imports)
+- [[safe-socket/src/facade/reliable_connection_test.go.md|reliable_connection_test.go]] (calls)
+- [[safe-socket/src/facade/reliable_connection_test.go.md|reliable_connection_test.go]] (imports)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (calls)
+- [[safe-socket/src/transports/benchmark_test.go.md|benchmark_test.go]] (same_package)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (calls)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (calls)
 - [[safe-socket/src/transports/framed_tcp_client.go.md|framed_tcp_client.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|FramedTCPSocket.Close]] (method: belongs_to)
@@ -80,10 +86,26 @@ Automatically generated mirror for `safe-socket/src/transports/framed_tcp_connec
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|WriteDeliveryUnknownError.Unwrap]] (method: belongs_to) — *Unwrap exposes the underlying transport error for errors.Is / errors.As matching.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|WriteDeliveryUnknownError]] (struct: belongs_to) — *left the process before the failure.*
 - [[safe-socket/src/transports/framed_tcp_connection.go.md|WriteDeliveryUnknownError]] (struct: defines_method) — *left the process before the failure.*
+- [[safe-socket/src/transports/framed_tcp_connection_test.go.md|framed_tcp_connection_test.go]] (calls)
+- [[safe-socket/src/transports/framed_tcp_connection_test.go.md|framed_tcp_connection_test.go]] (same_package)
 - [[safe-socket/src/transports/framed_tcp_server.go.md|framed_tcp_server.go]] (calls)
 - [[safe-socket/src/transports/framed_tcp_server.go.md|framed_tcp_server.go]] (same_package)
-- [[safe-socket/src/transports/shm_connection.go.md|shm_connection.go]] (calls)
-- [[safe-socket/src/transports/shm_connection.go.md|shm_connection.go]] (same_package)
+- [[safe-socket/src/transports/heartbeat_test.go.md|heartbeat_test.go]] (calls)
+- [[safe-socket/src/transports/heartbeat_test.go.md|heartbeat_test.go]] (same_package)
+- [[safe-socket/src/transports/oom_test.go.md|oom_test.go]] (calls)
+- [[safe-socket/src/transports/oom_test.go.md|oom_test.go]] (same_package)
+- [[safe-socket/src/transports/shm_client.go.md|shm_client.go]] (calls)
+- [[safe-socket/src/transports/shm_client.go.md|shm_client.go]] (same_package)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (calls)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (same_package)
+- [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (calls)
+- [[safe-socket/src/transports/shm_server.go.md|shm_server.go]] (same_package)
+- [[safe-socket/src/transports/udp_client.go.md|udp_client.go]] (calls)
+- [[safe-socket/src/transports/udp_client.go.md|udp_client.go]] (same_package)
 - [[safe-socket/src/transports/udp_connection.go.md|udp_connection.go]] (calls)
 - [[safe-socket/src/transports/udp_connection.go.md|udp_connection.go]] (same_package)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (calls)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (same_package)
+- [[safe-socket/src/transports/zombie_test.go.md|zombie_test.go]] (calls)
+- [[safe-socket/src/transports/zombie_test.go.md|zombie_test.go]] (same_package)
 <!-- SYNC:END -->

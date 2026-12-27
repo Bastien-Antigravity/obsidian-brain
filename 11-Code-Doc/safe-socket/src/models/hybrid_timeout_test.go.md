@@ -16,9 +16,11 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout_test.g
 ### 📦 Dependencies (Outbound)
 - [[safe-socket/src/models/hybrid_timeout.go.md|NewHybridSocketConfig]] (function: calls) — *NewHybridSocketConfig constructs a SocketConfig pre-populated with hybrid transport/mode timeouts.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|ResolveHybridTimeouts]] (function: calls) — *profile/transport name, socket role ("client" or "server"), and deployment mode (isDocker).*
+- [[safe-socket/src/models/hybrid_timeout.go.md|ResolveRuntimeConfig]] (function: calls) — *factory, SocketClient, and SocketServer.*
 - [[safe-socket/src/models/hybrid_timeout.go.md|hybrid_timeout.go]] (same_package)
 
 ### 🔌 Consumers (Inbound)
+- [[distributed-config/src/network/client.go.md|client.go]] (imports)
 - [[safe-socket/cmd/test/deadline_test.go.md|deadline_test.go]] (imports)
 - [[safe-socket/cmd/test/factory_test.go.md|factory_test.go]] (imports)
 - [[safe-socket/cmd/test/heartbeat_audit_test.go.md|heartbeat_audit_test.go]] (imports)
@@ -34,6 +36,9 @@ Automatically generated mirror for `safe-socket/src/models/hybrid_timeout_test.g
 - [[safe-socket/src/interfaces/protocol.go.md|protocol.go]] (imports)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|TestResolveHybridTimeouts_LocalVsDockerTCP]] (function: belongs_to)
 - [[safe-socket/src/models/hybrid_timeout_test.go.md|TestResolveHybridTimeouts_SHMAndUDP]] (function: belongs_to)
+- [[safe-socket/src/models/hybrid_timeout_test.go.md|TestResolveRuntimeConfig_ClampsHeartbeatEqualOrGreaterThanIdleTimeout]] (function: belongs_to)
+- [[safe-socket/src/models/hybrid_timeout_test.go.md|idle]] (constant: belongs_to)
+- [[safe-socket/src/models/hybrid_timeout_test.go.md|want]] (constant: belongs_to)
 - [[safe-socket/src/protocols/hello_protocol.go.md|hello_protocol.go]] (imports)
 <!-- SYNC:END -->
 

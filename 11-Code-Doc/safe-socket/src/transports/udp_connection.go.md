@@ -47,6 +47,13 @@ Automatically generated mirror for `safe-socket/src/transports/udp_connection.go
 - [[safe-socket/src/transports/udp_connection.go.md|UdpSocket.refreshWriteDeadline]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
+- [[safe-socket/src/facade/reliable_connection_test.go.md|reliable_connection_test.go]] (imports)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (calls)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (same_package)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (calls)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (same_package)
+- [[safe-socket/src/transports/udp_client.go.md|udp_client.go]] (calls)
+- [[safe-socket/src/transports/udp_client.go.md|udp_client.go]] (same_package)
 - [[safe-socket/src/transports/udp_connection.go.md|NewTransientUdpSocket]] (function: belongs_to) — *fed by the listener's demultiplexer without mutating the listener's own read deadline.*
 - [[safe-socket/src/transports/udp_connection.go.md|NewUdpSocket]] (function: belongs_to)
 - [[safe-socket/src/transports/udp_connection.go.md|UdpSocket.Close]] (method: belongs_to)
@@ -67,4 +74,6 @@ Automatically generated mirror for `safe-socket/src/transports/udp_connection.go
 - [[safe-socket/src/transports/udp_connection.go.md|UdpSocket]] (struct: belongs_to) — *Note: UDP is unreliable and unordered unless wrapped with ReliableConnection.*
 - [[safe-socket/src/transports/udp_connection.go.md|UdpSocket]] (struct: defines_method) — *Note: UDP is unreliable and unordered unless wrapped with ReliableConnection.*
 - [[safe-socket/src/transports/udp_connection.go.md|udpMaxDatagramSize]] (constant: belongs_to)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (calls)
+- [[safe-socket/src/transports/udp_server.go.md|udp_server.go]] (same_package)
 <!-- SYNC:END -->

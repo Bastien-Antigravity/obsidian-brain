@@ -26,7 +26,11 @@ Automatically generated mirror for `safe-socket/src/transports/shm_ring.go`.
 - [[safe-socket/src/transports/shm_ring.go.md|ShmTransport.writeToRing]] (method: defines_method) — *writeToRing handles wrapped writes into ProduceData.*
 
 ### 🔌 Consumers (Inbound)
-- [[safe-socket/src/facade/telemetry_wrapper.go.md|telemetry_wrapper.go]] (calls)
+- [[safe-socket/src/facade/reliable_connection_test.go.md|reliable_connection_test.go]] (imports)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (calls)
+- [[safe-socket/src/transports/forever_test.go.md|forever_test.go]] (same_package)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (calls)
+- [[safe-socket/src/transports/shm_ownership_test.go.md|shm_ownership_test.go]] (same_package)
 - [[safe-socket/src/transports/shm_ring.go.md|BufferDataSize]] (constant: belongs_to) — *Bidirectional: Two buffers of 32MB each*
 - [[safe-socket/src/transports/shm_ring.go.md|DefaultShmFileMode]] (constant: belongs_to) — *DefaultShmFileMode restricts SHM backing files to owner read/write by default.*
 - [[safe-socket/src/transports/shm_ring.go.md|MetaSize]] (constant: belongs_to)
