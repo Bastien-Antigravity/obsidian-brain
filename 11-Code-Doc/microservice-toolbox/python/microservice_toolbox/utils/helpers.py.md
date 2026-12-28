@@ -22,12 +22,8 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - None detected
 
 ### 🔌 Consumers (Inbound)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/__init__.py.md|__init__.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/teleremote/client.py.md|client.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/teleremote/client.py.md|client.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/helpers.py.md|get_base_dir]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/utils/helpers.py.md|get_hostname]] (function: belongs_to) — *Get system hostname (cached)*
-- [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (same_package)
+- [[microservice-toolbox/python/microservice_toolbox/utils/helpers.py.md|get_hostname]] (function: belongs_to) — *Get OS system hostname (cached); returns empty string on error (zero silent fallback).*
 <!-- SYNC:END -->

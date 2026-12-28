@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `microservice-toolbox/python/microservice_toolbox/logger/logger.py`.
 
 > **Essential Process**:
-> Logger Protocol definition, native Python logger wrapper, and safe logger fallback helper.
+> Canonical 11-level non-owning Logger Protocol definition, zero-alloc NoOpLogger singleton, and safe logger fallback helper for Python microservices. Failure Policy: Returns a shared NoOpLogger singleton when None is supplied.
 
 ## 🏗️ Architectural Context
 
@@ -22,11 +22,14 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - None detected
 
 ### 🔌 Consumers (Inbound)
+- [[microservice-toolbox/python/microservice_toolbox/config/args.py.md|args.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|manager.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|FallbackTestLogger]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|Logger]] (class: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|NoOpLogger]] (class: belongs_to) — *Zero-overhead silent fallback logger satisfying the canonical 11-level Logger protocol.*
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|__init__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|add_metadata]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|critical]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|debug]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|ensure_safe_logger]] (function: belongs_to)
@@ -39,4 +42,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|stream]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|trade]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|warning]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/messaging/connector.py.md|connector.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|client.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/teleremote/client.py.md|client.py]] (calls)
 <!-- SYNC:END -->

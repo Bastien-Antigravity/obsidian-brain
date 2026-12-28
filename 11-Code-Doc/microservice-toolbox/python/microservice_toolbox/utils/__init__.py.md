@@ -9,14 +9,17 @@ tags:
 - '#zone/3-fleet'
 ---
 
+## 📝 Description
+Automatically generated mirror for `microservice-toolbox/python/microservice_toolbox/utils/__init__.py`.
+
+> **Essential Process**:
+> Utility functions and system helpers exported by microservice_toolbox.utils. Failure Policy: Delegates directly to fail-fast bootstrap, locking, and FFI loaders.
+
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/helpers.py.md|helpers.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/process_lock.py.md|process_lock.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/terminal_ui.py.md|terminal_ui.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - None detected

@@ -13,19 +13,17 @@ tags:
 Automatically generated mirror for `microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp`.
 
 > **Essential Process**:
-> Resolves configured capability network addresses strictly from AppConfig inputs.
+> Resolves configured capability network addresses strictly from AppConfig inputs. Failure Policy: Fail-fast std::invalid_argument on empty configured IP or port.
 
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.GetPrimaryInterfaceIP]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.IsDockerEnv]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.IsLoopback]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.ResolveBindAddr]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.ResolveFullBindAddr]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.Resolver]] (method: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.get_primary_interface_ip]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.is_docker_env]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.is_loopback]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.resolve_bind_addr]] (method: defines_method)
@@ -34,19 +32,16 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|MICROSERVICE_TOOLBOX_CONNECTIVITY_RESOLVER_HPP]] (macro: belongs_to) — *ifndef MICROSERVICE_TOOLBOX_CONNECTIVITY_RESOLVER_HPP*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|NewResolver]] (function: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.GetPrimaryInterfaceIP]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.IsDockerEnv]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.IsLoopback]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.ResolveBindAddr]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.ResolveFullBindAddr]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.Resolver]] (method: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.get_primary_interface_ip]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.is_docker_env]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.is_loopback]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.resolve_bind_addr]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver.resolve_full_bind_addr]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|Resolver]] (class: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|ifaddrs]] (struct: belongs_to) — *if !defined(_WIN32)*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/connectivity/Resolver.hpp.md|new_resolver]] (function: belongs_to)
 <!-- SYNC:END -->

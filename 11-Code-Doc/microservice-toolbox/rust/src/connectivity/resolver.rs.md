@@ -19,8 +19,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/connectivity/r
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[microservice-toolbox/python/microservice_toolbox/connectivity/resolver.py.md|resolve_bind_addr]] (function: calls)
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.default]] (method: defines_method)
-- [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.get_primary_interface_ip]] (method: defines_method) — *Finds the first non-loopback IPv4 address for the local hostname without hardcoded probe IPs.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.is_docker_env]] (method: defines_method) — *Returns whether the resolver detected a Docker container environment.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.is_loopback]] (method: defines_method) — *Checks if the IP is in the 127.0.0.0/8 range or localhost.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.new]] (method: defines_method) — *Creates a new network resolver.*
@@ -30,7 +30,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/connectivity/r
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/rust/src/connectivity/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.default]] (method: belongs_to)
-- [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.get_primary_interface_ip]] (method: belongs_to) — *Finds the first non-loopback IPv4 address for the local hostname without hardcoded probe IPs.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.is_docker_env]] (method: belongs_to) — *Returns whether the resolver detected a Docker container environment.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.is_loopback]] (method: belongs_to) — *Checks if the IP is in the 127.0.0.0/8 range or localhost.*
 - [[microservice-toolbox/rust/src/connectivity/resolver.rs.md|Resolver.new]] (method: belongs_to) — *Creates a new network resolver.*

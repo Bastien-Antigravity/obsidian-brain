@@ -13,66 +13,19 @@ tags:
 Automatically generated mirror for `microservice-toolbox/python/microservice_toolbox/logger/facade.py`.
 
 > **Essential Process**:
-> Python Facade for the Universal Logger (Go) shared library. Provides integrated configuration management and high-performance logging over CGO.
+> Single-Source-of-Truth re-export bridge delegating Python UniLog and ConfigUpdateListener directly to the authoritative `unilog` package from `universal-logger` with zero wrapper frames so `sys._getframe(3)` captures the exact Python caller file, line, function, and module. Failure Policy: Fail-fast RuntimeError upon instantiation when `unilog` / `libunilog` is absent.
 
 ## 🏗️ Architectural Context
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|LOGGER_CALLBACK_TYPE]] (constant: calls) — *typedef void (*logger_callback_cb)(const char* json_data);*
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libunilog]] (function: calls)
+- None detected
 
 ### 🔌 Consumers (Inbound)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|ConfigUpdateListener]] (class: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__aenter__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__aexit__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__aiter__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__anext__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__del__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__enter__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__exit__]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|ConfigUpdateListener]] (class: belongs_to) — *Fail-fast stub exposed only when the authoritative unilog package is unavailable.*
+- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: belongs_to) — *Fail-fast stub exposed only when the authoritative unilog package is unavailable.*
+- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_UNILOG_IMPORT_ERROR_MSG]] (constant: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|__init__]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_async_log]] (function: belongs_to) — *Internal async Logging Method*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_bridge_cb]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_dispatch_log_to_cgo]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_dispatch_update]] (function: belongs_to) — *Internal bridge called from Go shared library background thread.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_get_caller_info]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_log]] (function: belongs_to) — *Internal sync Logging Method*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|_put]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|aclose]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|add_metadata]] (function: belongs_to) — *Add a single key-value pair to all future logs.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_critical]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_debug]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_error]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_info]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_logon]] (function: belongs_to) — *Async Specialized Domain Methods*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_logout]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_report]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_schedule]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_stream]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_trade]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|async_warning]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|close]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|close]] (function: belongs_to) — *Manually release the logger session and associated resources.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|critical]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|debug]] (function: belongs_to) — *Logging Methods*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|error]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|flush]] (function: belongs_to) — *Flush buffered log entries to underlying sinks and raise on error.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|get_config]] (function: belongs_to) — *Retrieve a configuration value from the distributed config service (Zero-Leak FFI).*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|get_level]] (function: belongs_to) — *Retrieve the current log level from the Go core.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|info]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|logon]] (function: belongs_to) — *Specialized Domain Methods*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|logout]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|on_config_update]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|on_notification]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|report]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|schedule]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|set_config]] (function: belongs_to) — *Update a configuration value in memory and raise RuntimeError on Go core failure.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|set_level]] (function: belongs_to) — *Change the current log level dynamically.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|set_metadata]] (function: belongs_to) — *Replace all existing metadata with the provided dictionary.*
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|stream]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|trade]] (function: belongs_to)
-- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|warning]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
 <!-- SYNC:END -->

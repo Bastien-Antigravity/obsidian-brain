@@ -19,21 +19,17 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|get_service_name]] (function: calls) — *Returns the configured service name, or empty string when unset.*
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|load_config]] (function: calls)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|set_logger]] (function: calls) — *Updates the logger after instantiation.*
 - [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: calls) — *Fail-fast stub exposed only when the authoritative unilog package is unavailable.*
+- [[microservice-toolbox/python/microservice_toolbox/trace.py.md|bind_from_env]] (function: calls) — *Reads X_BASTIEN_MISSION_ID into ContextVar during cold bootstrap if present.*
 - [[microservice-toolbox/python/microservice_toolbox/trace.py.md|trace.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|_find_nearest_venv]] (function: calls) — *Walk up from the start directory until a directory containing .venv is found.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (same_package)
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|ensure_import_paths]] (function: calls) — *Ensure the script directory and vault root are available on sys.path.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|find_vault_root]] (function: calls) — *Walk up from the start directory until the vault root (obsidian-brain) is found.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|get_venv_python]] (function: calls) — *Return the expected virtualenv python executable path for the current OS.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|prepend_venv_bin]] (function: calls) — *Ensure the vault virtualenv bin/Scripts directory is on PATH.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|redirect_working_directory]] (function: calls) — *Redirects the current working directory to the target directory reliably.*
-- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|configure_from_config]] (function: calls)
-- [[microservice-toolbox/python/microservice_toolbox/wiretap.py.md|wiretap.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libdistconf]] (function: calls)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|resolve_library_path]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/__init__.py.md|__init__.py]] (imports)

@@ -13,7 +13,6 @@ tags:
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/messaging/config.py.md|config.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/messaging/connector.py.md|connector.py]] (imports)
 
 ### 🔌 Consumers (Inbound)

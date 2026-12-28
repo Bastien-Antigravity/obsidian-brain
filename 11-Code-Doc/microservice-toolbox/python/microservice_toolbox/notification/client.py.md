@@ -23,9 +23,11 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
+- [[microservice-toolbox/go/pkg/notification/client.go.md|NotificationClient]] (struct: calls) — *notifications directly from L2/L3 microservices to notif-server.*
 - [[microservice-toolbox/python/microservice_toolbox/logger/__init__.py.md|__init__.py]] (imports)
-- [[microservice-toolbox/rust/src/business/models.rs.md|decode]] (function: calls)
-- [[microservice-toolbox/rust/src/business/models.rs.md|encode]] (function: calls)
+- [[microservice-toolbox/python/microservice_toolbox/logger/logger.py.md|ensure_safe_logger]] (function: calls)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|load_libnotif]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/notification/__init__.py.md|__init__.py]] (imports)
@@ -33,7 +35,10 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|NotificationClient]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|__init__]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|_dispatch_c_call]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|_dispatch_grpc_call]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|_get_notif_executor]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|_handle_dispatch_result]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|_shutdown_notif_executor]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|close]] (function: belongs_to) — *Closes active notification client.*
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|close_sync]] (function: belongs_to) — *Closes notification client immediately.*
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|from_config]] (function: belongs_to)

@@ -28,11 +28,17 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_dockerenv_prohibited_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_dockerfile_impl]] (function: calls) — *Audits a Dockerfile for baseline runtime pinning, OCI labels, and lockfile-reproducible builds.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_github_workflow_impl]] (function: calls) — *Audits .github/workflows/*.yml files for governance headers and centralized workflow delegation.*
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_relative_source_path_safety_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier0_pure_config_impl]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier1_distconf_dynamism_impl]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier2_toolbox_dynamism_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_toolbox_bypass_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_unit_test_isolation_impl]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|fleet_audit.py]] (calls)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|fleet_audit.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/fleet_audit.py.md|fleet_audit.py]] (same_package)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|ComplianceAuditor]] (class: belongs_to) — *Mechanical compliance scanner for code files.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|_AUDITING_DIR]] (constant: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|_SQUAD_ROOT]] (constant: belongs_to)
@@ -56,6 +62,8 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|fix_go_mod]] (function: belongs_to) — *Safely strips local filesystem replace directives from go.mod.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|format_report]] (function: belongs_to) — *Formats violations list into human and agent readable report.*
 - [[obsidian-brain/08-Squad-Agent/src/auditing/validate_compliance.py.md|main]] (function: belongs_to) — *CLI runner for standalone audit execution.*
+- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (calls)
+- [[obsidian-brain/08-Squad-Agent/src/fleet/fleet_commander.py.md|fleet_commander.py]] (imports)
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

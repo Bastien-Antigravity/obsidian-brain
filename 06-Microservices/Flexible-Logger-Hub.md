@@ -10,10 +10,12 @@ tags:
 ---
 # 🌐 Service Hub: Flexible-Logger
 
-*High-performance, sink-based logging facade with object pooling and async delivery.*
+*Tier-2 pure-Go, lock-free structured logging engine with `sync.Pool` recycling, single-alloc 8-column text & SSoT Cap'n Proto serialization, and `AppConfig` mTLS / live endpoint failover.*
 
 ## 🔗 Knowledge Map
 - **Code Repository**: [📂 flexible-logger](https://github.com/Bastien-Antigravity/flexible-logger)
+- **Architecture & Testing**: [ARCHITECTURE.md](https://github.com/Bastien-Antigravity/flexible-logger/blob/develop/ARCHITECTURE.md) | [TESTING.md](https://github.com/Bastien-Antigravity/flexible-logger/blob/develop/TESTING.md)
+- **Architecture Decision Record**: [[03-Tech-Stack/02-Project-Architecture/ADRs/ADR-007-Flexible-Logger-Lock-Free-Hot-Paths-AppConfig-mTLS-And-Foundation-SoC|ADR-007]]
 - **Behavior Specs**: [📜 BDD Specifications](02-Business-BDD/02-Behavior-Specs/flexible-logger/)
 - **Action Plan**: [📅 Local TODO](https://github.com/Bastien-Antigravity/flexible-logger/blob/develop/TODO.md)
 

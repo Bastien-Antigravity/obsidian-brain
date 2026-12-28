@@ -12,12 +12,12 @@ last_sync: 2026-11-26T19:45:06.556079
 Automatically generated mirror for `microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp`.
 
 > **Essential Process**:
-> Cross-service and cross-brain mission trace correlation (X-Bastien-Mission-ID) for C++17 microservices. Sanitizes, extracts, injects, and binds mission_id into structured Logger metadata.
+> Cross-service and cross-brain mission trace correlation (X-Bastien-Mission-ID) for C++17 microservices. Sanitizes, extracts, and injects mission_id across wire headers without mutating global logger metadata. Failure Policy: Invalid or oversized mission IDs sanitize to empty strings.
 
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/logger/Logger.hpp.md|Logger.hpp]] (imports)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|Logger.hpp]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/trace/MissionTrace.hpp.md|BindLoggerMission]] (function: belongs_to)

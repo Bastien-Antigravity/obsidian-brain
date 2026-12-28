@@ -13,7 +13,7 @@ tags:
 Automatically generated mirror for `microservice-toolbox/rust/src/utils/helpers.rs`.
 
 > **Essential Process**:
-> General-purpose helper utilities for string, path, and error manipulation.
+> General-purpose helper utilities for host identification and executable paths.
 
 ## 🏗️ Architectural Context
 
@@ -24,8 +24,5 @@ Automatically generated mirror for `microservice-toolbox/rust/src/utils/helpers.
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/rust/src/utils/helpers.rs.md|get_base_dir]] (function: belongs_to) — *Provides a stable anchor for logs and config files, similar to the Go/Python implementations.*
-- [[microservice-toolbox/rust/src/utils/helpers.rs.md|get_hostname]] (function: belongs_to) — *Get system hostname (cached)*
-- [[microservice-toolbox/rust/src/utils/terminal_ui.rs.md|terminal_ui.rs]] (calls)
-- [[microservice-toolbox/rust/src/utils/terminal_ui.rs.md|terminal_ui.rs]] (imports)
-- [[microservice-toolbox/rust/src/utils/terminal_ui.rs.md|terminal_ui.rs]] (same_package)
+- [[microservice-toolbox/rust/src/utils/helpers.rs.md|get_hostname]] (function: belongs_to) — *Returns the cached OS hostname without spawning a subprocess or inventing a silent fallback.*
 <!-- SYNC:END -->

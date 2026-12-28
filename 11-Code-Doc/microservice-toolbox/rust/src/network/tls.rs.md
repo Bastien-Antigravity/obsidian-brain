@@ -23,7 +23,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/network/tls.rs
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/rust/src/config/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/network/tls.rs.md|TempTlsDir.drop]] (method: defines_method)
 - [[microservice-toolbox/rust/src/network/tls.rs.md|TempTlsDir.new]] (method: defines_method)
 - [[microservice-toolbox/rust/src/network/tls.rs.md|TempTlsDir.path]] (method: defines_method)
