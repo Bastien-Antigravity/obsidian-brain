@@ -20,14 +20,17 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|Endpoint.Endpoint]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.EffectiveReconnectMode]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.GetNextDelay]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NetworkManager]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewCritical]] (method: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewPerformance]] (method: defines_method) — *Defaults to infinite retries (-1) for 1:1 parity with Go NewNetworkManager & Python.*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewPerformance]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewStandard]] (method: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewWithConfig]] (method: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.New]] (method: defines_method)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/logger/Logger.hpp.md|Logger.hpp]] (imports)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewWithConfig]] (method: defines_method) — *Static Factory Methods for Strategies*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.New]] (method: defines_method) — *Defaults to infinite retries (-1) for 1:1 parity with Go NewNetworkManager & Python.*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.WithDialer]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.WithReconnectMode]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|Logger.hpp]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/ManagedConnection.hpp.md|ManagedConnection.hpp]] (calls)
@@ -37,21 +40,22 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|Endpoint.Endpoint]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|Endpoint]] (struct: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|Endpoint]] (struct: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|ITransportSocket]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|MICROSERVICE_TOOLBOX_CONN_MANAGER_NETWORK_MANAGER_HPP]] (macro: belongs_to) — *ifndef MICROSERVICE_TOOLBOX_CONN_MANAGER_NETWORK_MANAGER_HPP*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|ManagedConnection]] (class: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.EffectiveReconnectMode]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.GetNextDelay]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NetworkManager]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewCritical]] (method: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewPerformance]] (method: belongs_to) — *Defaults to infinite retries (-1) for 1:1 parity with Go NewNetworkManager & Python.*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewPerformance]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewStandard]] (method: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewWithConfig]] (method: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.New]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.NewWithConfig]] (method: belongs_to) — *Static Factory Methods for Strategies*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.New]] (method: belongs_to) — *Defaults to infinite retries (-1) for 1:1 parity with Go NewNetworkManager & Python.*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.WithDialer]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager.WithReconnectMode]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/NetworkManager.hpp.md|NetworkManager]] (class: defines_method)
-- [[microservice-toolbox/go/pkg/config/loader.go.md|loader.go]] (calls)
-- [[microservice-toolbox/go/pkg/config/loader_test.go.md|loader_test.go]] (calls)
 - [[microservice-toolbox/go/pkg/conn_manager/errors.go.md|errors.go]] (calls)
-- [[microservice-toolbox/go/pkg/conn_manager/manager_test.go.md|manager_test.go]] (calls)
 - [[microservice-toolbox/go/pkg/notification/client_test.go.md|client_test.go]] (calls)
 - [[microservice-toolbox/go/pkg/teleremote/client_test.go.md|client_test.go]] (calls)
 <!-- SYNC:END -->

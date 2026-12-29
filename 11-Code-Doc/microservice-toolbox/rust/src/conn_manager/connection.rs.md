@@ -19,8 +19,6 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/c
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|write]] (function: calls)
-- [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|get_next_delay]] (function: calls)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|Endpoint.new]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.close]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|ManagedConnection.current_endpoint]] (method: defines_method)
@@ -58,13 +56,19 @@ Automatically generated mirror for `microservice-toolbox/rust/src/conn_manager/c
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|SafeSocketTransportConn.read_frame]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|SafeSocketTransportConn.transport_kind]] (method: defines_method)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|SafeSocketTransportConn.write_frame]] (method: defines_method)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.effective_reconnect_mode]] (method: calls) — *otherwise Background for max_retries == -1 and Blocking for finite max_retries >= 0.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.establish_connection_endpoint]] (method: calls)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager.get_next_delay]] (method: calls)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|NetworkManager]] (struct: calls) — *NetworkManager handles reliable connection establishment with retries.*
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (imports)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (same_package)
+- [[microservice-toolbox/rust/src/conn_manager/mod.rs.md|mod.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|FreeGuard<'_>.drop]] (method: calls)
-- [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|SafeSocketClientHandle.close]] (method: calls)
-- [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|SafeSocketClientHandle.receive]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|SafeSocketClientHandle.send_with_outcome]] (method: calls)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|SafeSocketClientHandle]] (struct: calls)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|safesock_ffi.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|safesock_ffi.rs]] (same_package)
+- [[microservice-toolbox/rust/src/wiretap/mod.rs.md|record_event_with_conn_delta]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|Endpoint.new]] (method: belongs_to)

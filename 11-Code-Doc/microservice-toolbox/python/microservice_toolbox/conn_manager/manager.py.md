@@ -32,14 +32,19 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/__init__.py.md|__init__.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|connection.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|connection.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/connection.py.md|connection.py]] (same_package)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|ConnectionMode]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|NetworkManager]] (class: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|ReconnectMode]] (class: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|__init__]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect_blocking]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect_capability]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect_non_blocking]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|connect_with_retry]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|effective_reconnect_mode]] (function: belongs_to) — *Returns configured reconnect_mode, defaulting max_retries == -1 to BACKGROUND and >= 0 to BLOCKING.*
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|establish_connection]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|get_next_delay]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|new_critical_strategy]] (function: belongs_to)
@@ -49,7 +54,8 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|new_performance_strategy]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|new_standard_strategy]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|run_reconnect]] (function: belongs_to)
+- [[microservice-toolbox/python/microservice_toolbox/conn_manager/manager.py.md|with_reconnect_mode]] (function: belongs_to) — *Explicitly sets operational write/receive recovery mode (BACKGROUND or BLOCKING).*
 - [[microservice-toolbox/python/microservice_toolbox/teleremote/client.py.md|client.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/teleremote/client.py.md|client.py]] (imports)
-- [[microservice-toolbox/rust/src/conn_manager/connection.rs.md|connection.rs]] (calls)
+- [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (calls)
 <!-- SYNC:END -->

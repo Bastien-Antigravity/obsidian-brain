@@ -47,6 +47,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|DeliveryUnknownError.bytes_written]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|DeliveryUnknownError]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|DeliveryUnknownError]] (class: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|ITransportSocket]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|MICROSERVICE_TOOLBOX_CONN_MANAGER_SAFESOCKET_BRIDGE_HPP]] (macro: belongs_to) — *ifndef MICROSERVICE_TOOLBOX_CONN_MANAGER_SAFESOCKET_BRIDGE_HPP*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|SafeSocketBridgeLoader.Close]] (method: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|SafeSocketBridgeLoader.CreateClient]] (method: belongs_to)
@@ -71,8 +72,6 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|SafeSocketHandle]] (class: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|SafeSocketHandle]] (class: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/SafeSocketBridge.hpp.md|WriteOutcome]] (struct: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/notification/NotificationClient.hpp.md|NotificationClient.hpp]] (calls)
-- [[microservice-toolbox/go/pkg/conn_manager/connection.go.md|connection.go]] (calls)
 - [[microservice-toolbox/go/pkg/teleremote/client.go.md|client.go]] (calls)
 - [[microservice-toolbox/go/pkg/wiretap/wiretap.go.md|wiretap.go]] (calls)
 - [[microservice-toolbox/rust/src/conn_manager/safesock_ffi.rs.md|safesock_ffi.rs]] (calls)
