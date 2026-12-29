@@ -31,6 +31,7 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/auditing/v
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_relative_source_path_safety_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier0_pure_config_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier1_distconf_dynamism_impl]] (function: calls)
+- [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier2_flexible_logger_dynamism_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_tier2_toolbox_dynamism_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_toolbox_bypass_impl]] (function: calls)
 - [[obsidian-brain/08-Squad-Agent/src/auditing/compliance/infra_rules.py.md|audit_unit_test_isolation_impl]] (function: calls)
