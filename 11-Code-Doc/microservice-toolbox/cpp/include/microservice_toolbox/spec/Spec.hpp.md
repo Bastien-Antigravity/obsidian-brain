@@ -31,10 +31,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetRESTAddr]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.GetVersion]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|AppConfig.hpp]] (imports)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/lifecycle/LifecycleManager.hpp.md|LifecycleManager.Register]] (method: calls)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/lifecycle/LifecycleManager.hpp.md|LifecycleManager.hpp]] (imports)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/logger/Logger.hpp.md|Logger.hpp]] (imports)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/contracts.hpp.md|contracts.hpp]] (imports)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/config/AppConfig.hpp.md|LocalTLSConfig.IsEmpty]] (method: calls)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|CanvasSpec.FromJson]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|CanvasSpec.IsEmpty]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|CanvasSpec.ToJson]] (method: defines_method)
@@ -75,6 +72,15 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SpecPublisher.publishSync]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SpecPublisher.publishWithLifecycle]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|SpecPublisher.publish]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|Logger.hpp]] (imports)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|NoOpLogger.Critical]] (method: calls)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|NoOpLogger.Debug]] (method: calls)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/utils/Logger.hpp.md|NoOpLogger.Info]] (method: calls)
+- [[microservice-toolbox/go/pkg/spec/spec.go.md|BuildSpecFromConfig]] (function: calls) — *or capability address is missing.*
+- [[microservice-toolbox/go/pkg/spec/spec.go.md|PublishSync]] (function: calls) — *returns error immediately.*
+- [[microservice-toolbox/go/pkg/spec/spec.go.md|PublishWithLifecycle]] (function: calls) — *validating synchronously (FAIL-FAST) and registering the background worker context cancellation with lm.*
+- [[microservice-toolbox/go/pkg/spec/spec.go.md|Publish]] (function: calls) — *to web-interface in a non-blocking background goroutine with exponential backoff.*
+- [[microservice-toolbox/go/pkg/spec/spec.go.md|ResolveMFEURL]] (function: calls) — *to a browser-reachable host from HOST_IP or appConfig.GetPublicIP() when DOCKER_ENV=true.*
 - [[microservice-toolbox/go/pkg/spec/spec.go.md|extractPort]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
@@ -139,7 +145,8 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|addrinfo]] (struct: belongs_to) — *endif*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|dockerEnv]] (constant: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|envHost]] (constant: belongs_to) — *if defined(_WIN32)*
-- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|timeval]] (struct: belongs_to) — *else*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|timeval]] (struct: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/spec/spec.hpp.md|wsa_rc]] (constant: belongs_to) — *if defined(_WIN32)*
 <!-- SYNC:END -->
 
 ## 🔍 Implementation Details

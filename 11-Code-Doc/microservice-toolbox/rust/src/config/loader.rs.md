@@ -88,6 +88,10 @@ Automatically generated mirror for `microservice-toolbox/rust/src/config/loader.
 - [[microservice-toolbox/rust/src/utils/mod.rs.md|mod.rs]] (imports)
 
 ### 🔌 Consumers (Inbound)
+- [[log-server/src/config/endpoints.rs.md|endpoints.rs]] (calls)
+- [[log-server/src/config/endpoints.rs.md|endpoints.rs]] (imports)
+- [[log-server/src/core/contracts.rs.md|contracts.rs]] (calls)
+- [[log-server/src/core/contracts.rs.md|contracts.rs]] (imports)
 - [[microservice-toolbox/integration/expansion_check.rs.md|expansion_check.rs]] (calls)
 - [[microservice-toolbox/integration/expansion_check.rs.md|expansion_check.rs]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/config/loader.py.md|loader.py]] (calls)

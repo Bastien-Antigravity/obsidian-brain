@@ -17,13 +17,13 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/workspace_wiring.py.md|_is_core_workspace]] (function: calls) — *Returns True when target_dir resides inside the local core Bastien-Antigravity workspace.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/workspace_wiring.py.md|resolve_workspace_root]] (function: calls) — *Resolves the active workspace root dynamically without hardcoded folder names.*
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/workspace_wiring.py.md|workspace_wiring.py]] (imports)
+- None detected
 
 ### 🔌 Consumers (Inbound)
 - [[docker-deployment/modes/docker/run.py.md|run.py]] (imports)
 - [[docker-deployment/scripts/fleet.py.md|fleet.py]] (imports)
+- [[docker-deployment/scripts/fleet_guard/guided_wizard.py.md|guided_wizard.py]] (imports)
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|yaml_seeder.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffold_microservice.py.md|scaffold_microservice.py]] (calls)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|_get_logger]] (function: belongs_to) — *Lazily resolves the 08-Squad-Agent UniLog singleton from src.bootstrap.*
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|create_file]] (function: belongs_to) — *Creates a file with parent directory creation, respecting dry-run mode.*

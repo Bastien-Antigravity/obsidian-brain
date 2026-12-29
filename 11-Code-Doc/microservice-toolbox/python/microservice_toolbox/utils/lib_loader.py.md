@@ -31,6 +31,8 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|client.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/notification/client.py.md|client.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/__init__.py.md|__init__.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (calls)
+- [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|bootstrap.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
 - [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|CALLBACK_TYPE]] (constant: belongs_to) — *Generic callback alias for backward compatibility*
@@ -38,6 +40,7 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|DISTCONF_ABI_VERSION]] (constant: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|DISTCONF_ERR_KEY_NOT_FOUND]] (constant: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|_bind_distconf_signatures]] (function: belongs_to) — *Binds standard DistConf C ABI v1 function signatures to a ctypesCDLL handle safely.*
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|_register_windows_dll_dir]] (function: belongs_to) — *Registers a DLL's parent directory and MinGW/Bastien runtime directories with Python 3.8+ Windows DLL rules.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|_try_autobuild_library]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|ffi_ptr_to_str]] (function: belongs_to) — *Converts a heap-allocated C string pointer (c_void_p) to str and frees it via library allocator.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|get_platform_extension]] (function: belongs_to) — *Returns the OS-specific dynamic library file extension.*

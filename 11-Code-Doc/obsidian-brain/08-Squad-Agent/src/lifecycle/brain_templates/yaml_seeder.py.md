@@ -17,11 +17,9 @@ Automatically generated mirror for `obsidian-brain/08-Squad-Agent/src/lifecycle/
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[obsidian-brain/08-Squad-Agent/src/memory/postgres_store.py.md|add]] (function: calls) — *Persists a new message turn to the database.*
+- [[obsidian-brain/08-Squad-Agent/src/lifecycle/scaffolder/common.py.md|create_file]] (function: calls) — *Creates a file with parent directory creation, respecting dry-run mode.*
 
 ### 🔌 Consumers (Inbound)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|vault_seeder.py]] (calls)
-- [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/vault_seeder.py.md|vault_seeder.py]] (imports)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_build_full_capabilities_yaml]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_scan_root_for_crates]] (function: belongs_to)
 - [[obsidian-brain/08-Squad-Agent/src/lifecycle/brain_templates/yaml_seeder.py.md|_seed_workspace_cargo_config]] (function: belongs_to)

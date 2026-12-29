@@ -47,6 +47,11 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|IngestResponse.ToJson]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|IngestResponse.from_json]] (method: defines_method)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|IngestResponse.to_json]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.SharedMutex]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.lock]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.lock_shared]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.unlock]] (method: defines_method)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.unlock_shared]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/conn_manager/ManagedConnection.hpp.md|ManagedConnection.hpp]] (imports)
@@ -113,6 +118,7 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|MayContainSecret]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|MergeRemotePayload]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|MergeRemoteSnapshot]] (function: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|NOMINMAX]] (macro: belongs_to) — *ifndef NOMINMAX*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|NormalizeRemoteEdges]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|NormalizeServiceID]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|PostIngestHttp]] (function: belongs_to)
@@ -132,10 +138,18 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SetLogger]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SetReporterTTL]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SetWebHubURL]] (function: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.SharedMutex]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.lock]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.lock_shared]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.unlock]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex.unlock_shared]] (method: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex]] (class: belongs_to) — *if defined(_WIN32)*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|SharedMutex]] (class: defines_method) — *if defined(_WIN32)*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|ShouldSample]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|ShutdownReporter]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|Snapshot]] (function: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|addrinfo]] (struct: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|WIN32_LEAN_AND_MEAN]] (macro: belongs_to) — *ifndef WIN32_LEAN_AND_MEAN*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|addrinfo]] (struct: belongs_to) — *endif*
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|configure_from_config]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|curl_slist]] (struct: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|envTok]] (constant: belongs_to)
@@ -164,8 +178,9 @@ Automatically generated mirror for `microservice-toolbox/cpp/include/microservic
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|set_web_hub_url]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|should_sample]] (function: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|snapshot]] (function: belongs_to)
-- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|timeval]] (struct: belongs_to) — *else*
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|timeval]] (struct: belongs_to)
 - [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|val]] (constant: belongs_to)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/wiretap/WireTap.hpp.md|wsa_rc]] (constant: belongs_to) — *if defined(_WIN32)*
 - [[microservice-toolbox/rust/src/wiretap/mod.rs.md|mod.rs]] (calls)
 <!-- SYNC:END -->
 

@@ -19,10 +19,10 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- None detected
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|lib_loader.py]] (imports)
+- [[microservice-toolbox/python/microservice_toolbox/utils/lib_loader.py.md|resolve_library_path]] (function: calls)
 
 ### 🔌 Consumers (Inbound)
-- [[microservice-toolbox/python/microservice_toolbox/utils/__init__.py.md|__init__.py]] (imports)
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|WORKSPACE_PYTHON_SDK_RELPATHS]] (constant: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|_add_candidate]] (function: belongs_to)
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|_find_nearest_venv]] (function: belongs_to) — *Walk up from the start directory until a directory containing .venv is found.*
@@ -34,7 +34,4 @@ Automatically generated mirror for `microservice-toolbox/python/microservice_too
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|prepend_venv_bin]] (function: belongs_to) — *Ensure the vault virtualenv bin/Scripts directory is on PATH.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|redirect_working_directory]] (function: belongs_to) — *Redirects the current working directory to the target directory reliably.*
 - [[microservice-toolbox/python/microservice_toolbox/utils/bootstrap.py.md|sync_workspace_python_paths]] (function: belongs_to) — *Synchronize local-first workspace Python SDK paths onto sys.path and venv .pth hooks.*
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (calls)
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (imports)
-- [[microservice-toolbox/python/microservice_toolbox/utils/init.py.md|init.py]] (same_package)
 <!-- SYNC:END -->

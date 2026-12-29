@@ -23,13 +23,12 @@ Automatically generated mirror for `log-server/src/core/contracts.rs`.
 ## 🏗️ Architectural Context
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[log-server/src/config/config.rs.md|Config.with_grpc_host]] (method: calls)
-- [[log-server/src/config/config.rs.md|Config]] (struct: calls)
-- [[log-server/src/config/config.rs.md|config.rs]] (imports)
-- [[log-server/src/core/ring_buffer.rs.md|LogRingBuffer.new]] (method: calls) — *Create new ring buffer with given capacity and internal broadcast channel*
-- [[log-server/src/core/ring_buffer.rs.md|ring_buffer.rs]] (same_package)
-- [[log-server/src/facade/log_writer.rs.md|WriterConfig.default]] (method: calls)
-- [[log-server/src/protocols/capnp/logger_msg.rs.md|Reader<'_,>.clone]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.from_value]] (method: calls) — *Creates an AppConfig wrapping explicit yaml value data.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig.get_listen_addr]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|AppConfig]] (struct: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|ConfigStatus.default]] (method: calls)
+- [[microservice-toolbox/rust/src/config/loader.rs.md|load_config]] (function: calls) — *Initializes a configuration loader following the Microservice Toolbox 'Hierarchy of Truth'.*
+- [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (imports)
 
 ### 🔌 Consumers (Inbound)
 - [[log-server/src/core/contracts.rs.md|LOG_SERVICE_PROTO]] (constant: belongs_to)

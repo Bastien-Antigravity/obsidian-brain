@@ -19,7 +19,8 @@ Automatically generated mirror for `microservice-toolbox/rust/src/utils/logger.r
 
 <!-- SYNC:START -->
 ### 📦 Dependencies (Outbound)
-- [[microservice-toolbox/go/pkg/logger/logger.go.md|Logger]] (interface: calls) — *microservice-toolbox. Callers retain ownership of the logger lifecycle.*
+- [[microservice-toolbox/python/microservice_toolbox/logger/facade.py.md|UniLog]] (class: calls) — *Fail-fast stub exposed only when the authoritative unilog package is unavailable.*
+- [[microservice-toolbox/python/microservice_toolbox/logger/models.py.md|LogLevel]] (class: calls)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|CallerCaptureLogger.critical]] (method: defines_method)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|CallerCaptureLogger.debug]] (method: defines_method)
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|CallerCaptureLogger.error]] (method: defines_method)
@@ -60,6 +61,7 @@ Automatically generated mirror for `microservice-toolbox/rust/src/utils/logger.r
 - [[microservice-toolbox/rust/src/utils/logger.rs.md|UniLogger.warning]] (method: defines_method)
 
 ### 🔌 Consumers (Inbound)
+- [[microservice-toolbox/cpp/include/microservice_toolbox/notification/NotificationClient.hpp.md|NotificationClient.hpp]] (calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (calls)
 - [[microservice-toolbox/rust/src/config/loader.rs.md|loader.rs]] (imports)
 - [[microservice-toolbox/rust/src/conn_manager/manager.rs.md|manager.rs]] (calls)
