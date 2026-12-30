@@ -10,12 +10,14 @@ tags:
 ---
 # 🌐 Service Hub: Universal-Logger
 
-*The ecosystem-wide logging interface standard: Polyglot, CGO-backed, and VBA-ready.*
+*The ecosystem-wide logging interface standard: Polyglot, single-runtime CGO (`libunilog` ABI v2 + embedded `DistConf` ABI v1), zero-CGO level gated, and VBA-ready.*
 
 ## 🔗 Knowledge Map
 - **Code Repository**: [📂 universal-logger](https://github.com/Bastien-Antigravity/universal-logger)
-- **Architecture**: universal-logger/ARCHITECTURE.md
-- **Behavior Specs**: [📜 BDD Specifications](02-Business-BDD/02-Behavior-Specs/universal-logger/)
+- **Architecture & Benchmarks**: `universal-logger/ARCHITECTURE.md`
+- **Testing Guide**: `universal-logger/TESTING.md`
+- **Primary ADR**: [[03-Tech-Stack/02-Project-Architecture/ADRs/ADR-009-Universal-Logger-RC-Zero-Alloc-Polyglot-Hot-Paths-DistConf-ABI-v1-Parity-And-Foundation-SoC|ADR-009: Universal-Logger RC Hardening]]
+- **Behavior Specs**: [📜 BDD Specifications](02-Business-BDD/02-Behavior-Specs/universal-logger/) (`FEAT-001` .. `FEAT-013`)
 - **Action Plan**: [📅 Local TODO](https://github.com/Bastien-Antigravity/universal-logger/blob/develop/TODO.md)
 
 ## 🛠️ Squad Assignment
