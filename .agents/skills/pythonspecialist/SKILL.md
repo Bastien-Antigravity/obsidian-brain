@@ -18,7 +18,7 @@ Develop flexible, type-hinted, high-performance wrappers, integration scripts, a
   #!/usr/bin/env python
   # coding:utf-8
   ```
-- **Bootstrap Exception**: `import os, sys` is ONLY allowed at the very top of script entrypoints for virtual environment bootstrapping and `sys.path` adjustments. All other imports must be granular.
+- **Bootstrap Exception**: Keep pre-import local `.venv` checks strictly at the very top of entrypoints using granular camelCase stdlib imports (zero `sys.path` mutation or `.parents` climbing), then initialize via `bootstrap_microservice(__file__, app_name=...)` and `init_microservice("<service-name>", file_path=__file__)`. All other imports must be granular and camelCase-aliased.
 - **Triple-Block Header**: Every file requires a structured module docstring at the top:
   ```python
   """
@@ -52,8 +52,16 @@ Develop flexible, type-hinted, high-performance wrappers, integration scripts, a
 - **Layered Configuration (4-Phase Priority)**: Load configurations sequentially: Base YAML ➡️ standalone dev override ➡️ CLI arguments ➡️ gRPC flags.
 - **Bootstrap Composition**: Support both simple constructor initialization and advanced options injection (`BootstrapOptions`).
 - **Sovereignty Integration**: Utilize the `lib/sovereignty.py` library for any script performing validation or auditing of the Obsidian Vault.
+- **Per-Repository Local `.venv` & Standard Makefile Interface**:
+  - Every independently executable Python repository owns its own local `.venv` (`<repo>/.venv`, using `.venv/bin/python` on POSIX and `.venv/Scripts/python.exe` on Windows) and exposes the standard Makefile interface: `make setup`, `make test`, `make run`, and `make verify`.
+  - Always install packages via `python -m pip` inside `.venv` (never bare `pip`, never silent fallback to global `python3`). Entrypoints, Makefiles, Git hooks, and CI MUST fail fast with setup instructions when `.venv` is missing.
+- **Portable `pathlib` Filesystem Path Handling**:
+  - Construct and manipulate local filesystem paths using `from pathlib import Path as pathPath`, serializing relative POSIX paths via `.as_posix()`.
+  - Parse cross-OS or Windows path strings independently of host OS using `from pathlib import PureWindowsPath as pathPureWindowsPath`.
+  - Forward slashes `/` remain valid for HTTP routes/URLs, Docker container paths, Git refs, Obsidian wikilinks, and serialized POSIX identifiers; never manually normalize filesystem paths via `.replace("\\", "/")`, `.split("\\")`, or `os.sep` (`PYTHON_MANUAL_PATH_SEPARATOR_NORMALIZATION`).
 - **Dedicated `AppConfig` Versioning (`VERSION.txt` ONLY) & Standard Toolbox Modules**:
   - Python services MUST resolve their version strictly through the dedicated `app_config.get_version()` (or `self.config.get_version()`) method (`VERSION.txt` ONLY, fail-fast if missing — zero `"0.0.1"` fallbacks, runtime `APP_VERSION`/`SERVICE_VERSION` overrides, or ad-hoc `VERSION.txt` scanning loops: `HARDCODED_VERSION_VIOLATION`).
+  - **Mandatory Startup Tool (`init_microservice`)**: Every Python microservice entrypoint (`main.py`, or `src/bootstrap/__init__.py` when delegated) MUST initialize configuration, UniLog, trace, and WireTap via `init_microservice("<service-name>", file_path=__file__)` from `microservice_toolbox` (never hardcode `load_config("standalone")` — enforced mechanically by `TOOLBOX_STARTUP_MISSING` and `TOOLBOX_STARTUP_HARDCODED_PROFILE`).
   - **Standard Tools First**: Use `init_microservice`, `microservice_toolbox.spec` (`publish_with_lifecycle`, `build_spec_from_config`), `microservice_toolbox.contracts` (`ExchangeContract`, `ContractsEnvelope`, `extract_fastapi_operations`, `extract_proto_operations`, `extract_capnp_operations`, `build_contracts_envelope`), `microservice_toolbox.wiretap` (auto-configured by `init_microservice`), `microservice_toolbox.notification`, `microservice_toolbox.lifecycle`, and config-verbatim `microservice_toolbox.connectivity.Resolver`. Never hand-roll OpenMFE registration loops or IDL regexes.
 
 ### 3. Granular Functional Imports (The "Bastien" Pattern)
@@ -98,10 +106,11 @@ Develop flexible, type-hinted, high-performance wrappers, integration scripts, a
 - **Strictly Prohibited**:
   - Bare `print()` in production or daemon code (must use `UniLog` from `universal-logger` or `microservice_toolbox`). CLI terminal presenters may use `print()` only if annotated with `# cli:allow-print` or housed under `cli_presenters`.
   - Legacy `sys.path.insert(0, ...)` or upward parent-climbing directory loops (`Path(__file__).resolve().parent.parent...`). All dependencies must resolve through virtual environment packaging or standard modules.
-  - Unbootstrapped service entrypoints (daemon scripts must use `bootstrap_microservice`).
+  - Unbootstrapped service entrypoints (daemon entrypoints MUST boot via `init_microservice` + `bootstrap_microservice` from `microservice_toolbox`; hardcoded `load_config("standalone")` in entrypoints is prohibited).
   - Direct parsing of `standalone.yaml` via `yaml.safe_load` (must use `microservice_toolbox` / `distributed-config`).
   - Ad-hoc scanning loops or `"0.0.1"` fallbacks for `VERSION.txt` (must call `app_config.get_version()`).
   - Hardcoded ports/IPs or silent fallback values (must use dynamic capability resolution and fail fast).
+  - Manual filesystem path separator normalization (`.replace("\\", "/")`, `.replace("/", "\\")`, `.split("\\")`, or concatenating/splitting with `os.sep` — `PYTHON_MANUAL_PATH_SEPARATOR_NORMALIZATION`). Use `pathPath` / `.as_posix()` and `pathPureWindowsPath`.
   - Local editable/filesystem paths (`-e ../...`, `../...`, `/Users/...`, or `file://`) in `requirements*.txt` or `pyproject.toml` (`PYTHON_LOCAL_PATH_POLLUTION`). Always commit canonical `git+https://github.com/Bastien-Antigravity/...` URLs in Python manifests and rely on `bootstrap_microservice` + `.venv` `_bastien_workspace.pth` for local workspace SDK resolution.
 
 ---
