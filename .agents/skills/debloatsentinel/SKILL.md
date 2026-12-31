@@ -70,12 +70,14 @@ In read-only Squad sessions, inspect diffs and cross-repo blast radius using **`
 - *Retired Gate*: Raw **`vulture`** is retired from automated gating because it produces noisy false positives on polymorphic method parameters and callback signatures; use `audit-dead-code`'s cross-file AST symbol reachability advisories instead.
 
 ### 4. Unified Fleet Compliance Engines (`./fleet.sh audit` / `08-Squad-Agent/main.py`)
-- **`./fleet.sh audit --fleet` (`fleet-audit`)**: Single-command orchestrator executing all 5 mechanical gates while strictly separating blocking **`ERROR`** rules (exit `1`) from evolutionary **`ADVISORY` / `--diff`** signals (exit `0`):
-  1. **`validate-compliance`**: Bastien headers/dividers, ports/hosts, Platform Schema SSoT, manifest hygiene, secret safety, and `TOOLBOX_BYPASS_*`.
+- **`./fleet.sh audit --fleet` (`fleet-audit`)**: Single-command orchestrator executing all 6 default mechanical gates (plus optional Gate 7 `--with-tests`) while strictly separating blocking **`ERROR`** rules (exit `1`) from evolutionary **`ADVISORY` / `--diff`** signals (exit `0`):
+  1. **`validate-compliance`**: Bastien headers/dividers, strict Python imports & lean checks, ports/hosts, Platform Schema SSoT, manifest hygiene, secret safety, and `TOOLBOX_BYPASS_*`.
   2. **`audit-dead-code`**: Go `staticcheck U1000` (+ optional `--unreachable` RTA), Rust `cargo check --all-targets`, Python `ruff F401/F811/F841` + AST reachability advisories.
   3. **`debloat-audit`**: Precision AST checks (useless `asyncio.Lock` without `await`, same-path TOCTOU `exists()` + `open()`, Go mutex-only-around-atomic, hot-path `AppConfig` paranoia) plus `Advisory` over-engineering signals (dead/1-to-1 interfaces, trivial pass-through wrappers, complexity spikes). Honors `# safe:ignore` / `// safe:ignore` on current or preceding line.
   4. **`audit-architecture`**: SoC Ring DAG, Tier 0–4 manifest DAG, Code <-> YAML capability & compose secret-mount parity, and AST 0-removed-tests non-regression gate (`TEST_REMOVAL_REGRESSION`).
   5. **`audit-toolbox`**: `microservice-toolbox` bypass enforcement, polyglot SDK parity, and Rule-of-Three promotion radar.
+  6. **`audit-secret-leakage`**: Source, staged file, YAML `ENC(...)`, and log secret-leakage verification.
+  7. **`--with-tests` (`ci-preflight`, optional)**: CI-aligned polyglot unit-test execution (`go test -race`, `pytest`, `cargo test --locked`, `ctest`).
 
 ### 5. C++ Tooling Suite
 - **`clang-tidy --checks='readability-redundant-*,performance-unnecessary-*,concurrency-*'`**:
